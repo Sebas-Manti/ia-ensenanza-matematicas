@@ -2,7 +2,8 @@
 
 Revisión sistemática y análisis bibliométrico (2020–2026): datos, código y documentación.
 
-Autor: John Sebastián Mantilla Manzano (Fundación Universitaria Konrad Lorenz). Versión del 20 de diciembre de 2026.
+Autores: John Sebastián Mantilla Manzano, 
+Alejandro Sanchez Acero (Fundación Universitaria Konrad Lorenz). Versión del 20 de diciembre de 2026.
 
 ## Summary (English)
 
