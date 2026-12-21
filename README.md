@@ -2,7 +2,7 @@
 
 Revisión sistemática y análisis bibliométrico (2020–2026): datos, código y documentación.
 
-Autor: John Sebastián Mantilla Manzano (Fundación Universitaria Konrad Lorenz). Versión del 20 de diciembre de 2026.
+Autores: John Sebastián Mantilla Manzano y Alejandro Sánchez Acero (Fundación Universitaria Konrad Lorenz). Repositorio: https://github.com/Sebas-Manti/ia-ensenanza-matematicas. Versión del 20 de diciembre de 2026.
 
 ## Summary (English)
 
@@ -186,19 +186,19 @@ El trabajo se hizo con Claude (Anthropic), en un proyecto de la aplicación de e
 
 Artículo:
 
-> Mantilla Manzano, J. S. (2026). *Enseñanza de las matemáticas en la era de la IA: revisión sistemática y análisis bibliométrico (2020–2026)* [Borrador]. Fundación Universitaria Konrad Lorenz.
+> Mantilla Manzano, J. S. y Sánchez Acero, A. (2026). *Enseñanza de las matemáticas en la era de la IA: revisión sistemática y análisis bibliométrico (2020–2026)* [Borrador]. Fundación Universitaria Konrad Lorenz.
 
 Datos y código:
 
-> Mantilla Manzano, J. S. (2026). *Enseñanza de las matemáticas en la era de la IA: datos y código de la revisión sistemática* (versión del 20 de diciembre de 2026) [Repositorio]. URL pendiente.
+> Mantilla Manzano, J. S. y Sánchez Acero, A. (2026). *Enseñanza de las matemáticas en la era de la IA: datos y código de la revisión sistemática* (versión del 20 de diciembre de 2026) [Repositorio]. https://github.com/Sebas-Manti/ia-ensenanza-matematicas
 
 ```bibtex
 @misc{mantilla2026repo,
-  author = {Mantilla Manzano, John Sebasti{\'a}n},
+  author = {Mantilla Manzano, John Sebasti{\'a}n and S{\'a}nchez Acero, Alejandro},
   title  = {Ense{\~n}anza de las matem{\'a}ticas en la era de la {IA}: datos y c{\'o}digo de la revisi{\'o}n sistem{\'a}tica},
   year   = {2026},
   note   = {Versi{\'o}n del 20 de diciembre de 2026},
-  url    = {URL pendiente}
+  url    = {https://github.com/Sebas-Manti/ia-ensenanza-matematicas}
 }
 ```
 

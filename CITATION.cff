@@ -4,9 +4,14 @@ title: "Enseñanza de las matemáticas en la era de la IA: datos y código de la
 type: dataset
 version: "2026-12-20"
 date-released: "2026-12-20"
+repository-code: "https://github.com/Sebas-Manti/ia-ensenanza-matematicas"
+url: "https://github.com/Sebas-Manti/ia-ensenanza-matematicas"
 authors:
   - family-names: "Mantilla Manzano"
     given-names: "John Sebastián"
+    affiliation: "Fundación Universitaria Konrad Lorenz"
+  - family-names: "Sánchez Acero"
+    given-names: "Alejandro"
     affiliation: "Fundación Universitaria Konrad Lorenz"
 license:
   - MIT
@@ -31,6 +36,9 @@ preferred-citation:
   authors:
     - family-names: "Mantilla Manzano"
       given-names: "John Sebastián"
+      affiliation: "Fundación Universitaria Konrad Lorenz"
+    - family-names: "Sánchez Acero"
+      given-names: "Alejandro"
       affiliation: "Fundación Universitaria Konrad Lorenz"
   institution:
     name: "Fundación Universitaria Konrad Lorenz"
