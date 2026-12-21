@@ -28,7 +28,7 @@ abstract: >-
   bibliométrico de los estudios con datos sobre IA en la enseñanza y la
   evaluación de las matemáticas desde 2020: 18 444 registros de búsqueda,
   corpus de 2 546 resúmenes y núcleo de 705 estudios. El código tiene
-  licencia MIT; los datos y las anotaciones del autor, CC BY 4.0
+  licencia MIT; los datos y las anotaciones de los autores, CC BY 4.0
   (datos/openalex conserva CC0 y datos/geo es de dominio público).
 preferred-citation:
   type: report

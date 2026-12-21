@@ -20,9 +20,9 @@ Todas las cifras salen de `resultados/tablas/cifras.tex`, que generan los script
 
 - **Selección.** 18 444 registros de búsqueda → 11 629 únicos → 2 546 en el corpus (pasan los filtros de tipo, idioma y año, y título, y tienen resumen) → **705 estudios en el núcleo**. En la lectura se excluyeron 1 798 registros, 40 quedaron dudosos tras los dos revisores (DD) y 3 eran duplicados.
 - **Acuerdo.**
-  - Calibración entre el autor y los revisores: κ = 0,00 antes de discutir, por debajo del umbral previsto de 0,7.
+  - Calibración entre uno de los autores y los revisores: κ = 0,00 antes de discutir, por debajo del umbral previsto de 0,7.
   - Auditoría entre los dos revisores de IA: κ = 0,79 en la muestra estratificada (n = 479) y 0,62 con la ampliación (n = 803).
-  - Validación posterior a ciegas con el protocolo final (40 registros): κ = 0,71, con IC 95 % de 0,43 a 0,94.
+  - Validación posterior: uno de los autores leyó a ciegas, con el protocolo final, 40 registros: κ = 0,71, con IC 95 % de 0,43 a 0,94.
 - **Periodo.** El 95,8 % del corpus y el 98,3 % del núcleo son de 2023 en adelante, es decir, posteriores a la IA generativa.
 - **Países.** El núcleo tiene autores de 84 países. Indonesia (140 estudios, 19,9 %) y Estados Unidos (98, 13,9 %) son los que más aportan. Colombia tiene 19 registros en el corpus y 3 en el núcleo.
 - **Nivel y área.** Predominan la universidad (249 estudios) y la secundaria (154). El 57,0 % de los resúmenes del núcleo no precisa el área matemática.
@@ -51,7 +51,7 @@ Las limitaciones están en la sección Limitaciones del paper. Las principales: 
 ├── docs/
 │   ├── 1_busqueda.md          bases, ecuaciones y embudo
 │   ├── 2_protocolo.md         definiciones, criterios, libro de códigos (versión 3.0)
-│   ├── 3_decisiones.md        registro fechado de decisiones del autor
+│   ├── 3_decisiones.md        registro fechado de decisiones de los autores
 │   ├── 4_revisores_ia.md      roles e instrucciones de los revisores de IA y del agente principal
 │   ├── 5_bitacora.md          bitácora por fases, con cifras y archivos
 │   ├── 6_reproducibilidad.md  prueba en entorno limpio y diferencias con el proyecto de trabajo
@@ -59,7 +59,7 @@ Las limitaciones están en la sección Limitaciones del paper. Las principales: 
 ├── datos/
 │   ├── corpus.csv       2 546 registros: identificadores, decisión, codificación, extracción
 │   ├── openalex/        descarga de OpenAlex del 9-dic-2026 y consultas por DOI (CC0)
-│   ├── cribado/         decisiones de A y B, calibración, auditoría, resolución, validación, anotaciones del autor (con README)
+│   ├── cribado/         decisiones de A y B, calibración, auditoría, resolución, validación, anotaciones de los autores (con README)
 │   ├── extraccion/      extracción de resultados y metodología, estado de los PDF, países, ROR
 │   ├── busqueda/        consulta de arXiv
 │   └── geo/             polígonos de Natural Earth (dominio público)
@@ -149,29 +149,29 @@ Todos los registros de `datos/corpus.csv` tienen al menos un identificador: DOI 
 
 El título, los autores y la revista se publican solo cuando vienen de OpenAlex (CC0), es decir, en 2 258 registros. Los otros 288 se recuperan así: 264 por su DOI, 18 por su EID en Scopus y 6 por su ID en arXiv. Las tablas que listan artículos muestran el identificador cuando falta el título de OpenAlex.
 
-## Anotaciones del autor
+## Anotaciones de los autores
 
-Son correcciones manuales del autor, cada una con su motivo, en `datos/cribado/`. Se publican porque cambian cifras del paper: así se pueden revisar, y los scripts dan las mismas salidas que en el proyecto de trabajo. Las aplica `codigo/4_analisis/21_colombia.py`. El detalle está en `datos/cribado/README.md`.
+Son correcciones manuales de los autores, cada una con su motivo, en `datos/cribado/`. Se publican porque cambian cifras del paper: así se pueden revisar, y los scripts dan las mismas salidas que en el proyecto de trabajo. Las aplica `codigo/4_analisis/21_colombia.py`. El detalle está en `datos/cribado/README.md`.
 
-- **`correcciones_tipo_colombia.csv`.** El tipo de trabajo de los colombianos excluidos se asigna con una regla de palabras clave. El autor corrigió 3 asignaciones al revisar la tabla: dos casos pasan a revisión y una revisión pasa a ensayo.
-- **`correcciones_institucion.csv`.** R05515 no está en OpenAlex, y su institución solo constaba en la exportación de Scopus, que no se publica. El autor verificó la afiliación en el propio artículo, de acceso abierto (DOI 10.1109/access.2020.2973026): Universidad Nacional de Colombia, Medellín. Con ella, las cifras de Colombia son las del paper: 19 registros con institución, 2 en Medellín y 16 instituciones distintas.
+- **`correcciones_tipo_colombia.csv`.** El tipo de trabajo de los colombianos excluidos se asigna con una regla de palabras clave. Los autores corrigieron 3 asignaciones al revisar la tabla: dos casos pasan a revisión y una revisión pasa a ensayo.
+- **`correcciones_institucion.csv`.** R05515 no está en OpenAlex, y su institución solo constaba en la exportación de Scopus, que no se publica. Los autores verificaron la afiliación en el propio artículo, de acceso abierto (DOI 10.1109/access.2020.2973026): Universidad Nacional de Colombia, Medellín. Con ella, las cifras de Colombia son las del paper: 19 registros con institución, 2 en Medellín y 16 instituciones distintas.
 
 `correcciones_pais.csv` es una anotación del mismo tipo: retira de Colombia un registro con una afiliación ambigua.
 
 ## Uso de IA
 
-El trabajo se hizo con Claude (Anthropic), en un proyecto de la aplicación de escritorio conectado a la carpeta del estudio. El autor definió el alcance y los criterios y respondió por el resultado. La declaración completa, según las recomendaciones RAISE, está en el Anexo C del paper. Los roles y las instrucciones están en `docs/4_revisores_ia.md`, y cada decisión en `docs/3_decisiones.md`.
+El trabajo se hizo con Claude (Anthropic), en un proyecto de la aplicación de escritorio conectado a la carpeta del estudio. Los autores definieron el alcance y los criterios y responden por el resultado. La declaración completa, según las recomendaciones RAISE, está en el Anexo C del paper. Los roles y las instrucciones están en `docs/4_revisores_ia.md`, y cada decisión en `docs/3_decisiones.md`.
 
-- **Agente principal** (Claude Opus o Sonnet, según la fase). Propuso aclaraciones al protocolo, escribió los scripts y redactó el borrador del paper. La Discusión corresponde al autor.
+- **Agente principal** (Claude Opus o Sonnet, según la fase). Propuso aclaraciones al protocolo, escribió los scripts y redactó el borrador del paper. La Discusión corresponde a los autores.
 - **Revisor A**, metodólogo bibliométrico y revisor sistemático (Claude Haiku). Leyó, seleccionó y codificó los 2 546 resúmenes y extrajo resultados y metodología de los 705 del núcleo.
 - **Revisor B**, auditor experto en educación matemática e IA (Claude Sonnet). Auditó 935 registros sin ver las decisiones de A, extrajo los 67 textos completos y releyó sus resúmenes.
-- **Autor.**
-  - Leyó los 25 registros de la calibración y los 40 de la validación posterior.
-  - Fijó las reglas para los casos no previstos y resolvió los 26 desacuerdos finales.
-  - No leyó uno a uno los 2 546 resúmenes.
+- **Autores.**
+  - Uno de los autores leyó los 25 registros de la calibración y los 40 de la validación posterior.
+  - Los autores fijaron las reglas para los casos no previstos y resolvieron los 26 desacuerdos finales.
+  - No leyeron uno a uno los 2 546 resúmenes.
 - **Scripts, no modelos.** Los filtros, el κ y todas las cifras salen de scripts que cuentan sobre archivos guardados.
 
-**Claude Science.** Claude Science (Anthropic) es un entorno de ejecución de código que no está disponible dentro de los proyectos. Por eso los scripts se ejecutaron primero en el proyecto y después, aparte, en Claude Science, y se compararon las salidas. Claude Science corre en una máquina virtual con acceso a la red limitado a una lista de sitios permitidos. La verificación comprueba que el cálculo es reproducible. No valida las decisiones de lectura, que tomaron los revisores de IA y el autor, y la lectura de resúmenes y textos se hizo en el proyecto.
+**Claude Science.** Claude Science (Anthropic) es un entorno de ejecución de código que no está disponible dentro de los proyectos. Por eso los scripts se ejecutaron primero en el proyecto y después, aparte, en Claude Science, y se compararon las salidas. Claude Science corre en una máquina virtual con acceso a la red limitado a una lista de sitios permitidos. La verificación comprueba que el cálculo es reproducible. No valida las decisiones de lectura, que tomaron los revisores de IA y los autores, y la lectura de resúmenes y textos se hizo en el proyecto.
 
 - **Proyecto de trabajo (20-dic-2026).** Se ejecutaron los 24 scripts de análisis (07–38), y las 85 salidas `.csv`/`.tex` resultaron idénticas byte a byte a las del proyecto.
 - **Repositorio (20-dic-2026).**
@@ -207,7 +207,7 @@ Los datos de OpenAlex se citan como: Priem, J., Piwowar, H. y Orr, R. (2022). Op
 ## Licencias
 
 - **Código** (`codigo/`, `reproducir.sh`, `requirements.txt`): MIT. Ver `LICENSE`.
-- **Datos, anotaciones del autor, resultados, documentación y artículo:** CC BY 4.0. Ver `LICENSE-DATOS`.
+- **Datos, anotaciones de los autores, resultados, documentación y artículo:** CC BY 4.0. Ver `LICENSE-DATOS`.
 - **Excepciones:** `datos/openalex/` y la caché de ROR conservan su licencia CC0, y los polígonos de `datos/geo/` (Natural Earth) son de dominio público.
 
 La cita sugerida está también en `CITATION.cff`.

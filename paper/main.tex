@@ -10,6 +10,7 @@
 \usepackage[margin=2.5cm]{geometry}
 \usepackage{graphicx,booktabs,longtable,array,float,caption,pdflscape}
 \usepackage{xcolor}
+\usepackage{placeins}  % \FloatBarrier: las figuras no pasan de la subsección donde se citan
 \usepackage{fvextra}
 \usepackage{csquotes}
 \fvset{breaklines=true,fontsize=\footnotesize,frame=single,rulecolor=\color{gray}}
@@ -26,6 +27,7 @@
 % URL del repositorio público: reemplazar al publicar.
 \newcommand{\repourl}{\url{https://github.com/Sebas-Manti/ia-ensenanza-matematicas}}
 \setlength{\emergencystretch}{2em}
+\renewcommand{\topfraction}{0.9}\renewcommand{\bottomfraction}{0.8}\renewcommand{\textfraction}{0.07}\renewcommand{\floatpagefraction}{0.8}
 
 \title{Enseñanza de las matemáticas en la era de la IA:\\ revisión sistemática y análisis bibliométrico (2020--2026)}
 \author{John Sebastián Mantilla Manzano y Alejandro Sánchez Acero\\ \normalsize Fundación Universitaria Konrad Lorenz}
@@ -47,9 +49,9 @@
 
 \begin{abstract}
 \noindent\textbf{Objetivo.} Describir qué usos de la inteligencia artificial (IA) se han investigado con datos en la enseñanza y la evaluación de las matemáticas desde 2020: en qué niveles y subramas, con qué contenidos y métodos, y desde qué países.
-\textbf{Método.} Revisión sistemática con análisis bibliométrico descriptivo. Se buscó en Scopus, Dimensions, OpenAlex y arXiv (\CifBusqueda{} registros; \CifUnicos{} trabajos únicos). Tres filtros por script dejaron un corpus de \CifCorpus{} resúmenes, que leyó un revisor de IA con un protocolo explícito; un segundo revisor de IA, con un modelo distinto, auditó \CifBTotal{} de ellos, y el autor fijó las reglas y resolvió los desacuerdos. La calibración inicial entre el autor y los revisores dio $\kappa=\CifKappaCalAutorA$; en la muestra estratificada de auditoría, el acuerdo entre los dos revisores fue $\kappa=\CifKappaAud$, y en una validación posterior a ciegas con el protocolo final, el acuerdo entre el autor y la decisión final fue $\kappa=\CifValKappa$ (IC 95\,\%: \CifValIcInf{} a \CifValIcSup). De los resúmenes del núcleo se extrajeron el diseño, la temporalidad, el análisis y el sentido de los resultados, y en una muestra de \CifFbDescargados{} textos completos de acceso abierto se midió cuánto se pierde al leer solo el resumen. Se describieron los resultados por temática (área $\times$ función-usuario), se probaron asociaciones entre variables con corrección de Holm y se hizo un análisis de correspondencias múltiples específico.
+\textbf{Método.} Revisión sistemática con análisis bibliométrico descriptivo. Se buscó en Scopus, Dimensions, OpenAlex y arXiv (\CifBusqueda{} registros; \CifUnicos{} trabajos únicos). Tres filtros por script dejaron un corpus de \CifCorpus{} resúmenes, que leyó un revisor de IA con un protocolo explícito; un segundo revisor de IA, con un modelo distinto, auditó \CifBTotal{} de ellos, y los autores fijaron las reglas y resolvieron los desacuerdos. La calibración inicial entre uno de los autores y los revisores dio $\kappa=\CifKappaCalAutorA$; en la muestra estratificada de auditoría, el acuerdo entre los dos revisores fue $\kappa=\CifKappaAud$, y en una validación posterior a ciegas con el protocolo final, el acuerdo entre uno de los autores y la decisión final fue $\kappa=\CifValKappa$ (IC 95\,\%: \CifValIcInf{} a \CifValIcSup). De los resúmenes del núcleo se extrajeron el diseño, la temporalidad, el análisis y el sentido de los resultados, y en una muestra de \CifFbDescargados{} textos completos de acceso abierto se midió cuánto se pierde al leer solo el resumen. Se describieron los resultados por temática (área $\times$ función-usuario), se probaron asociaciones entre variables con corrección de Holm y se hizo un análisis de correspondencias múltiples específico.
 \textbf{Resultados.} El núcleo, formado por los estudios con datos originales que cumplen los criterios, tiene \CifNucleo{} estudios. El \pc{\CifCorpusPostP} del corpus y el \pc{\CifPostP} del núcleo son de 2023 en adelante. Indonesia y Estados Unidos son los países con más registros en los dos niveles. En el núcleo predominan la universidad (\CifNucNivelUniversitario) y la secundaria (\CifNucNivelSecundaria), y el \pc{\CifNucAreaNeP} de los resúmenes no precisa el área matemática. El aprendizaje, con la IA en manos del estudiante, reúne \CifFuAprendizaje{} estudios; la enseñanza, \CifFuEnsenanza; la evaluación por el docente, \CifFuEvalDoc, y la evaluación por el estudiante, \CifFuEvalEst. De los estudios evaluativos, \CifFtEvalSis{} usan datos de sistema y no de personas. La asociación más fuerte es la de la función-usuario con el diseño ($V=\CifFcAsFuDisenoV$), y las dos primeras dimensiones del análisis de correspondencias separan la enseñanza con métodos cualitativos del aprendizaje con diseños cuasiexperimentales, y la evaluación, estudiada con evaluación de sistema, del resto.
-\textbf{Limitaciones.} La extracción se hizo sobre los resúmenes, salvo en la muestra de textos completos; la lectura la hicieron modelos de IA, la calibración inicial con el autor no alcanzó el umbral previsto y la validación posterior se hizo con \CifValN{} registros.
+\textbf{Limitaciones.} La extracción se hizo sobre los resúmenes, salvo en la muestra de textos completos; la lectura la hicieron modelos de IA, la calibración inicial con uno de los autores no alcanzó el umbral previsto y la validación posterior se hizo con \CifValN{} registros.
 
 \medskip
 \noindent\textbf{Palabras clave:} inteligencia artificial; enseñanza de las matemáticas; evaluación; IA generativa; revisión sistemática; bibliometría.
@@ -72,6 +74,7 @@ La revisión parte de tres decisiones. La primera es definir de forma operaciona
 \subsection{Diseño y protocolo}
 Es una revisión sistemática con análisis bibliométrico descriptivo \parencite{donthu2021}. El reporte sigue PRISMA 2020 \parencite{page2021} y, para la búsqueda, PRISMA-S \parencite{rethlefsen2021}. El protocolo se escribió antes de la lectura y se modificó durante el proceso; cada cambio quedó fechado con su motivo en un registro de decisiones (\texttt{docs/3\_decisiones.md} del repositorio; Anexo~\ref{anx:repositorio}). El protocolo no se registró en un repositorio público. La versión vigente es la 3.0, que añade los campos de la extracción de resultados y metodología sin cambiar los criterios de inclusión ni recodificar los campos anteriores. El protocolo completo, con las reglas para los casos límite, el libro de códigos y los cambios entre versiones, está en \texttt{docs/2\_protocolo.md} del repositorio.
 
+\FloatBarrier
 \subsection{Definiciones operacionales}
 La Tabla~\ref{tab:definiciones} reúne las definiciones del protocolo. Los revisores las aplicaron en la lectura, salvo las de cada método de enseñanza, que se documentaron después. La de IA recoge el núcleo de la definición de la \textcite{ocde2024}, es decir, un sistema que infiere cómo generar sus salidas, y la vuelve decidible a partir de un resumen. La analítica de aprendizaje y la minería de datos educativos \parencite{siemens2012} quedan fuera cuando la IA solo analiza o predice datos, porque el objeto de la revisión es el uso de la IA para enseñar o evaluar matemáticas.
 
@@ -158,11 +161,13 @@ Aborda & Solo para los registros con afiliación colombiana: qué estudia el tra
 \noindent{\small $^{\dagger}$ Las definiciones de cada método se documentaron después de la codificación. Al leer, los revisores solo tenían los nombres de las categorías. $^{\ddagger}$ Campos de la extracción de resultados y metodología (versión 3.0). En ellos, \emph{no especifica} significa que la fuente leída (resumen o texto completo) no lo informa.}
 
 
+\FloatBarrier
 \subsection{Fuentes y búsqueda}
 La búsqueda se hizo el 9 de diciembre de 2026 en Scopus (\CifScopus{} registros), Dimensions en su versión gratuita (\CifDimensions), OpenAlex (\CifOpenalex) y arXiv (\CifArxivApi{} resultados, \CifArxiv{} desde 2020). Las ecuaciones cruzan un bloque de términos de educación matemática con otro de IA y se aplican al título, al resumen y, en Scopus, también a las palabras clave. La ecuación de OpenAlex incluye términos en español y portugués. El Anexo~\ref{anx:ecuaciones} transcribe las cuatro. Los archivos descargados se conservan sin modificar, y todas las transformaciones se hacen con scripts numerados.
 
 Web of Science, ERIC y SciELO no se pudieron consultar: la cuenta institucional no daba acceso a la colección principal de la primera, la conexión con la segunda falló y la tercera bloquea las descargas automáticas.
 
+\FloatBarrier
 \subsection{Criterios de elegibilidad}
 Los criterios se aplicaron en dos etapas. En la primera, un script filtró los metadatos:
 \begin{description}
@@ -200,60 +205,62 @@ E9 & Percepción, opinión o autorreporte de uso de la IA, sin una tarea matemá
 \end{tabular}
 \end{table}
 
+\FloatBarrier
 \subsection{Selección con revisores de IA}
-Los estudios que evalúan modelos de lenguaje para cribar títulos y resúmenes reportan resultados que varían según el modelo, la configuración y la revisión \parencite{li2024,oami2024,lopezpineda2025,sciurti2025}. Por eso el uso de IA se acompañó de una calibración, una auditoría y reglas de decisión a cargo del autor, quien responde por el resultado (Anexo~\ref{anx:raise}), como pide la posición conjunta de Cochrane, Campbell, JBI y CEE \parencite{flemyng2025}.
+Los estudios que evalúan modelos de lenguaje para cribar títulos y resúmenes reportan resultados que varían según el modelo, la configuración y la revisión \parencite{li2024,oami2024,lopezpineda2025,sciurti2025}. Por eso el uso de IA se acompañó de una calibración, una auditoría y reglas de decisión a cargo de los autores, quienes responden por el resultado (Anexo~\ref{anx:raise}), como pide la posición conjunta de Cochrane, Campbell, JBI y CEE \parencite{flemyng2025}.
 
 \paragraph{Roles.} El \textbf{Revisor A} actuó como metodólogo bibliométrico y revisor sistemático, con prioridad en la consistencia. El \textbf{Revisor B} actuó como auditor experto en educación matemática e IA, con prioridad en la validez, y trabajó sin ver las decisiones de A. Los dos aplicaron el mismo protocolo, en las versiones que se indican más adelante. En el cribado y la auditoría usaron modelos distintos: A, Claude Haiku; B, Claude Sonnet. Los roles y las instrucciones de cada fase están en \texttt{docs/4\_revisores\_ia.md} del repositorio.
 
-\paragraph{Calibración.} Antes del cribado, el autor y los dos revisores leyeron por separado \CifCalN{} registros elegidos al azar. El protocolo esperaba un $\kappa$ de \textcite{cohen1960} de al menos 0,7. El resultado fue $\kappa=\CifKappaCalAutorA$ entre el autor y A, y $\kappa=\CifKappaCalAutorB$ entre el autor y B. Entre A y B fue $\kappa=\CifKappaCalAB$, pero en esta fase ambos usaban el mismo modelo, así que ese valor no muestra acuerdo entre lectores independientes. El autor incluyó \CifCalAutorInc{} registros, y cada revisor, \CifCalRevInc. Los \CifCalDesac{} desacuerdos sobre incluir tuvieron cinco causas:
+\paragraph{Calibración.} Antes del cribado, uno de los autores y los dos revisores leyeron por separado \CifCalN{} registros elegidos al azar. El protocolo esperaba un $\kappa$ de \textcite{cohen1960} de al menos 0,7. El resultado fue $\kappa=\CifKappaCalAutorA$ entre uno de los autores y A, y $\kappa=\CifKappaCalAutorB$ entre ese autor y B. Entre A y B fue $\kappa=\CifKappaCalAB$, pero en esta fase ambos usaban el mismo modelo, así que ese valor no muestra acuerdo entre lectores independientes. Ese autor incluyó \CifCalAutorInc{} registros, y cada revisor, \CifCalRevInc. Los \CifCalDesac{} desacuerdos sobre incluir tuvieron cinco causas:
 \begin{itemize}
-\item el autor infirió datos originales que el resumen no declaraba, y los revisores excluyeron por E4 (\CifCalEDatos{} registros);
+\item ese autor infirió datos originales que el resumen no declaraba, y los revisores excluyeron por E4 (\CifCalEDatos{} registros);
 \item la IA se declaraba sin describirla, y los revisores marcaron duda (\CifCalEDecl);
 \item el estudio recogía percepciones o autorreportes, y los revisores excluyeron por E9 (\CifCalEPercep);
-\item los revisores incluyeron estudios de analítica predictiva que el autor dejaba fuera (\CifCalEAnal);
+\item los revisores incluyeron estudios de analítica predictiva que ese autor dejaba fuera (\CifCalEAnal);
 \item ninguna regla cubría las respuestas de estudiantes generadas por IA (\CifCalERegla).
 \end{itemize}
-De ahí salieron las reglas de las versiones 2.6 y 2.7. El autor revisó después sus decisiones, ya con los desacuerdos a la vista, y el acuerdo subió a $\kappa=\CifKappaCalRevA$; ese valor no es independiente. Por el plazo de entrega, la calibración no se repitió con las reglas nuevas.
+De ahí salieron las reglas de las versiones 2.6 y 2.7. Ese autor revisó después sus decisiones, ya con los desacuerdos a la vista, y el acuerdo subió a $\kappa=\CifKappaCalRevA$; ese valor no es independiente. Por el plazo de entrega, la calibración no se repitió con las reglas nuevas.
 
-\paragraph{Cribado.} A leyó los \CifLeidos{} registros en \CifLotesA{} lotes, con la versión 2.7 del protocolo: incluyó \CifAInc, excluyó \CifAExc{} y dejó \CifADud{} dudosos. El autor fijó luego reglas para los patrones de duda que se repetían (versión 2.8). Tras aplicarlas quedaron \CifACorInc{} incluidos, \CifACorExc{} excluidos, \CifACorDud{} dudosos y \CifDuplicadosLectura{} duplicados.
+\paragraph{Cribado.} A leyó los \CifLeidos{} registros en \CifLotesA{} lotes, con la versión 2.7 del protocolo: incluyó \CifAInc, excluyó \CifAExc{} y dejó \CifADud{} dudosos. Los autores fijaron luego reglas para los patrones de duda que se repetían (versión 2.8). Tras aplicarlas quedaron \CifACorInc{} incluidos, \CifACorExc{} excluidos, \CifACorDud{} dudosos y \CifDuplicadosLectura{} duplicados.
 
 \paragraph{Auditoría.} La verificación por muestra sigue la lógica de las revisiones rápidas \parencite{garritty2021}. B leyó, con la versión 2.8, una muestra estratificada de \CifBMuestra{} registros: todos los dudosos (\CifBDud), el 20\,\% de los incluidos (\CifBInc) y el 20\,\% de los excluidos (\CifBExc). En los \CifKappaAudN{} registros en que ambos tomaron una decisión firme, el acuerdo fue del \pc{\CifAcuerdoAud}, con $\kappa=\CifKappaAud$. Este valor describe la muestra, cuya composición es artificial, y no el corpus completo. B incluyó \CifBExcHalla{} de los \CifBExc{} excluidos de A, y excluyó \CifBIncExcluye{} de sus \CifBInc{} incluidos, sobre todo por E9, el criterio que se había endurecido entre una versión y otra.
 
 Por esa razón la auditoría se amplió a los \CifBAmp{} incluidos de A que B no había leído y cuyo diseño podía caer en E9 (encuesta, cualitativo, mixto o no especificado). B incluyó \CifBAmpInc, excluyó \CifBAmpExc{} y dudó en \CifBAmpDud. Al sumar esta ampliación, dirigida a los casos de mayor riesgo, el acuerdo baja a $\kappa=\CifKappaAmp$ ($n=\CifKappaAmpN$). Los otros \CifViaSinReleer{} incluidos de A, de diseño experimental, cuasiexperimental, evaluado o de evaluación de sistema, se mantuvieron sin segunda lectura.
 
-La Figura~\ref{fig:proceso} resume quién decidió en cada paso y con cuántos registros.
-
-\begin{figure}[p]
+\begin{figure}[!htbp]
 \centering
 \includegraphics[width=\textwidth]{proceso.pdf}
 \caption{Proceso de selección: pasos, responsables y número de registros. Entre paréntesis, los scripts de cada paso (\texttt{codigo/} del repositorio).}\label{fig:proceso}
 \end{figure}
 
+La Figura~\ref{fig:proceso} resume quién decidió en cada paso y con cuántos registros.
+
 \paragraph{Resolución.} Se aplicaron cuatro reglas:
 \begin{enumerate}
 \item En los dudosos de A decidió B: incluyó \CifBDudInc{} y excluyó \CifBDudExc.
 \item Los \CifDesacENueve{} desacuerdos por E9 se resolvieron a favor de B, que aplicó la versión vigente de la regla.
-\item Los otros \CifDesacAutor{} desacuerdos los resolvió el autor con el resumen a la vista: \CifGanaA{} a favor de A y \CifGanaB{} a favor de B.
+\item Los otros \CifDesacAutor{} desacuerdos los resolvieron los autores con el resumen a la vista: \CifGanaA{} a favor de A y \CifGanaB{} a favor de B.
 \item Regla DD: un registro que seguía dudoso tras los dos revisores se excluyó y se reporta aparte. Son \CifDD: \CifBDudDud{} dudosos para ambos y \CifDDInc{} que A incluyó y B dejó en duda.
 \end{enumerate}
 
-\paragraph{Validación posterior.} Con las decisiones ya cerradas, el autor leyó a ciegas \CifValN{} registros nuevos del corpus, elegidos al azar entre los que no había visto en la calibración ni en la resolución, y su decisión se comparó con la decisión final del proceso. El autor incluyó \CifValAutorInc{} y la decisión final, \CifValFinalInc; hubo \CifValDesac{} desacuerdos sobre incluir. El acuerdo fue de \CifValAcuerdo{} y $\kappa=\CifValKappa$, con un intervalo de confianza del 95\,\% por \emph{bootstrap} percentil (\CifValRemuestreos{} remuestreos de registros) de \CifValIcInf{} a \CifValIcSup{} (script 36; detalle por registro en \texttt{resultados/tablas/validacion.csv} del repositorio). La Tabla~\ref{tab:kappas} reúne los tres momentos en que se midió el acuerdo con el autor.
+\paragraph{Validación posterior.} Con las decisiones ya cerradas, uno de los autores leyó a ciegas \CifValN{} registros nuevos del corpus, elegidos al azar entre los que no había visto en la calibración ni en la resolución, y su decisión se comparó con la decisión final del proceso. Ese autor incluyó \CifValAutorInc{} y la decisión final, \CifValFinalInc; hubo \CifValDesac{} desacuerdos sobre incluir. El acuerdo fue de \CifValAcuerdo{} y $\kappa=\CifValKappa$, con un intervalo de confianza del 95\,\% por \emph{bootstrap} percentil (\CifValRemuestreos{} remuestreos de registros) de \CifValIcInf{} a \CifValIcSup{} (script 36; detalle por registro en \texttt{resultados/tablas/validacion.csv} del repositorio). La Tabla~\ref{tab:kappas} reúne los tres momentos en que se midió el acuerdo con uno de los autores.
 
 \begin{table}[ht]
 \centering\small
-\caption{Acuerdo entre el autor y el proceso de selección (incluir frente a no incluir).}\label{tab:kappas}
+\caption{Acuerdo entre uno de los autores y el proceso de selección (incluir frente a no incluir).}\label{tab:kappas}
 \begin{tabular}{@{}L{5.2cm}L{6.6cm}rr@{}}
 \toprule
 Momento & Comparación & $n$ & $\kappa$ \\
 \midrule
-Calibración inicial (versión 2.5) & Autor frente a A y frente a B, decisiones independientes & \CifCalN & \CifKappaCalAutorA \\
-Tras la discusión & Autor, con los desacuerdos a la vista, frente a A & \CifCalN & \CifKappaCalRevA \\
-Validación posterior (versión final) & Autor a ciegas frente a la decisión final & \CifValN & \CifValKappa{} (\CifValIcInf{} a \CifValIcSup) \\
+Calibración inicial (versión 2.5) & Uno de los autores frente a A y frente a B, decisiones independientes & \CifCalN & \CifKappaCalAutorA \\
+Tras la discusión & Uno de los autores, con los desacuerdos a la vista, frente a A & \CifCalN & \CifKappaCalRevA \\
+Validación posterior (versión final) & Uno de los autores, a ciegas, frente a la decisión final & \CifValN & \CifValKappa{} (\CifValIcInf{} a \CifValIcSup) \\
 \bottomrule
 \end{tabular}
 \par\footnotesize El valor tras la discusión no es independiente. Entre paréntesis, el intervalo de confianza del 95\,\% por \emph{bootstrap}.
 \end{table}
 
+\FloatBarrier
 \subsection{Extracción de datos en la lectura}
 La extracción se hizo en la misma lectura, con un libro de códigos cerrado: nivel, subrama, contenido, área, función, uso evaluativo, método, usuario de la IA, tipo de IA, tipo de dato y diseño (\texttt{docs/2\_protocolo.md} del repositorio). La subrama, el tipo de IA, el uso evaluativo y el método admiten varias etiquetas, y el nivel también cuando el estudio declara más de uno. El año, el país, el idioma y el tipo documental vienen de los metadatos. Se conserva la codificación del revisor cuya decisión prevaleció; si los dos incluyeron el registro, la de A.
 
@@ -265,6 +272,7 @@ La Tabla~\ref{tab:acuerdo} muestra en cuántos de los \CifViaAB{} registros incl
 \tabla{paper_acuerdo_campos}
 \end{table}
 
+\FloatBarrier
 \subsection{Extracción de resultados y metodología}
 Para describir qué encontraron los estudios y cómo lo midieron, se extrajeron cinco campos más del núcleo: resultado, sentido, diseño, temporalidad y análisis (Tabla~\ref{tab:definiciones}). Como los resúmenes omiten a menudo la temporalidad, el análisis y el detalle de los resultados, la extracción fue híbrida.
 
@@ -282,6 +290,7 @@ Con el mismo modelo, el texto completo informa la temporalidad en \CifFbFuenteTe
 \tabla{resumen_vs_texto}
 \end{table}
 
+\FloatBarrier
 \subsection{Corpus, núcleo y análisis}
 El análisis distingue dos niveles. El \textbf{corpus} son los \CifCorpus{} registros que pasaron los filtros por script y tenían resumen, es decir, los que leyeron los revisores. El \textbf{núcleo} son los \CifNucleo{} estudios del corpus que se incluyeron tras la lectura y la resolución de desacuerdos. La producción por año y los países se presentan para los dos niveles. Los concentrados por nivel, subrama, currículo y método, y el cruce de la función con el usuario de la IA, se calculan sobre el núcleo, porque solo sus estudios tienen codificación completa. Un borrador anterior definía un tercer nivel, los estudios del núcleo con datos de personas y diseño experimental o cuasiexperimental; se descartó porque dejaba fuera casi todos los estudios evaluativos, que se hacen sobre todo con datos de sistema.
 
@@ -297,10 +306,12 @@ El análisis descriptivo usa frecuencias, porcentajes y tablas de contingencia. 
 
 El procesamiento (filtros, $\kappa$, consolidación de decisiones, extracción del texto de los PDF, comparaciones, tablas, pruebas, ACM y figuras) se ejecutó en el proyecto y se verificó con una segunda ejecución en Claude Science (Anthropic), con los scripts de las fases de selección, extracción y análisis. Las tablas resultaron idénticas byte a byte a las del proyecto. Algunos textos extraídos de los PDF difirieron en detalles menores de extracción, probablemente por la versión de la librería; los agentes leyeron la versión del proyecto. La lectura de resúmenes y textos la hicieron agentes de Claude en el proyecto, porque Claude Science no está disponible dentro de los proyectos (Anexo~\ref{anx:raise}).
 
+\FloatBarrier
 \subsection{Repositorio y licencias de las bases}
 Los datos, el código y la documentación del estudio están en un repositorio público (\repourl; el Anexo~\ref{anx:repositorio} describe su contenido). Incluye el protocolo con el libro de códigos, el registro fechado de decisiones, los roles e instrucciones de los revisores de IA, la bitácora, los scripts numerados y, para cada uno de los \CifCorpus{} registros del corpus, su DOI (o el EID de Scopus si no tiene DOI), la decisión final con su código y la codificación. Los metadatos bibliográficos y los resúmenes que se publican son los de OpenAlex, que se distribuyen con licencia CC0.
 
 No se publican las exportaciones de Scopus ni de Dimensions, porque sus términos de uso no permiten redistribuir los registros exportados, ni los PDF de los textos completos, que tienen licencias variadas; de estos se publican el DOI y la dirección de descarga. Por eso la reproducibilidad tiene dos niveles. El análisis se reproduce de forma exacta desde los datos publicados: un script regenera en orden las tablas y las figuras. La búsqueda, en cambio, solo se puede repetir de forma aproximada con las ecuaciones del Anexo~\ref{anx:ecuaciones}, porque el contenido de las bases cambia con el tiempo y las exportaciones de Scopus y Dimensions requieren acceso propio. En el repositorio, el título, los autores y la revista son los de OpenAlex; los registros que no están en OpenAlex se identifican por su DOI (o por su identificador de OpenAlex, arXiv o Scopus). La única institución colombiana que solo constaba en la exportación de Scopus se anotó a partir del propio artículo (\texttt{datos/cribado/correcciones\_institucion.csv}), de modo que las cifras del análisis coinciden con las de este documento.
+\FloatBarrier
 
 \section{Resultados}
 \subsection{Selección de estudios}
@@ -312,6 +323,7 @@ La Figura~\ref{fig:prisma} muestra el flujo. De \CifBusqueda{} registros quedaro
 \caption{Diagrama de flujo PRISMA 2020 adaptado. El nivel educativo se muestra como clasificación del núcleo, no como filtro.}\label{fig:prisma}
 \end{figure}
 
+\FloatBarrier
 \subsection{Producción y periodos}
 El corpus contiene \CifCorpusArticulos{} artículos de revista, \CifCorpusPreprints{} preprints y \CifCorpusSinFuente{} documentos declarados como artículos cuya fuente no se pudo verificar; en el núcleo son \CifArticulos, \CifPreprints{} y \CifSinFuente. Por idioma, el corpus tiene \CifCorpusIdiEn{} registros en inglés, \CifCorpusIdiEs{} en español y \CifCorpusIdiPt{} en portugués, y el núcleo, \CifIdiEn, \CifIdiEs{} y \CifIdiPt. En el corpus, la producción pasa de \CifCorpusAnioVeintiTres{} registros en 2023 a \CifCorpusAnioVeintiCuatro{} en 2024, \CifCorpusAnioVeintiCinco{} en 2025 y \CifCorpusAnioVeintiSeis{} en 2026, año incompleto a la fecha de búsqueda; en el núcleo, de \CifAnioVeintiTres{} a \CifAnioVeintiCuatro, \CifAnioVeintiCinco{} y \CifAnioVeintiSeis{} (Figura~\ref{fig:produccion}). Hay además \CifCorpusAnioVeintiSiete{} registros del corpus en prensa fechados en 2027, \CifAnioVeintiSiete{} de ellos en el núcleo.
 
@@ -335,10 +347,11 @@ En el corpus, \CifCorpusPre{} registros (\pc{\CifCorpusPreP}) son de 2020 a 2022
 \tabla{paper_tipo_ia_periodo}
 \end{table}
 
+\FloatBarrier
 \subsection{Distribución geográfica}
 En el corpus se conoce el país de \CifCorpusConPais{} registros y faltan \CifCorpusSinPais; aparecen \CifCorpusPaises{} países o territorios. En el núcleo se conoce el de \CifConPais{} estudios, faltan \CifSinPais{} y aparecen \CifPaises{} (Figura~\ref{fig:mapa}). En los dos niveles encabezan la lista Indonesia (\CifCorpusPaisIndonesia{} registros del corpus y \CifPaisIndonesia{} del núcleo) y Estados Unidos (\CifCorpusPaisEstadosUnidos{} y \CifPaisEstadosUnidos); al menos uno de los dos figura en el \pc{\CifCorpusPaisTopDosP} del corpus y en el \pc{\CifPaisTopDosP} del núcleo. En el corpus les siguen China (\CifCorpusPaisChina) y Brasil (\CifCorpusPaisBrasil); en el núcleo, Turquía (\CifPaisTurquia) y China (\CifPaisChina) (Tabla~\ref{tab:paises}). En América Latina, los países con más registros son Brasil, Ecuador (\CifCorpusPaisEcuador{} en el corpus, \CifPaisEcuador{} en el núcleo) y México (\CifCorpusPaisMexico{} y \CifPaisMexico); Colombia tiene \CifCorpusPaisColombia{} y \CifPaisColombia.
 
-\begin{figure}[ht]
+\begin{figure}[!htbp]
 \centering
 \includegraphics[width=\textwidth]{fig_mapa_paises.pdf}
 \caption{Registros por país de afiliación de los autores, con conteo completo: a) corpus ($n=\CifCorpus$); b) núcleo ($n=\CifNucleo$). En el corpus hay \CifCorpusPaisesNoDib{} territorios con registros que no se dibujan porque la cartografía de base (Natural Earth, escala 1:110\,m) no los incluye; entre ellos, Hong Kong.}\label{fig:mapa}
@@ -350,6 +363,7 @@ En el corpus se conoce el país de \CifCorpusConPais{} registros y faltan \CifCo
 \tabla{paper_paises}
 \end{table}
 
+\FloatBarrier
 \subsection{Colombia}
 \CifColCorpus{} registros del corpus tienen al menos un autor con afiliación colombiana, y \CifColNucleo{} de ellos están en el núcleo. Un registro se retiró de la lista porque la base asignaba a Colombia una afiliación ambigua («Universidad de Córdoba») que corresponde a España; la corrección del país consta en \texttt{datos/cribado/correcciones\_pais.csv} del repositorio. La lista de los registros, con su decisión final y una frase sobre lo que aborda cada uno, escrita por un agente (Revisor A) a partir del resumen, está en \texttt{resultados/tablas/colombia.csv}. Las cifras de esta sección salen de \texttt{codigo/4\_analisis/21\_colombia.py}.
 
@@ -357,11 +371,11 @@ En el corpus se conoce el país de \CifCorpusConPais{} registros y faltan \CifCo
 
 \paragraph{Instituciones y ciudades.} Las instituciones colombianas se identificaron en los \CifColCorpus{} registros: son \CifColResInstitucionesDistintas{} instituciones en \CifColCiudades{} ciudades (Figura~\ref{fig:colombia}). Ninguna institución tiene más de \CifColResInstitucionesConMasRegistrosN{} registros (la Universidad del Atlántico). Barranquilla reúne \CifColResCiudadBarranquilla{} registros y Bogotá \CifColResCiudadBogota; las demás ciudades tienen uno o dos. Hay \CifColInternacional{} colaboraciones internacionales (coautores con afiliación fuera de Colombia; conteo completo) y \CifColResColaboracionNacional{} tienen solo autores colombianos.
 
-\paragraph{De qué tratan y por qué se excluyen.} De los \CifColExcluidos{} registros excluidos, \CifColECuatro{} lo fueron por no aportar datos originales (E4), \CifColENueve{} por ser estudios de percepción sin tarea matemática (E9) y \CifColResCodigoEUno{} por no usar IA o usarla de forma tangencial (E1). Según la columna \emph{aborda}, los E4 son sobre todo revisiones o mapeos de literatura (\CifColResCodigoTipoECuatroRevision), además de análisis conceptuales o teóricos (\CifColResCodigoTipoECuatroTeorico), un ensayo sin método ni datos (\CifColResCodigoTipoECuatroEnsayo) y una propuesta pedagógica sin evaluación (\CifColResCodigoTipoECuatroPropuesta); los E9 recogen percepciones de docentes en formación y en ejercicio (Tabla~\ref{tab:colexclusion}). Entre las revisiones hay dos trabajos relacionados de los mismos autores y sobre el mismo tema, las oportunidades de aprendizaje de matemáticas con IA en contextos rurales (R10156 y R10157): son revisiones analíticas de casos publicados, no estudios de casos propios. El tipo de trabajo se asignó con una regla de palabras clave sobre la columna \emph{aborda}, documentada en el script, y el autor corrigió \CifColResTipoCorregidosRegistros{} asignaciones al revisarla (\texttt{datos/cribado/correcciones\_tipo\_colombia.csv}).
+\paragraph{De qué tratan y por qué se excluyen.} De los \CifColExcluidos{} registros excluidos, \CifColECuatro{} lo fueron por no aportar datos originales (E4), \CifColENueve{} por ser estudios de percepción sin tarea matemática (E9) y \CifColResCodigoEUno{} por no usar IA o usarla de forma tangencial (E1). Según la columna \emph{aborda}, los E4 son sobre todo revisiones o mapeos de literatura (\CifColResCodigoTipoECuatroRevision), además de análisis conceptuales o teóricos (\CifColResCodigoTipoECuatroTeorico), un ensayo sin método ni datos (\CifColResCodigoTipoECuatroEnsayo) y una propuesta pedagógica sin evaluación (\CifColResCodigoTipoECuatroPropuesta); los E9 recogen percepciones de docentes en formación y en ejercicio (Tabla~\ref{tab:colexclusion}). Entre las revisiones hay dos trabajos relacionados de los mismos autores y sobre el mismo tema, las oportunidades de aprendizaje de matemáticas con IA en contextos rurales (R10156 y R10157): son revisiones analíticas de casos publicados, no estudios de casos propios. El tipo de trabajo se asignó con una regla de palabras clave sobre la columna \emph{aborda}, documentada en el script, y los autores corrigieron \CifColResTipoCorregidosRegistros{} asignaciones al revisarla (\texttt{datos/cribado/correcciones\_tipo\_colombia.csv}).
 
 \begin{table}[ht]
 \centering\small
-\caption{Registros colombianos excluidos, por código de exclusión y tipo de trabajo (regla de palabras clave sobre la columna \emph{aborda}). $^\dagger$ Tipo corregido por el autor.}\label{tab:colexclusion}
+\caption{Registros colombianos excluidos, por código de exclusión y tipo de trabajo (regla de palabras clave sobre la columna \emph{aborda}). $^\dagger$ Tipo corregido por los autores.}\label{tab:colexclusion}
 \tabla{colombia_exclusion}
 \end{table}
 
@@ -369,12 +383,13 @@ En el corpus se conoce el país de \CifCorpusConPais{} registros y faltan \CifCo
 
 \paragraph{Evaluación.} Ningún estudio colombiano del núcleo tiene función evaluativa. En el corpus, \CifColResAbordaEvaluacionRegistros{} registro trata la evaluación: R05515, un marco de evaluación formativa automatizada para cursos de matemáticas con retroalimentación sobre errores comunes, que se excluyó por el código E1.
 
-\begin{figure}[ht]
+\begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.75\textwidth]{fig_mapa_colombia.pdf}
 \caption{Registros con afiliación colombiana por ciudad de la institución (sede registrada en ROR), en el corpus ($n=\CifColCorpus$) y en el núcleo ($n=\CifColNucleo$). Un registro con instituciones de varias ciudades cuenta en cada una.}\label{fig:colombia}
 \end{figure}
 
+\FloatBarrier
 \subsection{Concentrados del núcleo}
 En el núcleo, la IA la usa solo el estudiante en \CifNucUsuarioIaEstudiante{} estudios (\pc{\CifNucUsuarioIaEstudianteP}), solo el docente en \CifNucUsuarioIaDocente{} y ambos en \CifNucUsuarioIaAmbos. Por el diseño codificado en la lectura (la extracción de resultados lo volvió a clasificar con la lista de la versión 3.0; ver más adelante), hay \CifNucDisenoCualitativo{} estudios cualitativos, \CifNucDisenoCuasi{} cuasiexperimentales, \CifNucDisenoEvaluacionSistema{} evaluaciones de sistema, \CifNucDisenoExperimental{} experimentales, \CifNucDisenoMixto{} mixtos y \CifNucDisenoEncuesta{} encuestas.
 
@@ -430,14 +445,15 @@ En el núcleo, la IA la usa solo el estudiante en \CifNucUsuarioIaEstudiante{} e
 \end{minipage}
 \end{table}
 
+\FloatBarrier
 \subsection{Función y usuario de la IA}
 En el núcleo, \CifNucFuncionDidactica{} estudios tienen función didáctica (\pc{\CifNucFuncionDidacticaP}), \CifNucFuncionEvaluativa{} evaluativa (\pc{\CifNucFuncionEvaluativaP}) y \CifNucFuncionAmbas{} ambas.
 
-\paragraph{La lente función $\times$ usuario.} La función dice para qué se usa la IA (enseñar o aprender, en la función didáctica; calificar, retroalimentar, diagnosticar o generar ítems, en la evaluativa) y el usuario dice quién la maneja en el estudio: el estudiante, el docente o ambos (Tabla~\ref{tab:definiciones}). La dicotomía didáctico/evaluativo del encargo agrupa en la función didáctica dos situaciones de aula distintas: el docente que usa la IA para planear o conducir su enseñanza y el estudiante que la usa para aprender. Por eso, al cruzar la función con el usuario, la función didáctica se divide en \emph{enseñanza} (didáctica y docente) y \emph{aprendizaje} (didáctica y estudiante), y la evaluativa se conserva como \emph{evaluación}. El par didáctico/evaluativo pasa así a la terna enseñanza–aprendizaje–evaluación, que es la que usan el diagrama de flujo, las temáticas y el ACM. En el diagrama la evaluación no se separa por usuario (decisión del autor); esa separación está en la Tabla~\ref{tab:funcionusuario} y en la figura \texttt{resultados/figuras/fig\_funcion\_usuario.pdf} del repositorio.
+\paragraph{La lente función $\times$ usuario.} La función dice para qué se usa la IA (enseñar o aprender, en la función didáctica; calificar, retroalimentar, diagnosticar o generar ítems, en la evaluativa) y el usuario dice quién la maneja en el estudio: el estudiante, el docente o ambos (Tabla~\ref{tab:definiciones}). La dicotomía didáctico/evaluativo del encargo agrupa en la función didáctica dos situaciones de aula distintas: el docente que usa la IA para planear o conducir su enseñanza y el estudiante que la usa para aprender. Por eso, al cruzar la función con el usuario, la función didáctica se divide en \emph{enseñanza} (didáctica y docente) y \emph{aprendizaje} (didáctica y estudiante), y la evaluativa se conserva como \emph{evaluación}. El par didáctico/evaluativo pasa así a la terna enseñanza–aprendizaje–evaluación, que es la que usan el diagrama de flujo, las temáticas y el ACM. En el diagrama la evaluación no se separa por usuario (decisión de los autores); esa separación está en la Tabla~\ref{tab:funcionusuario} y en la figura \texttt{resultados/figuras/fig\_funcion\_usuario.pdf} del repositorio.
 
 \paragraph{Cómo leer el diagrama.} La Figura~\ref{fig:sankey} es un diagrama de flujo (Sankey) con tres columnas que se leen de izquierda a derecha. La primera es el usuario de la IA (estudiante, docente o ambos); la segunda, la función (enseñanza y aprendizaje en azul, evaluación en naranja), y la tercera, los cuatro métodos de enseñanza más frecuentes de cada función didáctica o los usos de la evaluación, con \emph{otros} y \emph{sin dato}. Cada banda une una categoría con la siguiente y su grosor es proporcional al número de estudios que hacen ese recorrido. Como varios campos admiten más de una etiqueta, un estudio puede aportar a varias bandas: el usuario \emph{ambos} se reparte entre enseñanza y aprendizaje, la función \emph{ambas} va a su función didáctica y a la evaluación, y un estudio con dos métodos alimenta dos bandas. Por eso la salida de un nodo puede superar su entrada; el número entre paréntesis en cada nodo es el de estudios distintos. El diagrama responde a una pregunta descriptiva: en el núcleo, ¿quién usa la IA, para qué función y con qué método o uso evaluativo?
 
-\begin{figure}[!hbp]
+\begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.9\textwidth,height=0.62\textheight,keepaspectratio]{fig_sankey_funcion.pdf}
 \caption{Del usuario de la IA a la función y al método o uso evaluativo en el núcleo ($n=\CifNucleo$). El grosor de cada banda es el número de estudios. Azul: funciones didácticas (enseñanza = didáctica y docente; aprendizaje = didáctica y estudiante); naranja: evaluación, sin separar por usuario. En la tercera columna se muestran los cuatro métodos (o usos evaluativos) más frecuentes de cada función; \emph{otros} reúne los estudios con alguna etiqueta distinta y \emph{sin dato}, los que no especifican ninguna. Un estudio multietiqueta aporta a varias bandas: el usuario \emph{ambos} va a enseñanza y a aprendizaje, la función \emph{ambas} va a su función didáctica y a evaluación, y un estudio con varios métodos o usos aporta a cada uno. Entre paréntesis, el número de estudios de cada nodo; por las bandas múltiples, un nodo puede ser más alto que ese número y su salida puede superar su entrada.}\label{fig:sankey}
@@ -465,6 +481,7 @@ Las dos funciones se estudian con datos distintos (Tabla~\ref{tab:funciondato}).
 \tabla{funcion_tipo_dato}
 \end{table}
 
+\FloatBarrier
 \subsection{Tablas de contingencia del núcleo}
 Las Tablas~\ref{tab:ctnivel}, \ref{tab:ctarea} y~\ref{tab:ctmetodo} cruzan la función con el nivel, el área y el método. Con \CifNucFuncionEvaluativa{} estudios evaluativos y \CifNucFuncionAmbas{} con ambas funciones, las columnas no didácticas tienen pocos casos por celda. En la mayoría de los estudios evaluativos el resumen no especifica un método de enseñanza, porque el campo describe cómo se enseña.
 
@@ -488,11 +505,13 @@ Las Tablas~\ref{tab:ctnivel}, \ref{tab:ctarea} y~\ref{tab:ctmetodo} cruzan la fu
 \tabla{contingencia_metodo_funcion}
 \end{table}
 
+\FloatBarrier
 \subsection{Diseños y resultados reportados}
 Según los resúmenes del núcleo, los diseños más frecuentes son el cuasiexperimental (\CifFbResDisenoCuasi{} estudios), el cualitativo (\CifFbResDisenoCualitativo) y la evaluación de sistema (\CifFbResDisenoEvaluacionSistema); siguen el mixto (\CifFbResDisenoMixto), el correlacional (\CifFbResDisenoCorrelacional), el experimental (\CifFbResDisenoExperimental) y la encuesta descriptiva (\CifFbResDisenoEncuesta), y \CifFbResDisenoNe{} resúmenes no lo informan. La temporalidad no se informa en \CifFbResTemporalidadNe{} resúmenes (\pc{\CifFbResNeTemporalidad}); entre los que la informan predomina la medición antes y después (\CifFbResTemporalidadPrePost), frente a \CifFbResTemporalidadLongitudinal{} estudios longitudinales y \CifFbResTemporalidadTransversal{} transversales. El análisis más frecuente es la comparación entre grupos o momentos (\CifFbResAnalisisComparacion), seguido de la categorización cualitativa (\CifFbResAnalisisCategorizacion), el análisis descriptivo (\CifFbResAnalisisDescriptivo), las métricas de sistema (\CifFbResAnalisisMetricasSistema) y la correlación (\CifFbResAnalisisCorrelacion); \CifFbResAnalisisNe{} resúmenes no lo informan.
 
 En cuanto al sentido de los resultados, \CifFbResSentidoFavorable{} resúmenes reportan que la IA mejora lo medido, \CifFbResSentidoMixto{} un resultado mixto, \CifFbResSentidoSinEfecto{} ningún efecto y \CifFbResSentidoDesfavorable{} un efecto desfavorable; \CifFbResSentidoNoReporta{} (\pc{\CifFbResNeSentido}) no dicen en qué sentido van. Estas cifras describen lo que declaran los resúmenes. No se evaluó la calidad metodológica ni el riesgo de sesgo de los estudios, de modo que no son una estimación de la eficacia de la IA.
 
+\FloatBarrier
 \subsection{Resultados por temática}
 Al cruzar el área con la función-usuario resultan \CifFcTematicas{} temáticas, \CifFcTematicasCinco{} de ellas con cinco estudios o más (Tabla~\ref{tab:tematicas}; la tabla completa, con tres resultados típicos por temática, está en \texttt{resultados/tablas/tematicas.csv} del repositorio). Las dos más grandes no tienen área declarada: el aprendizaje (\CifFcTemNeAprendizaje{} estudios) y la enseñanza (\CifFcTemNeEnsenanza). Con área declarada, todas las temáticas de diez estudios o más corresponden al aprendizaje o a la enseñanza: álgebra (\CifFcTemAlgebraAprendizaje), cálculo (\CifFcTemCalculoAprendizaje), geometría (\CifFcTemGeometriaAprendizaje), números (\CifFcTemNumerosAprendizaje), varias áreas (\CifFcTemVariasAprendizaje), estadística y probabilidad (\CifFcTemEstadisticaProbabilidadAprendizaje) y modelación (\CifFcTemModelacionAprendizaje) en el aprendizaje, y números (\CifFcTemNumerosEnsenanza), álgebra (\CifFcTemAlgebraEnsenanza) y geometría (\CifFcTemGeometriaEnsenanza) en la enseñanza. La evaluación por el docente sin área declarada reúne \CifFcTemNeEvalDocente{} estudios, y la evaluación por el estudiante sin área declarada, \CifFcTemNeEvalEstudiante.
 
@@ -504,6 +523,7 @@ En la mayoría de las temáticas de aprendizaje el diseño más frecuente es el 
 \tabla{paper_tematicas}
 \end{table}
 
+\FloatBarrier
 \subsection{Asociación entre variables}
 La Tabla~\ref{tab:asociacion} presenta las diez pruebas. Tras el ajuste de Holm se mantienen cinco asociaciones: la función-usuario con el diseño ($V=\CifFcAsFuDisenoV$, $n=\CifFcAsFuDisenoN$), el nivel con el área ($V=\CifFcAsNivelAreaV$, $n=\CifFcAsNivelAreaN$), el nivel con la función-usuario ($V=\CifFcAsNivelFuV$, $n=\CifFcAsNivelFuN$), el diseño con el sentido ($V=\CifFcAsDisenoSentidoV$, $p$ ajustado $=\CifFcAsDisenoSentidoPHolm$, $n=\CifFcAsDisenoSentidoN$) y el nivel con el diseño ($V=\CifFcAsNivelDisenoV$, $p$ ajustado $=\CifFcAsNivelDisenoPHolm$, $n=\CifFcAsNivelDisenoN$). El área con la función-usuario ($p=\CifFcAsAreaFuP$) y la función-usuario con el sentido ($p=\CifFcAsFuSentidoP$) eran significativas antes del ajuste y dejan de serlo después (\CifFcAsAreaFuPHolm{} y \CifFcAsFuSentidoPHolm). El área con el diseño, el área con el sentido y el nivel con el sentido no muestran asociación.
 
@@ -515,8 +535,15 @@ Las pruebas que incluyen el área usan solo los estudios que la declaran, y las 
 \tabla{asociacion}
 \end{table}
 
+\FloatBarrier
 \subsection{Análisis de correspondencias múltiples}
 El ACM específico usa los \CifFcAcmN{} estudios del núcleo y \CifFcAcmK{} categorías activas. Pasaron a pasivas \CifFcAcmNPasivas{} categorías (Tabla~\ref{tab:acmpasivas}): las \CifFcAcmPasivasNe{} \emph{no especifica} y \CifFcAcmPasivasMenor{} con menos del 5\,\% de los estudios, entre ellas los diseños experimental, correlacional y de encuesta, el posgrado y el PLN para evaluación. La primera dimensión tiene una inercia bruta del \pc{\CifFcAcmIneUno} y corregida de \pc{\CifFcAcmBenzUno}; la segunda, \pc{\CifFcAcmIneDos} y \pc{\CifFcAcmBenzDos}, y la tercera baja a \pc{\CifFcAcmBenzTres} corregida (Tabla~\ref{tab:acminercia}). Por eso se interpretan las dos primeras (Figura~\ref{fig:acm}). Se comentan las categorías cuya contribución supera el promedio, \pc{\CifFcAcmPromCtr} (100 entre \CifFcAcmK).
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.86\textheight,keepaspectratio]{fig_acm.pdf}
+\caption{Mapa factorial del ACM específico del núcleo ($n=\CifFcAcmN$), dimensiones 1 y 2, con la misma escala en los dos ejes de cada panel. a) Categorías activas; solo se rotulan las que contribuyen más que el promedio (\pc{\CifFcAcmPromCtr}) a alguna de las dos dimensiones. b) Suplementarias (área y sentido, triángulos) y pasivas (cuadrados, en cursiva); el panel b amplía la zona central, y el PLN para evaluación, que queda fuera, se indica en el borde con su coordenada. El color indica la variable y el tamaño, el número de estudios.}\label{fig:acm}
+\end{figure}
 
 La lectura que sigue es descriptiva: para cada dimensión se dice qué categorías activas la construyen (las que contribuyen más que el promedio, con el signo de su coordenada), qué oposición expresan entre los estudios y dónde caen las suplementarias y las pasivas. Después se examinan las categorías más alejadas del centro con los estudios que las forman (Tabla~\ref{tab:acmextremos}). La interpretación de esas oposiciones queda para la Discusión.
 
@@ -556,18 +583,13 @@ El ACM de casos completos (tablas \texttt{acm\_cc\_*} y figura \texttt{fig\_acm\
 \tabla{acm_inercia}
 \end{table}
 
-\begin{figure}[p]
-\centering
-\includegraphics[width=\textwidth,height=0.86\textheight,keepaspectratio]{fig_acm.pdf}
-\caption{Mapa factorial del ACM específico del núcleo ($n=\CifFcAcmN$), dimensiones 1 y 2, con la misma escala en los dos ejes de cada panel. a) Categorías activas; solo se rotulan las que contribuyen más que el promedio (\pc{\CifFcAcmPromCtr}) a alguna de las dos dimensiones. b) Suplementarias (área y sentido, triángulos) y pasivas (cuadrados, en cursiva); el panel b amplía la zona central, y el PLN para evaluación, que queda fuera, se indica en el borde con su coordenada. El color indica la variable y el tamaño, el número de estudios.}\label{fig:acm}
-\end{figure}
-
 \begin{table}[ht]
 \centering\footnotesize
 \caption{ACM específico: frecuencia, coordenadas y contribución de las categorías activas a las dos primeras dimensiones.}\label{tab:acmcontrib}
 \tabla{acm_contribuciones}
 \end{table}
 
+\FloatBarrier
 \clearpage
 \section{Discusión}
 La investigación con datos sobre IA en la enseñanza de las matemáticas es casi toda reciente: el \pc{\CifPostP} del núcleo es de 2023 en adelante y solo \CifPre{} estudios son anteriores. Con tan pocos estudios previos no es posible comparar el antes y el después de la IA generativa; lo que sí muestra el volumen es un interés sostenido, que no parece pasajero. Ese interés se concentra en una tecnología: \CifNucTipoIaGenerativaLlm{} estudios (\pc{\CifNucTipoIaGenerativaLlmP}) usan modelos de lenguaje generativos como ChatGPT, mientras que otros sistemas de aprendizaje automático que también caben en la definición de IA, y que podrían servir para usos más acotados, aparecen mucho menos. Una explicación posible, que este estudio no mide, es la visibilidad que ganaron estos modelos y la inversión que recibieron: la inversión privada en IA generativa en 2024 fue más de ocho veces la de 2022 \parencite{maslej2025}. Que haya muchos estudios tampoco quiere decir que la evidencia sea sólida: según los resúmenes, solo \CifFbResTemporalidadLongitudinal{} estudios siguen a los participantes en el tiempo, aunque la mayoría no informa la temporalidad.
@@ -596,7 +618,7 @@ Esto abre una oportunidad concreta. En lugar de partir de cero, la investigació
 
 \section{Limitaciones}
 \begin{itemize}
-\item \textbf{Calibración y validación.} El acuerdo inicial entre el autor y los revisores fue $\kappa=\CifKappaCalAutorA$, por debajo del umbral previsto de 0,7, y la calibración no se repitió con las reglas corregidas. La validación posterior con el protocolo final dio $\kappa=\CifValKappa$, pero con \CifValN{} registros su intervalo de confianza es amplio (\CifValIcInf{} a \CifValIcSup), y la muestra se sacó sin un script numerado; el script 36 solo hace la comparación.
+\item \textbf{Calibración y validación.} El acuerdo inicial entre uno de los autores y los revisores fue $\kappa=\CifKappaCalAutorA$, por debajo del umbral previsto de 0,7, y la calibración no se repitió con las reglas corregidas. La validación posterior con el protocolo final dio $\kappa=\CifValKappa$, pero con \CifValN{} registros su intervalo de confianza es amplio (\CifValIcInf{} a \CifValIcSup), y la muestra se sacó sin un script numerado; el script 36 solo hace la comparación.
 \item \textbf{Alcance de la auditoría.} El $\kappa=\CifKappaAud$ compara dos modelos de IA entre sí, en una muestra estratificada, y baja a \CifKappaAmp{} con la ampliación. De los estudios del núcleo, \CifViaSinReleer{} (\pc{\CifViaSinReleerP}) tienen una sola lectura, la de A. De los excluidos por A, \CifExcSinAuditar{} tampoco tuvieron segunda lectura, y la auditoría mostró que entre ellos puede haber estudios elegibles.
 \item \textbf{Versiones distintas del protocolo.} A leyó con la versión 2.7 y B con la 2.8, más estricta en E9. La diferencia se corrigió con una regla, no con una nueva lectura de todo el corpus.
 \item \textbf{Revisores de la misma familia.} A y B son modelos distintos del mismo proveedor y pueden compartir sesgos.
@@ -620,6 +642,7 @@ La función didáctica supera a la evaluativa (\CifNucFuncionDidactica{} frente 
 
 Según los resúmenes, el diseño más frecuente es el cuasiexperimental, y \CifFbResSentidoFavorable{} de los \CifFbResN{} estudios reportan un resultado favorable a la IA, sin que se haya evaluado su calidad metodológica. Los resúmenes omiten con frecuencia la temporalidad y el análisis, que el texto completo sí informa. La función-usuario se asocia con el diseño, y el análisis de correspondencias distingue tres perfiles: la enseñanza, estudiada con métodos cualitativos y en la universidad; el aprendizaje, con diseños cuasiexperimentales, tutores y plataformas adaptativas en la escuela, y la evaluación, con evaluación de sistema.
 
+\clearpage
 \printbibliography[title={Referencias}]
 
 \clearpage
@@ -653,7 +676,7 @@ Carpeta o archivo & Contenido \\
 \texttt{docs/} & Búsqueda (ecuaciones y conteos), protocolo y libro de códigos, registro de decisiones, roles e instrucciones de los revisores de IA, bitácora, prueba de reproducibilidad y archivos no publicados \\
 \texttt{datos/corpus.csv} & Una fila por registro del corpus: DOI, EID o identificador de arXiv, base de origen, año, tipo, idioma, país, decisión final, código y vía de la decisión, codificación del núcleo y extracción de resultados y metodología; título, autores y revista tomados de OpenAlex \\
 \texttt{datos/openalex/} & Descarga de OpenAlex del 9 de diciembre de 2026 y consultas por DOI (CC0) \\
-\texttt{datos/cribado/} & Decisiones de los revisores A y B, calibración, auditoría, desacuerdos, reglas y resoluciones del autor, validación posterior y estado final de cada registro (sin títulos ni resúmenes) \\
+\texttt{datos/cribado/} & Decisiones de los revisores A y B, calibración, auditoría, desacuerdos, reglas y resoluciones de los autores, validación posterior y estado final de cada registro (sin títulos ni resúmenes) \\
 \texttt{datos/extraccion/} & Extracción desde los resúmenes y desde los textos completos, dirección y estado de descarga de cada PDF, países completados y caché de ROR \\
 \texttt{datos/busqueda/}, \texttt{datos/geo/} & Consulta de arXiv; polígonos de países de Natural Earth (dominio público) \\
 \texttt{codigo/} & Scripts numerados por etapa (búsqueda, cribado, extracción y análisis), cada carpeta con su README \\
@@ -669,13 +692,13 @@ La configuración del proyecto, los roles de los revisores, las instrucciones ej
 
 \begin{description}
 \item[Herramientas.] Modelos Claude, de Anthropic: Opus o Sonnet para el agente principal, Haiku para el cribado y la extracción desde los resúmenes (Revisor A), y Sonnet para la calibración (A y B), la auditoría y la extracción desde el texto completo (Revisor B). La bitácora del proyecto registra la familia de cada modelo, pero no su versión exacta.
-\item[Entorno de ejecución.] El trabajo se hizo con Claude en un proyecto de la aplicación de escritorio, conectado a la carpeta del estudio. Los scripts de filtros, $\kappa$, consolidación, extracción de texto, comparaciones, pruebas, ACM, tablas y figuras se ejecutaron en el proyecto y se verificaron en Claude Science (Anthropic), en una máquina virtual sin acceso a la red: las tablas coincidieron byte a byte con las del proyecto y las figuras se regeneraron sin error, sin compararlas byte a byte. La verificación comprueba que el cálculo es reproducible; no valida las decisiones de lectura, que tomaron los revisores de IA y el autor, y no incluyó la descarga de las bases ni los muestreos. La lectura de resúmenes y textos la hicieron agentes de Claude en el proyecto, porque Claude Science no está disponible dentro de los proyectos.
-\item[Tareas en las que se usó IA.] Propuesta de aclaraciones al protocolo; lectura de resúmenes, selección y codificación; extracción de resultados y metodología desde resúmenes y textos completos; escritura de la frase sobre lo que aborda cada registro colombiano; escritura de los scripts de filtros, análisis, tablas y figuras; y redacción del borrador de este documento, con excepción de la Discusión, que corresponde al autor.
+\item[Entorno de ejecución.] El trabajo se hizo con Claude en un proyecto de la aplicación de escritorio, conectado a la carpeta del estudio. Los scripts de filtros, $\kappa$, consolidación, extracción de texto, comparaciones, pruebas, ACM, tablas y figuras se ejecutaron en el proyecto y se verificaron en Claude Science (Anthropic), en una máquina virtual sin acceso a la red: las tablas coincidieron byte a byte con las del proyecto y las figuras se regeneraron sin error, sin compararlas byte a byte. La verificación comprueba que el cálculo es reproducible; no valida las decisiones de lectura, que tomaron los revisores de IA y los autores, y no incluyó la descarga de las bases ni los muestreos. La lectura de resúmenes y textos la hicieron agentes de Claude en el proyecto, porque Claude Science no está disponible dentro de los proyectos.
+\item[Tareas en las que se usó IA.] Propuesta de aclaraciones al protocolo; lectura de resúmenes, selección y codificación; extracción de resultados y metodología desde resúmenes y textos completos; escritura de la frase sobre lo que aborda cada registro colombiano; escritura de los scripts de filtros, análisis, tablas y figuras; y redacción del borrador de este documento, con excepción de la Discusión, que corresponde a los autores.
 \item[Tareas en las que no se usó.] Los filtros F1 a F3, el cálculo de $\kappa$ y todas las cifras son resultado de scripts que cuentan sobre archivos guardados, no de respuestas de un modelo.
-\item[Decisiones humanas.] El autor definió el alcance y los criterios, leyó los \CifCalN{} registros de la calibración y los \CifValN{} de la validación posterior, fijó las reglas para los casos no previstos, resolvió los \CifDesacAutor{} desacuerdos finales y decidió las reglas de la extracción y de los análisis. No leyó uno a uno los \CifLeidos{} resúmenes.
-\item[Validación.] La calibración con el autor dio $\kappa=\CifKappaCalAutorA$ y $\kappa=\CifKappaCalRevA$ tras la discusión. La auditoría entre A y B dio $\kappa=\CifKappaAud$ en la muestra estratificada y \CifKappaAmp{} con la ampliación. La validación posterior a ciegas, con el protocolo final, dio $\kappa=\CifValKappa$ (IC 95\,\%: \CifValIcInf{} a \CifValIcSup). La extracción desde los resúmenes se comparó con la del texto completo en \CifFbDescargados{} estudios, separando el efecto de la fuente y el del modelo.
+\item[Decisiones humanas.] Los autores definieron el alcance y los criterios, fijaron las reglas para los casos no previstos, resolvieron los \CifDesacAutor{} desacuerdos finales y decidieron las reglas de la extracción y de los análisis. Uno de los autores leyó los \CifCalN{} registros de la calibración y los \CifValN{} de la validación posterior. Los autores no leyeron uno a uno los \CifLeidos{} resúmenes.
+\item[Validación.] La calibración con uno de los autores dio $\kappa=\CifKappaCalAutorA$ y $\kappa=\CifKappaCalRevA$ tras la discusión. La auditoría entre A y B dio $\kappa=\CifKappaAud$ en la muestra estratificada y \CifKappaAmp{} con la ampliación. La validación posterior a ciegas, con el protocolo final, dio $\kappa=\CifValKappa$ (IC 95\,\%: \CifValIcInf{} a \CifValIcSup). La extracción desde los resúmenes se comparó con la del texto completo en \CifFbDescargados{} estudios, separando el efecto de la fuente y el del modelo.
 \item[Trazabilidad.] Se conservan los datos originales, las decisiones de cada revisor, los desacuerdos, las resoluciones, los scripts y el registro fechado de decisiones, y se publican en el repositorio, salvo las exportaciones de Scopus y Dimensions y los PDF. La semilla de los muestreos es 20261214, salvo la de la muestra de textos completos y de la validación posterior (20261217) y la del \emph{bootstrap} (20261218).
-\item[Responsabilidad.] El autor es responsable del contenido del trabajo, incluidas las partes producidas con ayuda de IA.
+\item[Responsabilidad.] Los autores son responsables del contenido del trabajo, incluidas las partes producidas con ayuda de IA.
 \end{description}
 
 \end{document}

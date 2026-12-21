@@ -16,7 +16,6 @@ Un revisor corrió una copia limpia de este repositorio, con `resultados/` vací
 - Frente a `outputs/tablas/` del proyecto, 71 de 77 tablas son iguales. Las 6 que difieren son las esperadas, descritas abajo.
 - Las figuras PDF difieren en bytes por la versión de matplotlib.
 - Hallazgo: la máquina virtual no tenía `newtxtext.sty`, así que el diagrama del proceso no compiló y aun así `reproducir.sh` terminó con código 0. Desde entonces `15_prisma.py` y `24_diagrama_proceso.py` terminan con error si LaTeX falla, y `reproducir.sh` comprueba al final que existan `prisma.pdf` y `proceso.pdf`.
-- Después se agregaron dos macros (`CifFuEnsenanzaFormDoc`, `CifFuEnsenanzaFormDocP`; hoy son 1 897) y se quitaron los correos de `datos/openalex/`. Estos dos cambios se comprobaron en local, pero todavía no en Claude Science.
 
 ## Después de quitar los correos (21-dic-2026)
 
