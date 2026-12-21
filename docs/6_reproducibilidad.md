@@ -43,6 +43,7 @@ Se reemplazaron por «[correo]» las direcciones de correo de `datos/openalex/`:
   - `35_acm_especifica.py` fija la semilla de numpy antes de cada `adjust_text` (`np.random.seed(20261214)`), da `iter_lim` a las dos llamadas (1 000 y 1 500) y guarda el PDF sin fecha.
   - Tres corridas seguidas de 35 y dos de `reproducir.sh` dieron el mismo SHA-256.
   - Las coordenadas y las tablas del ACM no cambian.
+  - Desde el 21-dic-2026 la figura ya no usa adjustText: las etiquetas tienen posiciones fijas en el script. Dos corridas de `reproducir.sh` dan el mismo SHA-256 de `fig_acm.pdf`, y las 82 tablas y `cifras.tex` no cambian; en `anexo_scripts.tex` solo cambia el número de líneas de 35.
 
 ## Paper
 
