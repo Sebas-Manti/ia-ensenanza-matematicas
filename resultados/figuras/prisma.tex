@@ -1,0 +1,40 @@
+% Generado por scripts/15_prisma.py (diagrama PRISMA 2020 adaptado). Compilar con: latexmk -pdf prisma.tex
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[utf8]{inputenc}\usepackage[T1]{fontenc}\usepackage{newtxtext}
+\usetikzlibrary{positioning,arrows.meta,calc,fit,backgrounds}
+\input{../tablas/cifras.tex}
+\begin{document}
+\begin{tikzpicture}[font=\footnotesize,
+ caja/.style={draw,rounded corners=1.5pt,align=center,text width=6.4cm,inner sep=4pt,minimum height=0.9cm,fill=white},
+ lado/.style={draw,rounded corners=1.5pt,align=left,text width=7.4cm,inner sep=4pt,minimum height=0.9cm,fill=white},
+ nucleo/.style={draw=black,very thick,rounded corners=1.5pt,align=center,text width=6.4cm,inner sep=4pt,fill=black!8},
+ etapa/.style={draw,align=center,text width=1.7cm,inner sep=3pt,fill=black!10,font=\footnotesize\bfseries},
+ flecha/.style={-{Latex[length=2.2mm]},thin}]
+\node[caja] (b1) at (0,0) {\textbf{Registros identificados en cuatro bases}\\ Scopus \CifScopus; Dimensions \CifDimensions;\\ OpenAlex \CifOpenalex; arXiv \CifArxiv\\ Total: \CifBusqueda};
+\node[lado,right=1cm of b1] (e1) {Duplicados eliminados: \CifDuplicados};
+\node[caja,below=0.9cm of b1] (b2) {Trabajos únicos: \CifUnicos};
+\node[lado,right=1cm of b2] (e2) {\textbf{F1.} Tipo documental distinto de artículo o preprint (actas, capítulos, tesis, reseñas, editoriales): \CifFUno};
+\node[caja,below=0.9cm of b2] (b3) {Artículos y preprints: \CifTrasFUno};
+\node[lado,right=1cm of b3] (e3) {\textbf{F2.} Idioma distinto de inglés, español o portugués, o año anterior a 2020: \CifFDos};
+\node[caja,below=0.9cm of b3] (b4) {Tras F2: \CifTrasFDos};
+\node[lado,right=1cm of b4] (e4) {\textbf{F3.} Título sin término de IA o sin término matemático: \CifFTres};
+\node[caja,below=0.9cm of b4] (b5) {Tras F3: \CifTrasFTres};
+\node[lado,right=1cm of b5] (e5) {\textbf{E8.} Sin resumen recuperable (por script): \CifEOchoScript};
+\node[nucleo,below=2.9cm of b5] (b6) {\textbf{Corpus: leídos por los revisores}\\ \CifCorpus};
+\node[lado,right=1cm of b6,text width=7.4cm] (e6) {\textbf{Excluidos en la lectura: \CifExcluidosLectura}\\
+ E1 sin IA o IA tangencial: \CifEUno\\ E2 no es matemática o sin resultados propios: \CifEDos\\ E3 no educativo: \CifETres\\
+ E4 sin datos originales: \CifECuatro\\ E5 evaluación de IA sin tarea educativa: \CifECinco\\ E6 analítica sin uso para enseñar o evaluar: \CifESeis\\
+ E7 retractado, errata o fuera de tipo documental: \CifESiete\\ E8 sin resumen (lectura): \CifEOcho\\ E9 percepción o autorreporte sin tarea: \CifENueve\\[2pt]
+ \textbf{Dudosos tras dos revisores (DD): \CifDD}\\ \textbf{Duplicados detectados en la lectura: \CifDuplicadosLectura}};
+\node[nucleo,below=2.8cm of b6] (b7) {\textbf{Núcleo: incluidos tras la lectura}\\ \CifNucleo};
+\node[lado,right=1cm of b7,text width=7.4cm] (n1) {\textbf{Clasificación por nivel educativo} (solo clasifica, no excluye)\\
+ Preescolar \CifNivPre; primaria \CifNivPri; secundaria \CifNivSec; media \CifNivMed;\\ técnico y tecnológico \CifNivTec; universitario \CifNivUni; posgrado \CifNivPos;\\ varios \CifNivVar; no especifica \CifNivNe\\ {\scriptsize Un estudio con varios niveles cuenta en cada uno.}};
+\foreach \a/\b in {b1/b2,b2/b3,b3/b4,b4/b5,b5/b6,b6/b7}{\draw[flecha] (\a) -- (\b);}
+\foreach \a/\b in {b1/e1,b2/e2,b3/e3,b4/e4,b5/e5,b6/e6}{\draw[flecha] (\a) -- (\b);}
+\draw[flecha] (b7) -- (n1);
+\node[etapa,left=0.5cm of b1] {Identi\-fica\-ción};
+\node[etapa,left=0.5cm of b3] {Cribado\\ por script};
+\node[etapa,left=0.5cm of b6] {Lectura};
+\node[etapa,left=0.5cm of b7] {Incluidos};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,11 @@
+comparacion,campo,n,ne_a,ne_b,ne_a_informa_b,acuerdo_exacto,n_ambos_informan,acuerdo_ambos_informan,jaccard_medio
+fuente,resultado,67,9,2,8,,,,
+fuente,sentido,67,17,16,8,43,43,34,
+fuente,diseno,67,2,1,2,52,64,52,
+fuente,temporalidad,67,44,10,34,32,23,22,
+fuente,analisis,67,21,0,21,18,46,18,0.70
+modelo,resultado,67,8,9,0,,,,
+modelo,sentido,67,23,17,6,60,44,43,
+modelo,diseno,67,3,2,2,56,63,55,
+modelo,temporalidad,67,52,44,8,58,15,14,
+modelo,analisis,67,14,21,0,48,46,34,0.84

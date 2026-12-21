@@ -1,0 +1,26 @@
+rid,decision,codigo,nivel,subrama,contenido,area,funcion,uso_eval,metodo,usuario_ia,tipo_ia,tipo_dato,diseno,detalle_otro
+R00363,excluir,E4,,,,,,,,,,,,
+R00482,dudoso,D_regla,secundaria,evaluacion,desigualdades en grado 7,algebra,evaluativa,retroalimentacion,ne,estudiante,generativa_llm;nlp_evaluacion,sistema,evaluacion_sistema,
+R00555,excluir,E4,,,,,,,,,,,,
+R00895,excluir,E1,,,,,,,,,,,,
+R00961,dudoso,D,secundaria,ensenanza_aprendizaje,ne,ne,didactica,na,proyectos_indagacion,estudiante,otro,personas,cuasi,IA no especificada
+R01064,excluir,E9,,,,,,,,,,,,
+R01269,excluir,E2,,,,,,,,,,,,
+R01600,incluir,,universitario,formacion_docente,planeación de clases de álgebra,algebra,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,
+R01997,incluir,,primaria,ensenanza_aprendizaje,historias matemáticas multimodales,ne,didactica,na,otro,ambos,generativa_llm,personas,diseno_evaluado,historias matemáticas multimodales
+R02145,excluir,E5,,,,,,,,,,,,
+R02189,excluir,E4,,,,,,,,,,,,
+R04040,dudoso,D,secundaria,ensenanza_aprendizaje,ne,ne,didactica,na,visualizacion,estudiante,otro,personas,cuasi,IA no especificada
+R04311,incluir,,ne,evaluacion,ne,ne,evaluativa,prediccion,ne,docente,analitica_edm,sistema,evaluacion_sistema,
+R05043,excluir,E4,,,,,,,,,,,,
+R06260,dudoso,D,secundaria,ensenanza_aprendizaje;curriculo,alfabetización numérica,ne,didactica,na,otro,estudiante,otro,personas,diseno_evaluado,IA no especificada; hojas de trabajo
+R07237,excluir,E5,,,,,,,,,,,,
+R07291,excluir,E4,,,,,,,,,,,,
+R07804,excluir,E9,,,,,,,,,,,,
+R08324,excluir,E4,,,,,,,,,,,,
+R09632,excluir,E4,,,,,,,,,,,,
+R10038,excluir,E9,,,,,,,,,,,,
+R10132,incluir,,universitario,ensenanza_aprendizaje,series matemáticas,calculo,didactica,na,colaborativo,estudiante,generativa_llm,personas,mixto,
+R10482,excluir,E4,,,,,,,,,,,,
+R11307,excluir,E3,,,,,,,,,,,,
+R11418,incluir,,primaria,evaluacion,ne,ne,evaluativa,prediccion,ne,docente,analitica_edm,sistema,evaluacion_sistema,

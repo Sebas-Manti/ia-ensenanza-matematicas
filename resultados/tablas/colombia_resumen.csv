@@ -1,0 +1,87 @@
+dimension,categoria,n
+aborda_evaluacion,registros,1
+aborda_evaluacion_excluido,registros,1
+anio,2020,1
+anio,2023,1
+anio,2024,3
+anio,2025,3
+anio,2026,11
+ciudad,Barranquilla,6
+ciudad,Bogotá,3
+ciudad,Cartagena,1
+ciudad,Chía,1
+ciudad,Cundinamarca,1
+ciudad,Medellín,2
+ciudad,Pasto,1
+ciudad,Santa Marta,1
+ciudad,Sincelejo,2
+ciudad,Villavicencio,1
+ciudad_nucleo,Barranquilla,1
+ciudad_nucleo,Bogotá,0
+ciudad_nucleo,Cartagena,0
+ciudad_nucleo,Chía,0
+ciudad_nucleo,Cundinamarca,0
+ciudad_nucleo,Medellín,1
+ciudad_nucleo,Pasto,0
+ciudad_nucleo,Santa Marta,1
+ciudad_nucleo,Sincelejo,0
+ciudad_nucleo,Villavicencio,0
+codigo,E1,1
+codigo,E4,13
+codigo,E9,2
+codigo_tipo,E1_propuesta,1
+codigo_tipo,E4_ensayo,1
+codigo_tipo,E4_propuesta,1
+codigo_tipo,E4_revision,9
+codigo_tipo,E4_teorico,2
+codigo_tipo,E9_percepcion,2
+colaboracion,internacional,7
+colaboracion,nacional,12
+decision,excluido,16
+decision,nucleo,3
+excluido_tipo,ensayo,1
+excluido_tipo,percepcion,2
+excluido_tipo,propuesta,2
+excluido_tipo,revision,9
+excluido_tipo,teorico,2
+idioma,en,9
+idioma,es,10
+institucion_registros,Escuela Superior de Administración Pública,1
+institucion_registros,Fundación Universitaria Internacional de Colombia,1
+institucion_registros,Secretaría de Educación del Distrito Capital,1
+institucion_registros,Universidad Nacional Abierta y a Distancia,1
+institucion_registros,Universidad Nacional de Colombia,1
+institucion_registros,Universidad Simón Bolívar,1
+institucion_registros,Universidad de Antioquia,1
+institucion_registros,Universidad de Cartagena,1
+institucion_registros,Universidad de La Sabana,1
+institucion_registros,Universidad de Nariño,1
+institucion_registros,Universidad de Sucre,2
+institucion_registros,Universidad de la Costa,2
+institucion_registros,Universidad de los Llanos,1
+institucion_registros,Universidad del Atlántico,3
+institucion_registros,Universidad del Magdalena,1
+institucion_registros,University of La Salle,1
+instituciones,con_mas_registros_n,3
+instituciones,distintas,16
+nucleo_area,algebra,1
+nucleo_area,calculo,1
+nucleo_area,numeros,1
+nucleo_colaboracion,internacional,3
+nucleo_funcion,didactica,3
+nucleo_metodo,otro,1
+nucleo_metodo,practica_adaptativa,1
+nucleo_metodo,tutoria_dialogo,1
+nucleo_nivel,media,1
+nucleo_nivel,ne,1
+nucleo_nivel,secundaria,1
+nucleo_tipo_dato,personas,3
+nucleo_tipo_ia,adaptativo,1
+nucleo_tipo_ia,generativa_llm,2
+nucleo_uso_eval,na,3
+nucleo_usuario_ia,estudiante,3
+periodo,post,18
+periodo,pre,1
+tipo,articulo,19
+tipo_corregidos,registros,3
+total,registros,19

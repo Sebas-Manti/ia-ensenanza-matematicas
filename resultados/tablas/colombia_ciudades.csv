@@ -1,0 +1,11 @@
+ciudad,departamento,lat,lng,n_corpus,n_nucleo
+Barranquilla,Atlántico,10.96854,-74.78132,6,1
+Bogotá,Bogota D.C.,4.60971,-74.08175,3,0
+Medellín,Antioquia,6.25184,-75.56359,2,1
+Sincelejo,Sucre Department,9.3045,-75.3905,2,0
+Cartagena,Bolívar,10.39817,-75.49328,1,0
+Chía,Cundinamarca,4.85876,-74.05866,1,0
+Cundinamarca,Cundinamarca,5.0,-74.16667,1,0
+Pasto,Nariño,1.21456,-77.27846,1,0
+Santa Marta,Magdalena Department,11.23855,-74.19427,1,1
+Villavicencio,Meta Department,4.13238,-73.62564,1,0

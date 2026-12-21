@@ -1,0 +1,681 @@
+% Toda cifra viene de resultados/tablas/cifras.tex o de resultados/tablas/ (scripts de codigo/; ver reproducir.sh).
+% Compilar desde paper/: latexmk -pdf main.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla,es-noshorthands]{babel}
+\usepackage{newtxtext,newtxmath}
+\usepackage{icomma}
+\usepackage{microtype}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx,booktabs,longtable,array,float,caption,pdflscape}
+\usepackage{xcolor}
+\usepackage{fvextra}
+\usepackage{csquotes}
+\fvset{breaklines=true,fontsize=\footnotesize,frame=single,rulecolor=\color{gray}}
+\usepackage[backend=biber,style=authoryear-comp,maxcitenames=2,maxbibnames=8,giveninits=true,uniquename=false,url=false]{biblatex}
+\addbibresource{refs.bib}
+\usepackage[hidelinks]{hyperref}
+\captionsetup{font=small,labelfont=bf}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\graphicspath{{../resultados/figuras/}}
+\input{../resultados/tablas/cifras.tex}
+\newcommand{\tabla}[1]{\input{../resultados/tablas/#1.tex}}
+\newcommand{\pc}[1]{#1\,\%}
+\newcommand{\cod}[1]{\textsf{#1}}
+% URL del repositorio público: reemplazar al publicar.
+\newcommand{\repourl}{\textit{[URL del repositorio pendiente]}}
+\setlength{\emergencystretch}{2em}
+
+\title{Enseñanza de las matemáticas en la era de la IA:\\ revisión sistemática y análisis bibliométrico (2020--2026)}
+\author{John Sebastián Mantilla Manzano\\ \normalsize Fundación Universitaria Konrad Lorenz}
+\date{18 de diciembre de 2026}
+
+\DeclareUnicodeCharacter{03BA}{\ensuremath{\kappa}}
+\DeclareUnicodeCharacter{2192}{\ensuremath{\rightarrow}}
+\DeclareUnicodeCharacter{00D7}{\ensuremath{\times}}
+\DeclareUnicodeCharacter{2500}{-}
+\DeclareUnicodeCharacter{2264}{\ensuremath{\leq}}
+\DeclareUnicodeCharacter{2265}{\ensuremath{\geq}}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\DeclareUnicodeCharacter{2012}{-}
+\DeclareUnicodeCharacter{2011}{-}
+\DeclareUnicodeCharacter{2010}{-}
+\newcommand{\letramd}{\fontsize{7.3}{8.9}\selectfont}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent\textbf{Objetivo.} Describir qué usos de la inteligencia artificial (IA) se han investigado con datos en la enseñanza y la evaluación de las matemáticas desde 2020: en qué niveles y subramas, con qué contenidos y métodos, y desde qué países.
+\textbf{Método.} Revisión sistemática con análisis bibliométrico descriptivo. Se buscó en Scopus, Dimensions, OpenAlex y arXiv (\CifBusqueda{} registros; \CifUnicos{} trabajos únicos). Tres filtros por script dejaron un corpus de \CifCorpus{} resúmenes, que leyó un revisor de IA con un protocolo explícito; un segundo revisor de IA, con un modelo distinto, auditó \CifBTotal{} de ellos, y el autor fijó las reglas y resolvió los desacuerdos. La calibración inicial entre el autor y los revisores dio $\kappa=\CifKappaCalAutorA$; en la muestra estratificada de auditoría, el acuerdo entre los dos revisores fue $\kappa=\CifKappaAud$, y en una validación posterior a ciegas con el protocolo final, el acuerdo entre el autor y la decisión final fue $\kappa=\CifValKappa$ (IC 95\,\%: \CifValIcInf{} a \CifValIcSup). De los resúmenes del núcleo se extrajeron el diseño, la temporalidad, el análisis y el sentido de los resultados, y en una muestra de \CifFbDescargados{} textos completos de acceso abierto se midió cuánto se pierde al leer solo el resumen. Se describieron los resultados por temática (área $\times$ función-usuario), se probaron asociaciones entre variables con corrección de Holm y se hizo un análisis de correspondencias múltiples específico.
+\textbf{Resultados.} El núcleo, formado por los estudios con datos originales que cumplen los criterios, tiene \CifNucleo{} estudios. El \pc{\CifCorpusPostP} del corpus y el \pc{\CifPostP} del núcleo son de 2023 en adelante. Indonesia y Estados Unidos son los países con más registros en los dos niveles. En el núcleo predominan la universidad (\CifNucNivelUniversitario) y la secundaria (\CifNucNivelSecundaria), y el \pc{\CifNucAreaNeP} de los resúmenes no precisa el área matemática. El aprendizaje, con la IA en manos del estudiante, reúne \CifFuAprendizaje{} estudios; la enseñanza, \CifFuEnsenanza; la evaluación por el docente, \CifFuEvalDoc, y la evaluación por el estudiante, \CifFuEvalEst. De los estudios evaluativos, \CifFtEvalSis{} usan datos de sistema y no de personas. La asociación más fuerte es la de la función-usuario con el diseño ($V=\CifFcAsFuDisenoV$), y las dos primeras dimensiones del análisis de correspondencias separan la enseñanza con métodos cualitativos del aprendizaje con diseños cuasiexperimentales, y la evaluación, estudiada con evaluación de sistema, del resto.
+\textbf{Limitaciones.} La extracción se hizo sobre los resúmenes, salvo en la muestra de textos completos; la lectura la hicieron modelos de IA, la calibración inicial con el autor no alcanzó el umbral previsto y la validación posterior se hizo con \CifValN{} registros.
+
+\medskip
+\noindent\textbf{Palabras clave:} inteligencia artificial; enseñanza de las matemáticas; evaluación; IA generativa; revisión sistemática; bibliometría.
+\end{abstract}
+
+\section{Introducción}
+La inteligencia artificial puede intervenir en la enseñanza de las matemáticas de maneras muy distintas: un tutor que ajusta los ejercicios al desempeño del estudiante, un modelo de lenguaje que explica un procedimiento, un sistema que califica una respuesta abierta o un asistente con el que el docente prepara su clase. Estos usos no plantean las mismas preguntas. Unos buscan que alguien aprenda; otros, juzgar lo que alguien aprendió. Para saber qué se ha investigado sobre cada uno hay que delimitar primero qué se entiende por IA, por enseñanza de las matemáticas y por evidencia.
+
+Dos revisiones sirven de antecedente. \textcite{hwang2021} combinaron mapeo bibliométrico y revisión sistemática para estudiar los roles y las tendencias de la IA en educación matemática, con artículos indexados en el Social Sciences Citation Index. \textcite{zawacki2019} revisaron las aplicaciones de la IA en la educación superior en publicaciones de 2007 a 2018 y las agruparon en cuatro áreas: perfilado y predicción, evaluación, sistemas adaptativos y tutores inteligentes; en sus conclusiones señalaron la débil conexión de esos trabajos con perspectivas pedagógicas teóricas. Las dos se publicaron antes del lanzamiento de ChatGPT, a finales de 2022, y por eso no pueden describir lo que se ha investigado desde entonces.
+
+Este trabajo cubre el periodo que empieza en 2020, de modo que incluye los años anteriores y posteriores a la difusión de la IA generativa. Responde a la siguiente pregunta:
+
+\begin{quote}
+¿Qué usos de la IA se han investigado con datos en la enseñanza y la evaluación de las matemáticas desde 2020, en qué niveles y subramas, con qué contenidos y métodos, desde qué países, y cómo cambió el panorama con la IA generativa?
+\end{quote}
+
+La revisión parte de tres decisiones. La primera es definir de forma operacional cada término, para que la inclusión de un estudio dependa de una regla escrita. La segunda es exigir datos originales: los ensayos, las propuestas y las revisiones quedan fuera. La tercera es tratar la formación docente como una subrama de la enseñanza de las matemáticas, y no como un nivel educativo.
+
+\section{Método}
+\subsection{Diseño y protocolo}
+Es una revisión sistemática con análisis bibliométrico descriptivo \parencite{donthu2021}. El reporte sigue PRISMA 2020 \parencite{page2021} y, para la búsqueda, PRISMA-S \parencite{rethlefsen2021}. El protocolo se escribió antes de la lectura y se modificó durante el proceso; cada cambio quedó fechado con su motivo en un registro de decisiones (\texttt{docs/3\_decisiones.md} del repositorio; Anexo~\ref{anx:repositorio}). El protocolo no se registró en un repositorio público. La versión vigente es la 3.0, que añade los campos de la extracción de resultados y metodología sin cambiar los criterios de inclusión ni recodificar los campos anteriores. El protocolo completo, con las reglas para los casos límite, el libro de códigos y los cambios entre versiones, está en \texttt{docs/2\_protocolo.md} del repositorio.
+
+\subsection{Definiciones operacionales}
+La Tabla~\ref{tab:definiciones} reúne las definiciones del protocolo. Los revisores las aplicaron en la lectura, salvo las de cada método de enseñanza, que se documentaron después. La de IA recoge el núcleo de la definición de la \textcite{ocde2024}, es decir, un sistema que infiere cómo generar sus salidas, y la vuelve decidible a partir de un resumen. La analítica de aprendizaje y la minería de datos educativos \parencite{siemens2012} quedan fuera cuando la IA solo analiza o predice datos, porque el objeto de la revisión es el uso de la IA para enseñar o evaluar matemáticas.
+
+{\small
+\begin{longtable}{@{}L{3.6cm}L{11.9cm}@{}}
+\caption{Definiciones operacionales del protocolo.}\label{tab:definiciones}\\
+\toprule
+Término & Definición \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l}{\small Tabla \thetable{} (continuación)}\\
+\toprule
+Término & Definición \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+Inteligencia artificial (IA) & Sistema computacional que, ante cada caso, infiere su respuesta (una predicción, una clasificación, una recomendación, una decisión o un contenido nuevo) a partir de un modelo estadístico o probabilístico estimado con datos, en lugar de ejecutar una respuesta fijada de antemano. Incluye el aprendizaje automático, la IA generativa y los tutores y plataformas adaptativas con un modelo probabilístico del estudiante. \\
+\addlinespace
+Lo que no es IA & Software con salidas fijadas de antemano (calculadora, GeoGebra sin componente de IA, cuestionario con retroalimentación predefinida, plataforma de secuencia fija) y sistemas de reglas deterministas sin componente estadístico. Tampoco el \emph{deep learning} entendido como enfoque pedagógico. \\
+\addlinespace
+IA generativa (LLM) & Modelos que generan texto, código o imágenes, como los grandes modelos de lenguaje. \\
+\addlinespace
+Tutor inteligente & Sistema que modela al estudiante y adapta la instrucción o las pistas paso a paso. \\
+\addlinespace
+Aprendizaje adaptativo & Plataforma que ajusta contenido, ritmo o dificultad a partir de un modelo aprendido del desempeño del estudiante. Si la adaptación es una regla fija escrita por el docente, no es IA. \\
+\addlinespace
+PLN para evaluación & Procesamiento de lenguaje natural para calificar o retroalimentar de forma automática respuestas abiertas. \\
+\addlinespace
+Analítica de aprendizaje y minería de datos educativos & Modelos de aprendizaje automático que analizan o predicen datos sobre estudiantes (rendimiento, deserción, perfiles). No entran. Sí entra enseñar estadística o análisis de datos con IA. \\
+\addlinespace
+Enseñanza de las matemáticas & Rama de las matemáticas que estudia su enseñanza, aprendizaje y evaluación (sección 97 de la clasificación MSC2020). Incluye la estadística y la probabilidad escolares y universitarias. \\
+\addlinespace
+Subrama & Parte de la enseñanza de las matemáticas a la que aporta el estudio: \emph{enseñanza y aprendizaje} (cómo se enseña o se aprende un contenido); \emph{evaluación} (medir, calificar, diagnosticar o retroalimentar el desempeño); \emph{formación docente} (formación inicial o continua de profesores de matemáticas); \emph{currículo} (qué se enseña, objetivos, diseño de programas o materiales); \emph{dificultades y errores} (errores, concepciones erróneas, dificultades de aprendizaje). \\
+\addlinespace
+Función didáctica & La IA se usa para que alguien aprenda o para enseñar: explicar, guiar, practicar, planear clases. Incluye las pistas y la retroalimentación durante la resolución. \\
+\addlinespace
+Función evaluativa & La IA se usa para medir, calificar, retroalimentar un producto terminado o diagnosticar el desempeño. La función es \emph{ambas} solo si el estudio reporta resultados de las dos. \\
+\addlinespace
+Estudio con datos originales & Presenta datos que los autores recogieron o generaron, y el resumen lo dice de forma explícita (participantes, muestra, diseño o resultados). \\
+\addlinespace
+Datos de personas & Provienen de estudiantes o docentes reales: experimento, cuasiexperimento, diseño evaluado, encuesta o entrevistas con análisis, estudio de caso con datos de aula. \\
+\addlinespace
+Datos de sistema & Provienen de evaluar una IA en una tarea educativa real, como calificar respuestas de estudiantes o generar ejercicios que valoran expertos. Si solo se mide si la IA acierta un problema, el estudio no entra. \\
+\addlinespace
+Nivel educativo & Nivel de quienes aprenden, con equivalencia en el sistema colombiano: preescolar, primaria (grados 1 a 5), secundaria (6 a 9), media (10 y 11), técnico y tecnológico, universitario y posgrado. La formación docente no es un nivel: los futuros docentes se codifican como universitario y los docentes graduados o en ejercicio, como posgrado. \\
+\addlinespace
+Currículo: contenido y área & \emph{Contenido}: la matemática concreta que se enseña o evalúa. \emph{Área}: números, álgebra, geometría, estadística y probabilidad, cálculo, discretas y lógica, modelación, o varias si ninguna predomina. \\
+\addlinespace
+Método de enseñanza$^{\dagger}$ & Forma de trabajo en la que interviene la IA: \emph{práctica adaptativa}: la IA ajusta ejercicios, dificultad o secuencia según el desempeño del estudiante; \emph{tutoría por diálogo}: el estudiante conversa con la IA (chatbot, LLM, agente pedagógico), que explica, guía o da pistas; \emph{resolución de problemas}: la actividad central es resolver problemas matemáticos con apoyo de la IA; \emph{visualización y manipulativos}: la IA genera o anima representaciones (gráficas, simulaciones, realidad aumentada) que el estudiante explora; \emph{gamificación}: juego o elementos de juego (puntos, niveles, retos) que incorporan IA; \emph{aprendizaje colaborativo}: trabajo en grupo en el que la IA participa o media la interacción; \emph{proyectos e indagación}: los estudiantes investigan o desarrollan un proyecto usando la IA; \emph{planeación docente con IA}: el docente usa la IA para preparar clases, materiales o tareas; \emph{otro}: método identificable que no encaja en los anteriores (se especifica en el campo de detalle); \emph{no especifica}: el resumen no describe cómo se usó la IA en la enseñanza. \\
+\addlinespace
+Usuario de la IA & Quien usa la IA en el estudio: estudiante, docente o ambos. \\
+\addlinespace
+Artículo y preprint & Artículo de revista, o manuscrito depositado sin revisión por pares (se etiqueta aparte). Quedan fuera actas, capítulos, tesis, reseñas y editoriales. \\
+\addlinespace
+Periodo & Anterior a la IA generativa (2020 a 2022) y posterior (2023 en adelante). ChatGPT se lanzó a finales de 2022. \\
+\addlinespace
+País & País de afiliación de los autores según los metadatos, con conteo completo: un estudio cuenta una vez en cada país de sus autores. \\
+\addlinespace
+Duplicado & Mismo DOI, o mismo título normalizado (30 caracteres o más) con diferencia de año de 2 o menos. Se conserva la versión publicada. \\
+\addlinespace
+No especifica & El resumen no da la información. No significa que el estudio no la tenga. \\
+\addlinespace
+Función $\times$ usuario & Cruce de la función de la IA con quien la usa, en cuatro categorías: \emph{enseñanza} (didáctica y docente), \emph{aprendizaje} (didáctica y estudiante), \emph{evaluación por el estudiante} (evaluativa y estudiante) y \emph{evaluación por el docente} (evaluativa y docente). Un estudio con función \emph{ambas} o usuario \emph{ambos} cuenta en cada categoría que aplique. \\
+\addlinespace
+Corpus & Registros que pasan los filtros por script (F1 a F3) y tienen resumen: los que leyeron los revisores. \\
+\addlinespace
+Núcleo & Estudios del corpus incluidos tras la lectura y la resolución de desacuerdos. \\
+\addlinespace
+Temática & Combinación del área matemática con la categoría de función $\times$ usuario (por ejemplo, álgebra y aprendizaje). Un estudio cuenta en cada categoría de función $\times$ usuario que le aplica. \\
+\addlinespace
+Resultado$^{\ddagger}$ & Lo que el estudio reporta haber encontrado, en una frase de 25 palabras o menos, solo con lo que dice la fuente leída, sin interpretar ni completar. \\
+\addlinespace
+Sentido del resultado$^{\ddagger}$ & \emph{Favorable}: la IA mejora lo medido; \emph{mixto}: mejora en unas medidas y no en otras; \emph{sin efecto}: no hay diferencia ni mejora; \emph{desfavorable}: la IA empeora lo medido; \emph{no reporta}: la fuente no dice en qué sentido van los resultados. \\
+\addlinespace
+Diseño$^{\ddagger}$ & \emph{Experimental}: asignación aleatoria a grupos; \emph{cuasiexperimental}: grupos sin aleatorizar, o un solo grupo con medición antes y después; \emph{correlacional}: asociación entre variables, sin intervención; \emph{encuesta} descriptiva; \emph{cualitativo}; \emph{mixto}: componentes cuantitativo y cualitativo; \emph{evaluación de sistema}: se evalúa el desempeño de un sistema de IA en una tarea educativa real. \\
+\addlinespace
+Temporalidad$^{\ddagger}$ & \emph{Transversal}: una sola medición; \emph{pre-post}: antes y después de una intervención; \emph{longitudinal}: los mismos participantes en tres o más momentos, o durante al menos un periodo académico. \\
+\addlinespace
+Análisis$^{\ddagger}$ & Admite varias etiquetas. \emph{Comparación}: diferencias entre grupos o momentos (t, ANOVA, ANCOVA, pruebas no paramétricas); \emph{correlación}: asociación o predicción (correlación, regresión, ecuaciones estructurales); \emph{categorización}: análisis cualitativo por temas o categorías; \emph{descriptivo}: frecuencias o porcentajes sin prueba; \emph{métricas de sistema}: precisión, acuerdo con humanos, F1. \\
+\addlinespace
+Aborda & Solo para los registros con afiliación colombiana: qué estudia el trabajo, en 20 palabras o menos. \\
+\end{longtable}}
+\noindent{\small $^{\dagger}$ Las definiciones de cada método se documentaron después de la codificación. Al leer, los revisores solo tenían los nombres de las categorías. $^{\ddagger}$ Campos de la extracción de resultados y metodología (versión 3.0). En ellos, \emph{no especifica} significa que la fuente leída (resumen o texto completo) no lo informa.}
+
+
+\subsection{Fuentes y búsqueda}
+La búsqueda se hizo el 9 de diciembre de 2026 en Scopus (\CifScopus{} registros), Dimensions en su versión gratuita (\CifDimensions), OpenAlex (\CifOpenalex) y arXiv (\CifArxivApi{} resultados, \CifArxiv{} desde 2020). Las ecuaciones cruzan un bloque de términos de educación matemática con otro de IA y se aplican al título, al resumen y, en Scopus, también a las palabras clave. La ecuación de OpenAlex incluye términos en español y portugués. El Anexo~\ref{anx:ecuaciones} transcribe las cuatro. Los archivos descargados se conservan sin modificar, y todas las transformaciones se hacen con scripts numerados.
+
+Web of Science, ERIC y SciELO no se pudieron consultar: la cuenta institucional no daba acceso a la colección principal de la primera, la conexión con la segunda falló y la tercera bloquea las descargas automáticas.
+
+\subsection{Criterios de elegibilidad}
+Los criterios se aplicaron en dos etapas. En la primera, un script filtró los metadatos:
+\begin{description}
+\item[F1. Tipo documental.] Artículo de revista o preprint.
+\item[F2. Idioma y año.] Inglés, español o portugués, publicado desde 2020 hasta la fecha de búsqueda. Se admiten los registros en prensa fechados en 2027.
+\item[F3. Centralidad.] El título contiene un término de IA y uno matemático, según diccionarios fijados en el script.
+\end{description}
+Los registros sin resumen recuperable salieron en esta etapa con el código E8. En la segunda etapa, los revisores leyeron título, resumen y palabras clave, e incluyeron un registro solo si cumplía los tres criterios siguientes:
+\begin{description}
+\item[I1.] Hay IA según la definición, y es parte de lo que se enseña, se usa o se evalúa.
+\item[I2.] El objeto es la enseñanza de las matemáticas, en alguna de sus subramas. Si hay varias asignaturas, las matemáticas tienen resultados propios.
+\item[I3.] Aporta datos originales, de personas o de sistema, y el resumen lo dice de forma explícita.
+\end{description}
+A cada exclusión se le asignó un código de la Tabla~\ref{tab:exclusion}. El nivel educativo clasifica los estudios, pero no excluye ninguno.
+
+\begin{table}[ht]
+\centering\small
+\caption{Códigos de exclusión y número de registros excluidos en la lectura.}\label{tab:exclusion}
+\begin{tabular}{@{}lL{11.2cm}r@{}}
+\toprule
+Código & Motivo & $n$ \\
+\midrule
+E1 & Sin IA, o la IA es tangencial & \CifEUno \\
+E2 & No trata de matemáticas, o estas no tienen resultados propios & \CifEDos \\
+E3 & No es educativo & \CifETres \\
+E4 & No aporta datos originales (ensayo, propuesta, revisión, sistema sin evaluación) & \CifECuatro \\
+E5 & Evaluación del rendimiento de una IA sin tarea educativa & \CifECinco \\
+E6 & La IA solo analiza o predice datos educativos & \CifESeis \\
+E7 & Retractado, errata o tipo documental que debió salir en F1 & \CifESiete \\
+E8 & Sin resumen (además de los \CifEOchoScript{} que retiró el script) & \CifEOcho \\
+E9 & Percepción, opinión o autorreporte de uso de la IA, sin una tarea matemática dentro del estudio & \CifENueve \\
+\midrule
+ & Total de excluidos en la lectura & \CifExcluidosLectura \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Selección con revisores de IA}
+Los estudios que evalúan modelos de lenguaje para cribar títulos y resúmenes reportan resultados que varían según el modelo, la configuración y la revisión \parencite{li2024,oami2024,lopezpineda2025,sciurti2025}. Por eso el uso de IA se acompañó de una calibración, una auditoría y reglas de decisión a cargo del autor, quien responde por el resultado (Anexo~\ref{anx:raise}), como pide la posición conjunta de Cochrane, Campbell, JBI y CEE \parencite{flemyng2025}.
+
+\paragraph{Roles.} El \textbf{Revisor A} actuó como metodólogo bibliométrico y revisor sistemático, con prioridad en la consistencia. El \textbf{Revisor B} actuó como auditor experto en educación matemática e IA, con prioridad en la validez, y trabajó sin ver las decisiones de A. Los dos aplicaron el mismo protocolo, en las versiones que se indican más adelante. En el cribado y la auditoría usaron modelos distintos: A, Claude Haiku; B, Claude Sonnet. Los roles y las instrucciones de cada fase están en \texttt{docs/4\_revisores\_ia.md} del repositorio.
+
+\paragraph{Calibración.} Antes del cribado, el autor y los dos revisores leyeron por separado \CifCalN{} registros elegidos al azar. El protocolo esperaba un $\kappa$ de \textcite{cohen1960} de al menos 0,7. El resultado fue $\kappa=\CifKappaCalAutorA$ entre el autor y A, y $\kappa=\CifKappaCalAutorB$ entre el autor y B. Entre A y B fue $\kappa=\CifKappaCalAB$, pero en esta fase ambos usaban el mismo modelo, así que ese valor no muestra acuerdo entre lectores independientes. El autor incluyó \CifCalAutorInc{} registros, y cada revisor, \CifCalRevInc. Los \CifCalDesac{} desacuerdos sobre incluir tuvieron cinco causas:
+\begin{itemize}
+\item el autor infirió datos originales que el resumen no declaraba, y los revisores excluyeron por E4 (\CifCalEDatos{} registros);
+\item la IA se declaraba sin describirla, y los revisores marcaron duda (\CifCalEDecl);
+\item el estudio recogía percepciones o autorreportes, y los revisores excluyeron por E9 (\CifCalEPercep);
+\item los revisores incluyeron estudios de analítica predictiva que el autor dejaba fuera (\CifCalEAnal);
+\item ninguna regla cubría las respuestas de estudiantes generadas por IA (\CifCalERegla).
+\end{itemize}
+De ahí salieron las reglas de las versiones 2.6 y 2.7. El autor revisó después sus decisiones, ya con los desacuerdos a la vista, y el acuerdo subió a $\kappa=\CifKappaCalRevA$; ese valor no es independiente. Por el plazo de entrega, la calibración no se repitió con las reglas nuevas.
+
+\paragraph{Cribado.} A leyó los \CifLeidos{} registros en \CifLotesA{} lotes, con la versión 2.7 del protocolo: incluyó \CifAInc, excluyó \CifAExc{} y dejó \CifADud{} dudosos. El autor fijó luego reglas para los patrones de duda que se repetían (versión 2.8). Tras aplicarlas quedaron \CifACorInc{} incluidos, \CifACorExc{} excluidos, \CifACorDud{} dudosos y \CifDuplicadosLectura{} duplicados.
+
+\paragraph{Auditoría.} La verificación por muestra sigue la lógica de las revisiones rápidas \parencite{garritty2021}. B leyó, con la versión 2.8, una muestra estratificada de \CifBMuestra{} registros: todos los dudosos (\CifBDud), el 20\,\% de los incluidos (\CifBInc) y el 20\,\% de los excluidos (\CifBExc). En los \CifKappaAudN{} registros en que ambos tomaron una decisión firme, el acuerdo fue del \pc{\CifAcuerdoAud}, con $\kappa=\CifKappaAud$. Este valor describe la muestra, cuya composición es artificial, y no el corpus completo. B incluyó \CifBExcHalla{} de los \CifBExc{} excluidos de A, y excluyó \CifBIncExcluye{} de sus \CifBInc{} incluidos, sobre todo por E9, el criterio que se había endurecido entre una versión y otra.
+
+Por esa razón la auditoría se amplió a los \CifBAmp{} incluidos de A que B no había leído y cuyo diseño podía caer en E9 (encuesta, cualitativo, mixto o no especificado). B incluyó \CifBAmpInc, excluyó \CifBAmpExc{} y dudó en \CifBAmpDud. Al sumar esta ampliación, dirigida a los casos de mayor riesgo, el acuerdo baja a $\kappa=\CifKappaAmp$ ($n=\CifKappaAmpN$). Los otros \CifViaSinReleer{} incluidos de A, de diseño experimental, cuasiexperimental, evaluado o de evaluación de sistema, se mantuvieron sin segunda lectura.
+
+La Figura~\ref{fig:proceso} resume quién decidió en cada paso y con cuántos registros.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{proceso.pdf}
+\caption{Proceso de selección: pasos, responsables y número de registros. Entre paréntesis, los scripts de cada paso (\texttt{codigo/} del repositorio).}\label{fig:proceso}
+\end{figure}
+
+\paragraph{Resolución.} Se aplicaron cuatro reglas:
+\begin{enumerate}
+\item En los dudosos de A decidió B: incluyó \CifBDudInc{} y excluyó \CifBDudExc.
+\item Los \CifDesacENueve{} desacuerdos por E9 se resolvieron a favor de B, que aplicó la versión vigente de la regla.
+\item Los otros \CifDesacAutor{} desacuerdos los resolvió el autor con el resumen a la vista: \CifGanaA{} a favor de A y \CifGanaB{} a favor de B.
+\item Regla DD: un registro que seguía dudoso tras los dos revisores se excluyó y se reporta aparte. Son \CifDD: \CifBDudDud{} dudosos para ambos y \CifDDInc{} que A incluyó y B dejó en duda.
+\end{enumerate}
+
+\paragraph{Validación posterior.} Con las decisiones ya cerradas, el autor leyó a ciegas \CifValN{} registros nuevos del corpus, elegidos al azar entre los que no había visto en la calibración ni en la resolución, y su decisión se comparó con la decisión final del proceso. El autor incluyó \CifValAutorInc{} y la decisión final, \CifValFinalInc; hubo \CifValDesac{} desacuerdos sobre incluir. El acuerdo fue de \CifValAcuerdo{} y $\kappa=\CifValKappa$, con un intervalo de confianza del 95\,\% por \emph{bootstrap} percentil (\CifValRemuestreos{} remuestreos de registros) de \CifValIcInf{} a \CifValIcSup{} (script 36; detalle por registro en \texttt{resultados/tablas/validacion.csv} del repositorio). La Tabla~\ref{tab:kappas} reúne los tres momentos en que se midió el acuerdo con el autor.
+
+\begin{table}[ht]
+\centering\small
+\caption{Acuerdo entre el autor y el proceso de selección (incluir frente a no incluir).}\label{tab:kappas}
+\begin{tabular}{@{}L{5.2cm}L{6.6cm}rr@{}}
+\toprule
+Momento & Comparación & $n$ & $\kappa$ \\
+\midrule
+Calibración inicial (versión 2.5) & Autor frente a A y frente a B, decisiones independientes & \CifCalN & \CifKappaCalAutorA \\
+Tras la discusión & Autor, con los desacuerdos a la vista, frente a A & \CifCalN & \CifKappaCalRevA \\
+Validación posterior (versión final) & Autor a ciegas frente a la decisión final & \CifValN & \CifValKappa{} (\CifValIcInf{} a \CifValIcSup) \\
+\bottomrule
+\end{tabular}
+\par\footnotesize El valor tras la discusión no es independiente. Entre paréntesis, el intervalo de confianza del 95\,\% por \emph{bootstrap}.
+\end{table}
+
+\subsection{Extracción de datos en la lectura}
+La extracción se hizo en la misma lectura, con un libro de códigos cerrado: nivel, subrama, contenido, área, función, uso evaluativo, método, usuario de la IA, tipo de IA, tipo de dato y diseño (\texttt{docs/2\_protocolo.md} del repositorio). La subrama, el tipo de IA, el uso evaluativo y el método admiten varias etiquetas, y el nivel también cuando el estudio declara más de uno. El año, el país, el idioma y el tipo documental vienen de los metadatos. Se conserva la codificación del revisor cuya decisión prevaleció; si los dos incluyeron el registro, la de A.
+
+La Tabla~\ref{tab:acuerdo} muestra en cuántos de los \CifViaAB{} registros incluidos por ambos coincidió exactamente la codificación. El acuerdo es alto en tipo de dato (\pc{\CifAcTipoDato}), función (\pc{\CifAcFuncion}) y nivel (\pc{\CifAcNivel}), y bajo en método (\pc{\CifAcMetodo}).
+
+\begin{table}[ht]
+\centering\small
+\caption{Coincidencia exacta entre A y B por campo, en los \CifViaAB{} registros que ambos incluyeron.}\label{tab:acuerdo}
+\tabla{paper_acuerdo_campos}
+\end{table}
+
+\subsection{Extracción de resultados y metodología}
+Para describir qué encontraron los estudios y cómo lo midieron, se extrajeron cinco campos más del núcleo: resultado, sentido, diseño, temporalidad y análisis (Tabla~\ref{tab:definiciones}). Como los resúmenes omiten a menudo la temporalidad, el análisis y el detalle de los resultados, la extracción fue híbrida.
+
+\paragraph{Resúmenes.} A, con Claude Haiku, leyó los resúmenes de los \CifFbResN{} estudios del núcleo en lotes de 100, con la instrucción que está en \texttt{docs/4\_revisores\_ia.md} del repositorio. Un script validó los identificadores y las etiquetas; los errores de formato se corrigieron releyendo esos registros. En la misma fase, un agente escribió para cada registro colombiano una frase sobre lo que aborda (\texttt{datos/extraccion/colombia\_aborda.csv} del repositorio).
+
+\paragraph{Textos completos.} Se tomó una muestra estratificada por función $\times$ usuario entre los estudios del núcleo con PDF de acceso abierto según OpenAlex: \CifFbMuestraAprendizaje{} de aprendizaje, \CifFbMuestraEnsenanza{} de enseñanza, \CifFbMuestraEvalDocente{} de evaluación por el docente y \CifFbMuestraEvalEstudiante{} de evaluación por el estudiante (todos los que se pudieron descargar), más los \CifFbMuestraColombia{} colombianos del núcleo. Hubo \CifFbIntentos{} intentos de descarga: \CifFbDescargados{} funcionaron y \CifFbFallos{} fallaron y se reemplazaron por el siguiente estudio del mismo estrato. De cada PDF se extrajeron las secciones de método y resultados, hasta 25\,000 caracteres; cuando no cabían, se conservó la sección de resultados y se recortó el método (\CifFbRecorteMetodo{} textos). En \CifFbSinEncabezado{} textos no se identificaron los encabezados de las secciones. B, con Claude Sonnet, extrajo los mismos campos de esos textos, sin ver la lectura de los resúmenes, y anotó para cada uno la frase o la sección donde lo dice el texto.
+
+\paragraph{Resumen frente a texto completo.} Como A y B usan modelos distintos, comparar sus lecturas mezcla el efecto de la fuente con el del modelo. Por eso los \CifFbSonN{} resúmenes de la muestra se releyeron también con Sonnet, y la comparación se hizo en dos partes (Tabla~\ref{tab:resvstexto}): la fuente (resumen frente a texto completo, ambos con Sonnet) y el modelo (el mismo resumen leído por Haiku y por Sonnet).
+
+Con el mismo modelo, el texto completo informa la temporalidad en \CifFbFuenteTemporalidadGana{} estudios cuyo resumen no la informa, y el análisis en \CifFbFuenteAnalisisGana. El resumen no informa la temporalidad en el \pc{\CifFbSonNeTemporalidad} de la muestra, frente al \pc{\CifFbTexNeTemporalidad} del texto completo. Cuando las dos fuentes informan un campo, coinciden en el \pc{\CifFbFuenteTemporalidadAcAmbos} de los casos en temporalidad, el \pc{\CifFbFuenteDisenoAcAmbos} en diseño, el \pc{\CifFbFuenteSentidoAcAmbos} en sentido y el \pc{\CifFbFuenteAnalisisAcAmbos} en análisis. Entre modelos, con el mismo resumen, la coincidencia es mayor: \pc{\CifFbModeloSentidoAcAmbos} en sentido, \pc{\CifFbModeloDisenoAcAmbos} en diseño, \pc{\CifFbModeloTemporalidadAcAmbos} en temporalidad y \pc{\CifFbModeloAnalisisAcAmbos} en análisis. Lo que se pierde al leer solo el resumen se debe sobre todo a la fuente, en particular en la temporalidad y el análisis. Por eso, en los resultados, esos dos campos describen lo que informan los resúmenes y no lo que hicieron los estudios.
+
+\begin{table}[ht]
+\centering\small
+\caption{Extracción desde el resumen y desde el texto completo en la muestra de acceso abierto: a) efecto de la fuente; b) efecto del modelo.}\label{tab:resvstexto}
+\tabla{resumen_vs_texto}
+\end{table}
+
+\subsection{Corpus, núcleo y análisis}
+El análisis distingue dos niveles. El \textbf{corpus} son los \CifCorpus{} registros que pasaron los filtros por script y tenían resumen, es decir, los que leyeron los revisores. El \textbf{núcleo} son los \CifNucleo{} estudios del corpus que se incluyeron tras la lectura y la resolución de desacuerdos. La producción por año y los países se presentan para los dos niveles. Los concentrados por nivel, subrama, currículo y método, y el cruce de la función con el usuario de la IA, se calculan sobre el núcleo, porque solo sus estudios tienen codificación completa. Un borrador anterior definía un tercer nivel, los estudios del núcleo con datos de personas y diseño experimental o cuasiexperimental; se descartó porque dejaba fuera casi todos los estudios evaluativos, que se hacen sobre todo con datos de sistema.
+
+El cruce de función y usuario da cuatro categorías: enseñanza, aprendizaje, evaluación por el estudiante y evaluación por el docente (Tabla~\ref{tab:definiciones}). La función evaluativa se estudia sobre todo con datos de sistema: \CifFtEvalSis{} de los \CifNucFuncionEvaluativa{} estudios evaluativos (\pc{\CifFtEvalSisP}) evalúan una IA sin recoger datos de personas.
+
+El análisis descriptivo usa frecuencias, porcentajes y tablas de contingencia. Los porcentajes se calculan sobre el número de estudios, de modo que en los campos con varias etiquetas pueden sumar más de 100\,\%. Sobre el núcleo se hicieron además tres análisis, con el diseño y el sentido extraídos de los resúmenes:
+
+\begin{description}
+\item[Temáticas.] Cada temática combina un área con una categoría de función $\times$ usuario. Se describen las que tienen cinco estudios o más: número de estudios, diseños, temporalidad, análisis, sentido de los resultados y tres resultados típicos, elegidos al azar (semilla 20261214) entre los estudios con el sentido más frecuente de la temática.
+\item[Asociación entre variables.] Se cruzaron por pares el nivel, el área, la función-usuario, el diseño y el sentido (diez pruebas $\chi^2$ de independencia). Para estas pruebas cada estudio lleva una sola categoría: si declara dos niveles o más, \emph{varios}, y si cae en dos categorías de función-usuario o más, \emph{varias}. \emph{No especifica} y \emph{no reporta} se trataron como faltantes, por lo que cada prueba tiene su propio $n$, y las categorías con menos de cinco estudios se agruparon en \emph{otras}. Como en todas las tablas más del 20\,\% de las frecuencias esperadas era menor que cinco, el valor $p$ se estimó por Monte Carlo (10\,000 réplicas, semilla 20261214). Los diez valores $p$ se ajustaron por el método de \textcite{holm1979}, y como tamaño del efecto se reporta la V de \textcite{cramer1946}.
+\item[Análisis de correspondencias múltiples (ACM).] Se usó el ACM específico \parencite{leroux2010}, que permite conservar los \CifFcAcmN{} estudios: las variables activas son la función-usuario (enseñanza, aprendizaje y evaluación, como en la Figura~\ref{fig:sankey}; \emph{varias} si el estudio cae en más de una), el diseño, el nivel y el tipo de IA. La categoría \emph{no especifica} de cada una y toda categoría con menos del 5\,\% de los estudios entran como pasivas: conservan su lugar en el cálculo, pero no definen los ejes, de modo que las categorías raras no dominan la solución. El área y el sentido, con sus categorías \emph{no especifica} y \emph{no reporta}, son suplementarias, igual que el método y el análisis, que admiten varias etiquetas y entran como una indicadora por categoría. Se reporta la inercia bruta y la corregida de \textcite{benzecri1979}, las contribuciones de las categorías activas y las coordenadas de las pasivas y suplementarias. Como análisis de sensibilidad, se repitió un ACM clásico con los \CifFcAcmCcN{} estudios que tienen informadas las cinco variables (sus tablas y su figura están en \texttt{resultados/} del repositorio).
+\end{description}
+
+El procesamiento (filtros, $\kappa$, consolidación de decisiones, extracción del texto de los PDF, comparaciones, tablas, pruebas, ACM y figuras) se ejecutó en el proyecto y se verificó con una segunda ejecución en Claude Science (Anthropic), con los scripts de las fases de selección, extracción y análisis. Las tablas resultaron idénticas byte a byte a las del proyecto. Algunos textos extraídos de los PDF difirieron en detalles menores de extracción, probablemente por la versión de la librería; los agentes leyeron la versión del proyecto. La lectura de resúmenes y textos la hicieron agentes de Claude en el proyecto, porque Claude Science no está disponible dentro de los proyectos (Anexo~\ref{anx:raise}).
+
+\subsection{Repositorio y licencias de las bases}
+Los datos, el código y la documentación del estudio están en un repositorio público (\repourl; el Anexo~\ref{anx:repositorio} describe su contenido). Incluye el protocolo con el libro de códigos, el registro fechado de decisiones, los roles e instrucciones de los revisores de IA, la bitácora, los scripts numerados y, para cada uno de los \CifCorpus{} registros del corpus, su DOI (o el EID de Scopus si no tiene DOI), la decisión final con su código y la codificación. Los metadatos bibliográficos y los resúmenes que se publican son los de OpenAlex, que se distribuyen con licencia CC0.
+
+No se publican las exportaciones de Scopus ni de Dimensions, porque sus términos de uso no permiten redistribuir los registros exportados, ni los PDF de los textos completos, que tienen licencias variadas; de estos se publican el DOI y la dirección de descarga. Por eso la reproducibilidad tiene dos niveles. El análisis se reproduce de forma exacta desde los datos publicados: un script regenera en orden las tablas y las figuras. La búsqueda, en cambio, solo se puede repetir de forma aproximada con las ecuaciones del Anexo~\ref{anx:ecuaciones}, porque el contenido de las bases cambia con el tiempo y las exportaciones de Scopus y Dimensions requieren acceso propio. En el repositorio, el título, los autores y la revista son los de OpenAlex; los registros que no están en OpenAlex se identifican por su DOI (o por su identificador de OpenAlex, arXiv o Scopus). La única institución colombiana que solo constaba en la exportación de Scopus se anotó a partir del propio artículo (\texttt{datos/cribado/correcciones\_institucion.csv}), de modo que las cifras del análisis coinciden con las de este documento.
+
+\section{Resultados}
+\subsection{Selección de estudios}
+La Figura~\ref{fig:prisma} muestra el flujo. De \CifBusqueda{} registros quedaron \CifUnicos{} trabajos únicos, y los filtros por script dejaron un corpus de \CifCorpus. La lectura excluyó \CifExcluidosLectura; los motivos más frecuentes fueron la falta de datos originales (E4, \CifECuatro) y los estudios de percepción o autorreporte sin tarea matemática (E9, \CifENueve). El núcleo tiene \CifNucleo{} estudios, el \pc{\CifNucleoP} del corpus.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth]{prisma.pdf}
+\caption{Diagrama de flujo PRISMA 2020 adaptado. El nivel educativo se muestra como clasificación del núcleo, no como filtro.}\label{fig:prisma}
+\end{figure}
+
+\subsection{Producción y periodos}
+El corpus contiene \CifCorpusArticulos{} artículos de revista, \CifCorpusPreprints{} preprints y \CifCorpusSinFuente{} documentos declarados como artículos cuya fuente no se pudo verificar; en el núcleo son \CifArticulos, \CifPreprints{} y \CifSinFuente. Por idioma, el corpus tiene \CifCorpusIdiEn{} registros en inglés, \CifCorpusIdiEs{} en español y \CifCorpusIdiPt{} en portugués, y el núcleo, \CifIdiEn, \CifIdiEs{} y \CifIdiPt. En el corpus, la producción pasa de \CifCorpusAnioVeintiTres{} registros en 2023 a \CifCorpusAnioVeintiCuatro{} en 2024, \CifCorpusAnioVeintiCinco{} en 2025 y \CifCorpusAnioVeintiSeis{} en 2026, año incompleto a la fecha de búsqueda; en el núcleo, de \CifAnioVeintiTres{} a \CifAnioVeintiCuatro, \CifAnioVeintiCinco{} y \CifAnioVeintiSeis{} (Figura~\ref{fig:produccion}). Hay además \CifCorpusAnioVeintiSiete{} registros del corpus en prensa fechados en 2027, \CifAnioVeintiSiete{} de ellos en el núcleo.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{fig_produccion.pdf}
+\caption{Registros por año de publicación y tipo documental en el corpus ($n=\CifCorpus$) y en el núcleo ($n=\CifNucleo$).}\label{fig:produccion}
+\end{figure}
+
+En el corpus, \CifCorpusPre{} registros (\pc{\CifCorpusPreP}) son de 2020 a 2022, frente a \CifCorpusPost{} de 2023 en adelante; en el núcleo son \CifPre{} (\pc{\CifPreP}) y \CifPost{} (Tabla~\ref{tab:periodo}). En el primer periodo no hay ningún estudio con IA generativa; en el segundo, esta aparece en \CifLlmPost{} (\pc{\CifLlmPostP}). Los tutores inteligentes y el aprendizaje adaptativo están en ambos periodos (Tabla~\ref{tab:tipoia}). Con \CifPre{} estudios en el primer periodo, los porcentajes de los dos no son comparables.
+
+\begin{table}[ht]
+\centering\small
+\caption{Registros por periodo y tipo documental en el corpus y en el núcleo.}\label{tab:periodo}
+\tabla{produccion_periodo}
+\end{table}
+
+\begin{table}[ht]
+\centering\small
+\caption{Tipo de IA por periodo en el núcleo. Un estudio puede tener más de un tipo, por lo que las columnas no suman el número de estudios.}\label{tab:tipoia}
+\tabla{paper_tipo_ia_periodo}
+\end{table}
+
+\subsection{Distribución geográfica}
+En el corpus se conoce el país de \CifCorpusConPais{} registros y faltan \CifCorpusSinPais; aparecen \CifCorpusPaises{} países o territorios. En el núcleo se conoce el de \CifConPais{} estudios, faltan \CifSinPais{} y aparecen \CifPaises{} (Figura~\ref{fig:mapa}). En los dos niveles encabezan la lista Indonesia (\CifCorpusPaisIndonesia{} registros del corpus y \CifPaisIndonesia{} del núcleo) y Estados Unidos (\CifCorpusPaisEstadosUnidos{} y \CifPaisEstadosUnidos); al menos uno de los dos figura en el \pc{\CifCorpusPaisTopDosP} del corpus y en el \pc{\CifPaisTopDosP} del núcleo. En el corpus les siguen China (\CifCorpusPaisChina) y Brasil (\CifCorpusPaisBrasil); en el núcleo, Turquía (\CifPaisTurquia) y China (\CifPaisChina) (Tabla~\ref{tab:paises}). En América Latina, los países con más registros son Brasil, Ecuador (\CifCorpusPaisEcuador{} en el corpus, \CifPaisEcuador{} en el núcleo) y México (\CifCorpusPaisMexico{} y \CifPaisMexico); Colombia tiene \CifCorpusPaisColombia{} y \CifPaisColombia.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{fig_mapa_paises.pdf}
+\caption{Registros por país de afiliación de los autores, con conteo completo: a) corpus ($n=\CifCorpus$); b) núcleo ($n=\CifNucleo$). En el corpus hay \CifCorpusPaisesNoDib{} territorios con registros que no se dibujan porque la cartografía de base (Natural Earth, escala 1:110\,m) no los incluye; entre ellos, Hong Kong.}\label{fig:mapa}
+\end{figure}
+
+\begin{table}[ht]
+\centering\small
+\caption{Los quince países con más registros en el corpus, con su cifra en el núcleo. Porcentajes sobre \CifCorpus{} y \CifNucleo{} registros; un registro con autores de varios países cuenta en cada uno.}\label{tab:paises}
+\tabla{paper_paises}
+\end{table}
+
+\subsection{Colombia}
+\CifColCorpus{} registros del corpus tienen al menos un autor con afiliación colombiana, y \CifColNucleo{} de ellos están en el núcleo. Un registro se retiró de la lista porque la base asignaba a Colombia una afiliación ambigua («Universidad de Córdoba») que corresponde a España; la corrección del país consta en \texttt{datos/cribado/correcciones\_pais.csv} del repositorio. La lista de los registros, con su decisión final y una frase sobre lo que aborda cada uno, escrita por un agente (Revisor A) a partir del resumen, está en \texttt{resultados/tablas/colombia.csv}. Las cifras de esta sección salen de \texttt{codigo/4\_analisis/21\_colombia.py}.
+
+\paragraph{Años e idioma.} La producción colombiana es reciente: \CifColResAnioVeinte{} registro es de 2020, \CifColResAnioVeintitres{} de 2023, \CifColResAnioVeinticuatro{} de 2024, \CifColResAnioVeinticinco{} de 2025 y \CifColResAnioVeintiseis{} de 2026, de modo que \CifColResPeriodoPost{} de los \CifColCorpus{} son del periodo posterior a la IA generativa. Por idioma, hay \CifColResIdiomaEs{} en español y \CifColResIdiomaEn{} en inglés.
+
+\paragraph{Instituciones y ciudades.} Las instituciones colombianas se identificaron en los \CifColCorpus{} registros: son \CifColResInstitucionesDistintas{} instituciones en \CifColCiudades{} ciudades (Figura~\ref{fig:colombia}). Ninguna institución tiene más de \CifColResInstitucionesConMasRegistrosN{} registros (la Universidad del Atlántico). Barranquilla reúne \CifColResCiudadBarranquilla{} registros y Bogotá \CifColResCiudadBogota; las demás ciudades tienen uno o dos. Hay \CifColInternacional{} colaboraciones internacionales (coautores con afiliación fuera de Colombia; conteo completo) y \CifColResColaboracionNacional{} tienen solo autores colombianos.
+
+\paragraph{De qué tratan y por qué se excluyen.} De los \CifColExcluidos{} registros excluidos, \CifColECuatro{} lo fueron por no aportar datos originales (E4), \CifColENueve{} por ser estudios de percepción sin tarea matemática (E9) y \CifColResCodigoEUno{} por no usar IA o usarla de forma tangencial (E1). Según la columna \emph{aborda}, los E4 son sobre todo revisiones o mapeos de literatura (\CifColResCodigoTipoECuatroRevision), además de análisis conceptuales o teóricos (\CifColResCodigoTipoECuatroTeorico), un ensayo sin método ni datos (\CifColResCodigoTipoECuatroEnsayo) y una propuesta pedagógica sin evaluación (\CifColResCodigoTipoECuatroPropuesta); los E9 recogen percepciones de docentes en formación y en ejercicio (Tabla~\ref{tab:colexclusion}). Entre las revisiones hay dos trabajos relacionados de los mismos autores y sobre el mismo tema, las oportunidades de aprendizaje de matemáticas con IA en contextos rurales (R10156 y R10157): son revisiones analíticas de casos publicados, no estudios de casos propios. El tipo de trabajo se asignó con una regla de palabras clave sobre la columna \emph{aborda}, documentada en el script, y el autor corrigió \CifColResTipoCorregidosRegistros{} asignaciones al revisarla (\texttt{datos/cribado/correcciones\_tipo\_colombia.csv}).
+
+\begin{table}[ht]
+\centering\small
+\caption{Registros colombianos excluidos, por código de exclusión y tipo de trabajo (regla de palabras clave sobre la columna \emph{aborda}). $^\dagger$ Tipo corregido por el autor.}\label{tab:colexclusion}
+\tabla{colombia_exclusion}
+\end{table}
+
+\paragraph{Los estudios del núcleo.} En los \CifColNucleo{} estudios incluidos la función es didáctica (\CifColResNucleoFuncionDidactica{} de \CifColNucleo), el usuario de la IA es el estudiante (\CifColResNucleoUsuarioIaEstudiante{} de \CifColNucleo) y los datos son de personas (\CifColResNucleoTipoDatoPersonas{} de \CifColNucleo). Cada uno trata un área distinta: R03158 usa chatbots de IA generativa como tutor para enseñar derivadas en un curso de cálculo; R11123 diseña y prueba algoritmos de IA en Python y Google Colab para la enseñanza de fracciones en secundaria, y R08597 mide el efecto de un aprendizaje por descubrimiento con ChatGPT sobre sistemas de ecuaciones lineales en la educación media. Por tipo de IA, \CifColResNucleoTipoIaGenerativaLlm{} usan IA generativa y \CifColResNucleoTipoIaAdaptativo{} un sistema adaptativo. Son colaboraciones internacionales \CifColResNucleoColaboracionInternacional{} de los \CifColNucleo: R08597 tiene coautores de Indonesia y uno de la Universidad de la Costa; R03158, un coautor en España, y R11123, uno en Panamá.
+
+\paragraph{Evaluación.} Ningún estudio colombiano del núcleo tiene función evaluativa. En el corpus, \CifColResAbordaEvaluacionRegistros{} registro trata la evaluación: R05515, un marco de evaluación formativa automatizada para cursos de matemáticas con retroalimentación sobre errores comunes, que se excluyó por el código E1.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.75\textwidth]{fig_mapa_colombia.pdf}
+\caption{Registros con afiliación colombiana por ciudad de la institución (sede registrada en ROR), en el corpus ($n=\CifColCorpus$) y en el núcleo ($n=\CifColNucleo$). Un registro con instituciones de varias ciudades cuenta en cada una.}\label{fig:colombia}
+\end{figure}
+
+\subsection{Concentrados del núcleo}
+En el núcleo, la IA la usa solo el estudiante en \CifNucUsuarioIaEstudiante{} estudios (\pc{\CifNucUsuarioIaEstudianteP}), solo el docente en \CifNucUsuarioIaDocente{} y ambos en \CifNucUsuarioIaAmbos. Por el diseño codificado en la lectura (la extracción de resultados lo volvió a clasificar con la lista de la versión 3.0; ver más adelante), hay \CifNucDisenoCualitativo{} estudios cualitativos, \CifNucDisenoCuasi{} cuasiexperimentales, \CifNucDisenoEvaluacionSistema{} evaluaciones de sistema, \CifNucDisenoExperimental{} experimentales, \CifNucDisenoMixto{} mixtos y \CifNucDisenoEncuesta{} encuestas.
+
+\paragraph{Nivel educativo.} La universidad (\CifNucNivelUniversitario{} estudios) y la secundaria (\CifNucNivelSecundaria) son los niveles más estudiados. Siguen media (\CifNucNivelMedia), primaria (\CifNucNivelPrimaria) y posgrado (\CifNucNivelPosgrado). Preescolar (\CifNucNivelPreescolar) y técnico y tecnológico (\CifNucNivelTecnicoTecnologico) suman muy pocos casos. En \CifNucNivelNe{} estudios el resumen no declara el nivel (Tabla~\ref{tab:nivel}).
+
+\paragraph{Subrama.} La enseñanza y el aprendizaje están en el \pc{\CifNucSubramaEnsenanzaAprendizajeP} del núcleo. La formación docente aparece en \CifNucSubramaFormacionDocente{} estudios; la evaluación, en \CifNucSubramaEvaluacion; las dificultades y los errores, en \CifNucSubramaDificultadesErrores, y el currículo, en \CifNucSubramaCurriculo{} (Tabla~\ref{tab:subrama}).
+
+\begin{table}[ht]
+\centering\small
+\begin{minipage}[t]{0.49\textwidth}
+\centering
+\caption{Núcleo por nivel educativo ($n=\CifNucleo$). Un estudio con varios niveles cuenta en cada uno.}\label{tab:nivel}
+\tabla{concentrado_nivel}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\textwidth}
+\centering
+\caption{Núcleo por subrama ($n=\CifNucleo$). Admite varias etiquetas.}\label{tab:subrama}
+\tabla{concentrado_subrama}
+\end{minipage}
+\end{table}
+
+\paragraph{Currículo.} En \CifNucAreaNe{} estudios (\pc{\CifNucAreaNeP}) el resumen no precisa el área matemática. Entre los que sí, las más frecuentes son álgebra (\CifNucAreaAlgebra), números (\CifNucAreaNumeros), geometría (\CifNucAreaGeometria) y cálculo (\CifNucAreaCalculo), con otros \CifNucAreaVarias{} que trabajan varias áreas (Tabla~\ref{tab:area}). El contenido concreto es muy disperso: \CifNucContNe{} estudios no lo declaran, y en el resto hay \CifNucContDistintos{} descripciones distintas. La Tabla~\ref{tab:contenido} lista las que aparecen en \CifNucContMinimo{} o más estudios.
+
+\begin{table}[ht]
+\centering\small
+\begin{minipage}[t]{0.40\textwidth}
+\centering
+\caption{Núcleo por área matemática ($n=\CifNucleo$).}\label{tab:area}
+\tabla{concentrado_area}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.58\textwidth}
+\centering\footnotesize
+\caption{Contenidos que aparecen en \CifNucContMinimo{} o más estudios del núcleo.}\label{tab:contenido}
+\tabla{paper_contenido}
+\end{minipage}
+\end{table}
+
+\paragraph{Método.} La planeación docente con IA (\CifNucMetodoPlaneacionDocente), la tutoría por diálogo (\CifNucMetodoTutoriaDialogo), la resolución de problemas (\CifNucMetodoResolucionProblemas) y la práctica adaptativa (\CifNucMetodoPracticaAdaptativa) son los métodos más frecuentes. En \CifNucMetodoNe{} estudios (\pc{\CifNucMetodoNeP}) el resumen no lo especifica (Tabla~\ref{tab:metodo}). Es también el campo con menor acuerdo entre revisores.
+
+\paragraph{Tipo de IA.} La IA generativa está en \CifNucTipoIaGenerativaLlm{} estudios del núcleo (\pc{\CifNucTipoIaGenerativaLlmP}), el aprendizaje adaptativo en \CifNucTipoIaAdaptativo{} y los tutores inteligentes en \CifNucTipoIaTutorInteligente. En \CifNucTipoIaNe{} el resumen declara que hay IA, pero no dice cuál (Tabla~\ref{tab:tipoianucleo}).
+
+\begin{table}[ht]
+\centering\small
+\begin{minipage}[t]{0.49\textwidth}
+\centering
+\caption{Núcleo por método de enseñanza ($n=\CifNucleo$). Admite varias etiquetas.}\label{tab:metodo}
+\tabla{concentrado_metodo}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\textwidth}
+\centering
+\caption{Núcleo por tipo de IA ($n=\CifNucleo$). Admite varias etiquetas.}\label{tab:tipoianucleo}
+\tabla{concentrado_tipo_ia}
+\end{minipage}
+\end{table}
+
+\subsection{Función y usuario de la IA}
+En el núcleo, \CifNucFuncionDidactica{} estudios tienen función didáctica (\pc{\CifNucFuncionDidacticaP}), \CifNucFuncionEvaluativa{} evaluativa (\pc{\CifNucFuncionEvaluativaP}) y \CifNucFuncionAmbas{} ambas.
+
+\paragraph{La lente función $\times$ usuario.} La función dice para qué se usa la IA (enseñar o aprender, en la función didáctica; calificar, retroalimentar, diagnosticar o generar ítems, en la evaluativa) y el usuario dice quién la maneja en el estudio: el estudiante, el docente o ambos (Tabla~\ref{tab:definiciones}). La dicotomía didáctico/evaluativo del encargo agrupa en la función didáctica dos situaciones de aula distintas: el docente que usa la IA para planear o conducir su enseñanza y el estudiante que la usa para aprender. Por eso, al cruzar la función con el usuario, la función didáctica se divide en \emph{enseñanza} (didáctica y docente) y \emph{aprendizaje} (didáctica y estudiante), y la evaluativa se conserva como \emph{evaluación}. El par didáctico/evaluativo pasa así a la terna enseñanza–aprendizaje–evaluación, que es la que usan el diagrama de flujo, las temáticas y el ACM. En el diagrama la evaluación no se separa por usuario (decisión del autor); esa separación está en la Tabla~\ref{tab:funcionusuario} y en la figura \texttt{resultados/figuras/fig\_funcion\_usuario.pdf} del repositorio.
+
+\paragraph{Cómo leer el diagrama.} La Figura~\ref{fig:sankey} es un diagrama de flujo (Sankey) con tres columnas que se leen de izquierda a derecha. La primera es el usuario de la IA (estudiante, docente o ambos); la segunda, la función (enseñanza y aprendizaje en azul, evaluación en naranja), y la tercera, los cuatro métodos de enseñanza más frecuentes de cada función didáctica o los usos de la evaluación, con \emph{otros} y \emph{sin dato}. Cada banda une una categoría con la siguiente y su grosor es proporcional al número de estudios que hacen ese recorrido. Como varios campos admiten más de una etiqueta, un estudio puede aportar a varias bandas: el usuario \emph{ambos} se reparte entre enseñanza y aprendizaje, la función \emph{ambas} va a su función didáctica y a la evaluación, y un estudio con dos métodos alimenta dos bandas. Por eso la salida de un nodo puede superar su entrada; el número entre paréntesis en cada nodo es el de estudios distintos. El diagrama responde a una pregunta descriptiva: en el núcleo, ¿quién usa la IA, para qué función y con qué método o uso evaluativo?
+
+\begin{figure}[!hbp]
+\centering
+\includegraphics[width=0.9\textwidth,height=0.62\textheight,keepaspectratio]{fig_sankey_funcion.pdf}
+\caption{Del usuario de la IA a la función y al método o uso evaluativo en el núcleo ($n=\CifNucleo$). El grosor de cada banda es el número de estudios. Azul: funciones didácticas (enseñanza = didáctica y docente; aprendizaje = didáctica y estudiante); naranja: evaluación, sin separar por usuario. En la tercera columna se muestran los cuatro métodos (o usos evaluativos) más frecuentes de cada función; \emph{otros} reúne los estudios con alguna etiqueta distinta y \emph{sin dato}, los que no especifican ninguna. Un estudio multietiqueta aporta a varias bandas: el usuario \emph{ambos} va a enseñanza y a aprendizaje, la función \emph{ambas} va a su función didáctica y a evaluación, y un estudio con varios métodos o usos aporta a cada uno. Entre paréntesis, el número de estudios de cada nodo; por las bandas múltiples, un nodo puede ser más alto que ese número y su salida puede superar su entrada.}\label{fig:sankey}
+\end{figure}
+
+En el diagrama, de los estudios en que la usa el estudiante, \CifSkEstudianteAprendizaje{} van al aprendizaje y \CifSkEstudianteEvaluacion{} a la evaluación; de aquellos en que la usa el docente, \CifSkDocenteEnsenanza{} van a la enseñanza y \CifSkDocenteEvaluacion{} a la evaluación. La evaluación (\CifSkNEvaluacion{} estudios) viene sobre todo del docente. En el aprendizaje (\CifSkNAprendizaje), los métodos más frecuentes son la tutoría por diálogo (\CifSkAprendizajeTutoriaPorDialogo), la resolución de problemas (\CifSkAprendizajeResolucionDeProblemas), la práctica adaptativa (\CifSkAprendizajePracticaAdaptativa) y la visualización y los manipulativos (\CifSkAprendizajeVisualizacionYManipulativos), y \CifSkAprendizajeSinDato{} resúmenes no especifican el método. En la enseñanza (\CifSkNEnsenanza) predomina la planeación docente con IA (\CifSkEnsenanzaPlaneacionDocenteConIa), con \CifSkEnsenanzaSinDato{} sin dato. En la evaluación, los usos son la calificación (\CifSkEvaluacionCalificacion), el diagnóstico (\CifSkEvaluacionDiagnostico), la retroalimentación (\CifSkEvaluacionRetroalimentacion) y la generación de ítems (\CifSkEvaluacionGeneracionDeItems).
+
+Al separar la evaluación por usuario, en cuatro categorías (Tabla~\ref{tab:funcionusuario}; la figura está en \texttt{resultados/figuras/fig\_funcion\_usuario.pdf} del repositorio), la categoría más poblada es el aprendizaje (\CifFuAprendizaje{} estudios, \pc{\CifFuAprendizajeP}), donde destacan la tutoría por diálogo (\CifFuAprendizajeDialogo), la resolución de problemas (\CifFuAprendizajeProblemas) y la práctica adaptativa (\CifFuAprendizajeAdaptativa). La enseñanza reúne \CifFuEnsenanza{} estudios (\pc{\CifFuEnsenanzaP}) y corresponde sobre todo a la planeación de clases (\CifFuEnsenanzaPlaneacion).
+
+En la función evaluativa la proporción se invierte: la evaluación por el docente (\CifFuEvalDoc) supera a la evaluación por el estudiante (\CifFuEvalEst). En la primera predominan la calificación (\CifFuEvalDocCalif) y la generación de ítems (\CifFuEvalDocItems); en la segunda, la retroalimentación (\CifFuEvalEstRetro) y el diagnóstico (\CifFuEvalEstDiag). \CifFuVarias{} estudios caen en más de una categoría, por la función \emph{ambas} o el usuario \emph{ambos}.
+
+
+
+\begin{table}[ht]
+\centering\small
+\caption{Función $\times$ usuario de la IA en el núcleo. Porcentajes sobre los \CifNucleo{} estudios; las categorías suman más porque un estudio puede estar en varias.}\label{tab:funcionusuario}
+\tabla{funcion_usuario}
+\end{table}
+
+Las dos funciones se estudian con datos distintos (Tabla~\ref{tab:funciondato}). El \pc{\CifFtDidPerP} de los estudios didácticos tiene datos de personas, mientras que el \pc{\CifFtEvalSisP} de los evaluativos tiene datos de sistema.
+
+\begin{table}[ht]
+\centering\small
+\caption{Función de la IA por tipo de dato en el núcleo.}\label{tab:funciondato}
+\tabla{funcion_tipo_dato}
+\end{table}
+
+\subsection{Tablas de contingencia del núcleo}
+Las Tablas~\ref{tab:ctnivel}, \ref{tab:ctarea} y~\ref{tab:ctmetodo} cruzan la función con el nivel, el área y el método. Con \CifNucFuncionEvaluativa{} estudios evaluativos y \CifNucFuncionAmbas{} con ambas funciones, las columnas no didácticas tienen pocos casos por celda. En la mayoría de los estudios evaluativos el resumen no especifica un método de enseñanza, porque el campo describe cómo se enseña.
+
+\begin{table}[ht]
+\centering\small
+\begin{minipage}[t]{0.47\textwidth}
+\centering\footnotesize\setlength{\tabcolsep}{2.5pt}
+\caption{Nivel por función en el núcleo. El total supera \CifNucleo{} porque un estudio puede declarar varios niveles.}\label{tab:ctnivel}
+\tabla{contingencia_nivel_funcion}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.51\textwidth}
+\centering\footnotesize\setlength{\tabcolsep}{2.5pt}
+\caption{Área por función en el núcleo.}\label{tab:ctarea}
+\tabla{contingencia_area_funcion}
+\end{minipage}
+\end{table}
+
+\begin{table}[ht]
+\centering\small
+\caption{Método por función en el núcleo. El total supera \CifNucleo{} porque un estudio puede tener varios métodos.}\label{tab:ctmetodo}
+\tabla{contingencia_metodo_funcion}
+\end{table}
+
+\subsection{Diseños y resultados reportados}
+Según los resúmenes del núcleo, los diseños más frecuentes son el cuasiexperimental (\CifFbResDisenoCuasi{} estudios), el cualitativo (\CifFbResDisenoCualitativo) y la evaluación de sistema (\CifFbResDisenoEvaluacionSistema); siguen el mixto (\CifFbResDisenoMixto), el correlacional (\CifFbResDisenoCorrelacional), el experimental (\CifFbResDisenoExperimental) y la encuesta descriptiva (\CifFbResDisenoEncuesta), y \CifFbResDisenoNe{} resúmenes no lo informan. La temporalidad no se informa en \CifFbResTemporalidadNe{} resúmenes (\pc{\CifFbResNeTemporalidad}); entre los que la informan predomina la medición antes y después (\CifFbResTemporalidadPrePost), frente a \CifFbResTemporalidadLongitudinal{} estudios longitudinales y \CifFbResTemporalidadTransversal{} transversales. El análisis más frecuente es la comparación entre grupos o momentos (\CifFbResAnalisisComparacion), seguido de la categorización cualitativa (\CifFbResAnalisisCategorizacion), el análisis descriptivo (\CifFbResAnalisisDescriptivo), las métricas de sistema (\CifFbResAnalisisMetricasSistema) y la correlación (\CifFbResAnalisisCorrelacion); \CifFbResAnalisisNe{} resúmenes no lo informan.
+
+En cuanto al sentido de los resultados, \CifFbResSentidoFavorable{} resúmenes reportan que la IA mejora lo medido, \CifFbResSentidoMixto{} un resultado mixto, \CifFbResSentidoSinEfecto{} ningún efecto y \CifFbResSentidoDesfavorable{} un efecto desfavorable; \CifFbResSentidoNoReporta{} (\pc{\CifFbResNeSentido}) no dicen en qué sentido van. Estas cifras describen lo que declaran los resúmenes. No se evaluó la calidad metodológica ni el riesgo de sesgo de los estudios, de modo que no son una estimación de la eficacia de la IA.
+
+\subsection{Resultados por temática}
+Al cruzar el área con la función-usuario resultan \CifFcTematicas{} temáticas, \CifFcTematicasCinco{} de ellas con cinco estudios o más (Tabla~\ref{tab:tematicas}; la tabla completa, con tres resultados típicos por temática, está en \texttt{resultados/tablas/tematicas.csv} del repositorio). Las dos más grandes no tienen área declarada: el aprendizaje (\CifFcTemNeAprendizaje{} estudios) y la enseñanza (\CifFcTemNeEnsenanza). Con área declarada, todas las temáticas de diez estudios o más corresponden al aprendizaje o a la enseñanza: álgebra (\CifFcTemAlgebraAprendizaje), cálculo (\CifFcTemCalculoAprendizaje), geometría (\CifFcTemGeometriaAprendizaje), números (\CifFcTemNumerosAprendizaje), varias áreas (\CifFcTemVariasAprendizaje), estadística y probabilidad (\CifFcTemEstadisticaProbabilidadAprendizaje) y modelación (\CifFcTemModelacionAprendizaje) en el aprendizaje, y números (\CifFcTemNumerosEnsenanza), álgebra (\CifFcTemAlgebraEnsenanza) y geometría (\CifFcTemGeometriaEnsenanza) en la enseñanza. La evaluación por el docente sin área declarada reúne \CifFcTemNeEvalDocente{} estudios, y la evaluación por el estudiante sin área declarada, \CifFcTemNeEvalEstudiante.
+
+En la mayoría de las temáticas de aprendizaje el diseño más frecuente es el cuasiexperimental; en la mayoría de las de enseñanza, el cualitativo, y en las evaluativas, la evaluación de sistema. Las temáticas evaluativas y las de enseñanza informan la temporalidad en menos resúmenes que la mayoría de las de aprendizaje (Tabla~\ref{tab:tematicas}).
+
+\begin{table}[ht]
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{Temáticas con cinco estudios o más en el núcleo. Diseño más frecuente, sin contar \emph{no especifica}; Temp.: resúmenes que informan la temporalidad; Fav.: sentido favorable; No rep.: no reportan el sentido. Porcentajes sobre el $n$ de cada temática; datos extraídos de los resúmenes.}\label{tab:tematicas}
+\tabla{paper_tematicas}
+\end{table}
+
+\subsection{Asociación entre variables}
+La Tabla~\ref{tab:asociacion} presenta las diez pruebas. Tras el ajuste de Holm se mantienen cinco asociaciones: la función-usuario con el diseño ($V=\CifFcAsFuDisenoV$, $n=\CifFcAsFuDisenoN$), el nivel con el área ($V=\CifFcAsNivelAreaV$, $n=\CifFcAsNivelAreaN$), el nivel con la función-usuario ($V=\CifFcAsNivelFuV$, $n=\CifFcAsNivelFuN$), el diseño con el sentido ($V=\CifFcAsDisenoSentidoV$, $p$ ajustado $=\CifFcAsDisenoSentidoPHolm$, $n=\CifFcAsDisenoSentidoN$) y el nivel con el diseño ($V=\CifFcAsNivelDisenoV$, $p$ ajustado $=\CifFcAsNivelDisenoPHolm$, $n=\CifFcAsNivelDisenoN$). El área con la función-usuario ($p=\CifFcAsAreaFuP$) y la función-usuario con el sentido ($p=\CifFcAsFuSentidoP$) eran significativas antes del ajuste y dejan de serlo después (\CifFcAsAreaFuPHolm{} y \CifFcAsFuSentidoPHolm). El área con el diseño, el área con el sentido y el nivel con el sentido no muestran asociación.
+
+Las pruebas que incluyen el área usan solo los estudios que la declaran, y las que incluyen el sentido, solo los que lo reportan; por eso su $n$ es menor.
+
+\begin{table}[ht]
+\centering\small
+\caption{Asociación entre pares de variables en el núcleo. $n$: estudios con las dos variables informadas. $^\dagger$ Valor $p$ por Monte Carlo (10\,000 réplicas), porque más del 20\,\% de las frecuencias esperadas es menor que cinco. $p$ (Holm): ajustado por comparaciones múltiples sobre las diez pruebas.}\label{tab:asociacion}
+\tabla{asociacion}
+\end{table}
+
+\subsection{Análisis de correspondencias múltiples}
+El ACM específico usa los \CifFcAcmN{} estudios del núcleo y \CifFcAcmK{} categorías activas. Pasaron a pasivas \CifFcAcmNPasivas{} categorías (Tabla~\ref{tab:acmpasivas}): las \CifFcAcmPasivasNe{} \emph{no especifica} y \CifFcAcmPasivasMenor{} con menos del 5\,\% de los estudios, entre ellas los diseños experimental, correlacional y de encuesta, el posgrado y el PLN para evaluación. La primera dimensión tiene una inercia bruta del \pc{\CifFcAcmIneUno} y corregida de \pc{\CifFcAcmBenzUno}; la segunda, \pc{\CifFcAcmIneDos} y \pc{\CifFcAcmBenzDos}, y la tercera baja a \pc{\CifFcAcmBenzTres} corregida (Tabla~\ref{tab:acminercia}). Por eso se interpretan las dos primeras (Figura~\ref{fig:acm}). Se comentan las categorías cuya contribución supera el promedio, \pc{\CifFcAcmPromCtr} (100 entre \CifFcAcmK).
+
+La lectura que sigue es descriptiva: para cada dimensión se dice qué categorías activas la construyen (las que contribuyen más que el promedio, con el signo de su coordenada), qué oposición expresan entre los estudios y dónde caen las suplementarias y las pasivas. Después se examinan las categorías más alejadas del centro con los estudios que las forman (Tabla~\ref{tab:acmextremos}). La interpretación de esas oposiciones queda para la Discusión.
+
+\paragraph{Primera dimensión: enseñanza con IA generativa frente a aprendizaje con sistemas adaptativos.} La construyen el diseño (\pc{\CifFcAcmTotDisenoUno} de la inercia de la dimensión), la función-usuario (\pc{\CifFcAcmTotFuUno}), el tipo de IA (\pc{\CifFcAcmTotTipoIaUno}) y el nivel (\pc{\CifFcAcmTotNivelUno}). En el lado positivo están la enseñanza (coordenada $\CifFcAcmCoFuEnsenanzaUno$, contribución \pc{\CifFcAcmCtrFuEnsenanzaUno}), el diseño cualitativo ($\CifFcAcmCoDisenoCualitativoUno$; \pc{\CifFcAcmCtrDisenoCualitativoUno}), la IA generativa ($\CifFcAcmCoTipoIaGenerativaLlmUno$; \pc{\CifFcAcmCtrTipoIaGenerativaLlmUno}) y el nivel universitario ($\CifFcAcmCoNivelUniversitarioUno$; \pc{\CifFcAcmCtrNivelUniversitarioUno}). En el negativo, el diseño cuasiexperimental ($\CifFcAcmCoDisenoCuasiUno$; \pc{\CifFcAcmCtrDisenoCuasiUno}), el aprendizaje adaptativo ($\CifFcAcmCoTipoIaAdaptativoUno$; \pc{\CifFcAcmCtrTipoIaAdaptativoUno}), los tutores inteligentes ($\CifFcAcmCoTipoIaTutorInteligenteUno$; \pc{\CifFcAcmCtrTipoIaTutorInteligenteUno}) y el aprendizaje ($\CifFcAcmCoFuAprendizajeUno$; \pc{\CifFcAcmCtrFuAprendizajeUno}). En términos de la enseñanza de las matemáticas, la dimensión opone dos tipos de estudio. De un lado, el docente usa un modelo de lenguaje para preparar su enseñanza, con frecuencia en el nivel universitario, y el estudio lo describe con métodos cualitativos: \CifFcAcmPoloUnoPosN{} estudios tienen al menos dos de esas cuatro categorías. Del otro, el estudiante practica con un sistema adaptativo o un tutor inteligente, y el estudio mide el aprendizaje con un diseño cuasiexperimental: \CifFcAcmPoloUnoNegN{} estudios tienen al menos dos de esas cuatro categorías. La media y la secundaria quedan en este segundo lado ($\CifFcAcmCoNivelMediaUno$ y $\CifFcAcmCoNivelSecundariaUno$), aunque con contribuciones bajo el promedio.
+
+Las suplementarias acompañan esa oposición. El método de planeación docente con IA ($\CifFcAcmSupMetodoPlaneacionDocenteUno$) y el análisis por categorización cualitativa ($\CifFcAcmSupAnalisisCategorizacionUno$) caen en el lado positivo; la práctica adaptativa ($\CifFcAcmSupMetodoPracticaAdaptativaUno$), la gamificación ($\CifFcAcmSupMetodoGamificacionUno$), la comparación de grupos ($\CifFcAcmSupAnalisisComparacionUno$) y la correlación ($\CifFcAcmSupAnalisisCorrelacionUno$), en el negativo. El sentido de los resultados se ordena en la misma dirección, con coordenadas más cortas: el desfavorable ($\CifFcAcmSupSentidoDesfavorableUno$) y el no reportado ($\CifFcAcmSupSentidoNoReportaUno$) del lado de la enseñanza, y el favorable ($\CifFcAcmSupSentidoFavorableUno$) del lado del aprendizaje. Entre las pasivas, el posgrado ($\CifFcAcmSupNivelPosgradoUno$) se ubica con la enseñanza, y los diseños correlacional ($\CifFcAcmSupDisenoCorrelacionalUno$) y experimental ($\CifFcAcmSupDisenoExperimentalUno$), con el aprendizaje.
+
+\paragraph{Segunda dimensión: evaluación con datos de sistema frente al resto.} La construyen casi por completo la función-usuario (\pc{\CifFcAcmTotFuDos}) y el diseño (\pc{\CifFcAcmTotDisenoDos}), con dos categorías en el lado negativo: la evaluación ($\CifFcAcmCoFuEvaluacionDos$; \pc{\CifFcAcmCtrFuEvaluacionDos}) y la evaluación de sistema ($\CifFcAcmCoDisenoEvaluacionSistemaDos$; \pc{\CifFcAcmCtrDisenoEvaluacionSistemaDos}). En el lado positivo ninguna categoría supera la contribución promedio; la más alejada es el diseño cualitativo ($\CifFcAcmCoDisenoCualitativoDos$). La dimensión separa, por tanto, los estudios en los que la IA califica, diagnostica, retroalimenta o genera ítems y, en la mayoría de los casos, se juzga por su desempeño frente a una referencia, sin datos de estudiantes o docentes, de todos los demás: \CifFcAcmPoloDosNegN{} estudios tienen a la vez la función de evaluación y el diseño de evaluación de sistema. En ese extremo caen también las métricas de sistema como análisis ($\CifFcAcmSupAnalisisMetricasSistemaDos$), el PLN para evaluación, que es pasiva ($\CifFcAcmSupTipoIaNlpEvaluacionDos$), y el nivel no especificado, también pasiva ($\CifFcAcmSupNivelNeDos$): el \pc{\CifFcAcmExtFuEvaluacionNivelNeP} de los estudios de evaluación no declara a qué nivel educativo pertenecen las respuestas que se evalúan. El sentido mixto ($\CifFcAcmSupSentidoMixtoDos$) y el desfavorable ($\CifFcAcmSupSentidoDesfavorableDos$) se desplazan algo hacia ese lado.
+
+\paragraph{Variables que no separan.} Las áreas matemáticas quedan cerca del origen (en la primera dimensión, entre $\CifFcAcmSupAreaNumerosUno$ y $\CifFcAcmSupAreaCalculoUno$): el área no distingue los perfiles que definen las variables activas. Lo mismo ocurre con la función-usuario \emph{varias} ($\CifFcAcmSupFuVariasUno$; $\CifFcAcmSupFuVariasDos$), que es pasiva, y con la tutoría por diálogo ($\CifFcAcmSupMetodoTutoriaDialogoUno$; $\CifFcAcmSupMetodoTutoriaDialogoDos$) y la resolución de problemas ($\CifFcAcmSupMetodoResolucionProblemasUno$), que se reparten entre los dos lados de la primera dimensión. Las demás coordenadas están en \texttt{resultados/tablas/acm\_suplementarias.csv} del repositorio.
+
+\paragraph{Categorías alejadas del centro.} Para decidir qué categorías se alejan del centro se usa la regla de \textcite{leroux2010}. La desviación de una categoría en un eje es la coordenada del punto medio de los estudios que la tienen, dividida por la desviación típica del eje, que es la raíz de su valor propio ($\sqrt{\lambda}$). Una desviación de 1 o más en valor absoluto es grande y una de 0,5 o más es notable. Por la relación baricéntrica, esa desviación coincide con la coordenada de la categoría en el mapa (Figura~\ref{fig:acm}; Tabla~\ref{tab:acmcontrib}); el script lo comprueba. De las \CifFcAcmDesvCategorias{} categorías activas, pasivas y suplementarias, \CifFcAcmDesvGrandeUno{} tienen una desviación grande en la primera dimensión y \CifFcAcmDesvNotableUno{} una notable; en la segunda, \CifFcAcmDesvGrandeDos{} y \CifFcAcmDesvNotableDos. Se examinan las de desviación grande y, además, las pasivas raras, es decir, las que tienen menos de \CifFcAcmRaraUmbral{} estudios (\pc{\CifFcAcmRaraP} del núcleo), sin contar \emph{no especifica}. Para cada una, la Tabla~\ref{tab:acmextremos} da su perfil y los dos estudios con la coordenada más extrema en su eje. Varios estudios comparten esa coordenada porque tienen el mismo perfil en las cuatro variables activas; entre ellos se toman los primeros por número de registro.
+\begin{itemize}
+\item \emph{Extremo positivo de la primera dimensión.} La enseñanza (\CifFcAcmExtFuEnsenanzaN{} estudios) y la planeación docente con IA (\CifFcAcmExtMetodoPlaneacionDocenteN) son casi el mismo grupo: el \pc{\CifFcAcmExtMetodoPlaneacionDocenteFuEnsenanzaP} de los estudios de planeación son de enseñanza y el \pc{\CifFcAcmExtMetodoPlaneacionDocenteTipoIaGenerativaLlmP} usan IA generativa. De los estudios de enseñanza, el \pc{\CifFcAcmExtFuEnsenanzaTipoIaGenerativaLlmP} usa IA generativa, el \pc{\CifFcAcmExtFuEnsenanzaDisenoCualitativoP} tiene diseño cualitativo, el \pc{\CifFcAcmExtFuEnsenanzaNivelUniversitarioP} es de nivel universitario y el \pc{\CifFcAcmExtFuEnsenanzaSentidoNoReportaP} no reporta el sentido de sus resultados. Los ilustran R00087 (docentes en formación que diseñan un módulo culturalmente pertinente con ChatGPT como interlocutor crítico) y R00139 (docentes de secundaria en formación que piden, evalúan y adaptan tareas generadas por ChatGPT).
+\item \emph{Extremo negativo de la primera dimensión.} Los tutores inteligentes (\CifFcAcmExtTipoIaTutorInteligenteN{} estudios), el aprendizaje adaptativo (\CifFcAcmExtTipoIaAdaptativoN) y la práctica adaptativa como método (\CifFcAcmExtMetodoPracticaAdaptativaN) son estudios de aprendizaje (\pc{\CifFcAcmExtTipoIaTutorInteligenteFuAprendizajeP} y \pc{\CifFcAcmExtTipoIaAdaptativoFuAprendizajeP}), con datos de personas y, en algo más de la mitad, con diseño cuasiexperimental (\pc{\CifFcAcmExtTipoIaTutorInteligenteDisenoCuasiP} y \pc{\CifFcAcmExtTipoIaAdaptativoDisenoCuasiP}). La práctica adaptativa se apoya en sistemas adaptativos (\pc{\CifFcAcmExtMetodoPracticaAdaptativaTipoIaAdaptativoP}) o tutores (\pc{\CifFcAcmExtMetodoPracticaAdaptativaTipoIaTutorInteligenteP}). El sentido favorable llega al \pc{\CifFcAcmExtTipoIaAdaptativoSentidoFavorableP} en los sistemas adaptativos y al \pc{\CifFcAcmExtMetodoPracticaAdaptativaSentidoFavorableP} en la práctica adaptativa. Los ilustran R00163 (efecto de un tutor inteligente en el compromiso y la retención en la educación media) y R01140 (juego adaptativo con elementos etnomatemáticos para el mínimo común múltiplo y el máximo común divisor).
+\item \emph{Extremo negativo de la segunda dimensión.} La evaluación (\CifFcAcmExtFuEvaluacionN{} estudios) coincide casi siempre con la evaluación de sistema (\CifFcAcmExtFuEvaluacionDisenoEvaluacionSistemaN, \pc{\CifFcAcmExtFuEvaluacionDisenoEvaluacionSistemaP}); el \pc{\CifFcAcmExtFuEvaluacionTipoDatoSistemaP} usa datos de sistema y el \pc{\CifFcAcmExtFuEvaluacionMetodoNeP} no tiene método de enseñanza, como es de esperar. Su uso más frecuente es la calificación (\CifFcAcmExtFuEvaluacionUsoEvalCalificacionN). La evaluación de sistema, en cambio, es más amplia que la función evaluativa: de sus \CifFcAcmExtDisenoEvaluacionSistemaN{} estudios, \CifFcAcmExtDisenoEvaluacionSistemaFuEvaluacionN{} son de evaluación y \CifFcAcmExtDisenoEvaluacionSistemaFuAprendizajeN{} de aprendizaje (por ejemplo, tutores por diálogo cuyas respuestas se juzgan sin estudiantes), lo que explica que quede algo más cerca del centro. El PLN para evaluación es el punto más alejado del mapa: sus \CifFcAcmExtTipoIaNlpEvaluacionN{} estudios son de evaluación, \CifFcAcmExtTipoIaNlpEvaluacionDisenoEvaluacionSistemaN{} con evaluación de sistema y \CifFcAcmExtTipoIaNlpEvaluacionUsoEvalCalificacionN{} sobre calificación automática; ninguno está codificado con IA generativa. Lo ilustran R00106 (calificación de preguntas abiertas de matemáticas con aprendizaje automático) y R11138 (calificación automática de respuestas escritas con bosques aleatorios); del extremo de la evaluación con IA generativa, R00078 (preguntas de geometría generadas por IA según la taxonomía de Bloom).
+\item \emph{Pasivas raras.} El preescolar (\CifFcAcmExtNivelPreescolarN{} estudios) y el técnico y tecnológico (\CifFcAcmExtNivelTecnicoTecnologicoN) caen del lado del aprendizaje en la primera dimensión ($\CifFcAcmSupNivelPreescolarUno$ y $\CifFcAcmSupNivelTecnicoTecnologicoUno$): \CifFcAcmExtNivelPreescolarFuAprendizajeN{} y \CifFcAcmExtNivelTecnicoTecnologicoFuAprendizajeN{} de sus estudios son de aprendizaje, y \CifFcAcmExtNivelPreescolarSentidoFavorableN{} y \CifFcAcmExtNivelTecnicoTecnologicoSentidoFavorableN{} reportan un resultado favorable. Son, por ejemplo, R00728 (material de aprendizaje con IA para la autonomía en la primera infancia) y R05334 (tutor inteligente basado en juegos en politécnicos de Malasia). La encuesta descriptiva (\CifFcAcmExtDisenoEncuestaN{} estudios) queda cerca del centro ($\CifFcAcmSupDisenoEncuestaUno$; $\CifFcAcmSupDisenoEncuestaDos$): \CifFcAcmExtDisenoEncuestaFuAprendizajeN{} son de aprendizaje y \CifFcAcmExtDisenoEncuestaNivelUniversitarioN{} de nivel universitario, por ejemplo R07858 (percepciones de estudiantes sobre un tutor por diálogo). Por su tamaño, la posición de estas categorías es inestable y no se interpreta más allá de su perfil.
+\end{itemize}
+
+\begin{table}[p]
+\centering\scriptsize
+\caption{ACM específico: categorías con desviación grande ($|$desviación$|\ge 1$ en la dimensión 1 o 2; \textcite{leroux2010}) y pasivas con menos de \CifFcAcmRaraUmbral{} estudios (\pc{\CifFcAcmRaraP} del núcleo). Desv.: desviación en unidades de desviación típica del eje. Perfil: categoría más frecuente de cada variable activa entre los estudios de la categoría. Estudios: los dos con la coordenada más extrema en el eje dominante de la categoría (desempate por número de registro), con año y título breve.}\label{tab:acmextremos}
+\tabla{acm_extremos}
+\end{table}
+
+El ACM de casos completos (tablas \texttt{acm\_cc\_*} y figura \texttt{fig\_acm\_cc.pdf} del repositorio), con \CifFcAcmCcN{} estudios, la función-usuario en cuatro categorías y el área y el sentido como activas, tiene una primera dimensión que se parece a la segunda del ACM específico: la definen la evaluación de sistema (\pc{\CifFcAcmCcCtrDisenoEvaluacionSistemaUno}) y la evaluación por el docente (\pc{\CifFcAcmCcCtrFuEvalDocenteUno}). La segunda la definen el nivel universitario (\pc{\CifFcAcmCcCtrNivelUniversitarioDos}), el cálculo (\pc{\CifFcAcmCcCtrAreaCalculoDos}) y la primaria (\pc{\CifFcAcmCcCtrNivelPrimariaDos}).
+
+\begin{table}[ht]
+\centering\small
+\caption{ACM específico: categorías pasivas. Las \emph{no especifica} entran siempre como pasivas; las demás, por tener menos del 5\,\% de los \CifFcAcmN{} estudios.}\label{tab:acmpasivas}
+\tabla{acm_pasivas}
+\end{table}
+
+\begin{table}[ht]
+\centering\small
+\caption{ACM específico del núcleo ($n=\CifFcAcmN$): valores propios e inercia por dimensión, bruta y corregida de Benzécri.}\label{tab:acminercia}
+\tabla{acm_inercia}
+\end{table}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth,height=0.86\textheight,keepaspectratio]{fig_acm.pdf}
+\caption{Mapa factorial del ACM específico del núcleo ($n=\CifFcAcmN$), dimensiones 1 y 2, con la misma escala en los dos ejes de cada panel. a) Categorías activas; solo se rotulan las que contribuyen más que el promedio (\pc{\CifFcAcmPromCtr}) a alguna de las dos dimensiones. b) Suplementarias (área y sentido, triángulos) y pasivas (cuadrados, en cursiva); el panel b amplía la zona central, y el PLN para evaluación, que queda fuera, se indica en el borde con su coordenada. El color indica la variable y el tamaño, el número de estudios.}\label{fig:acm}
+\end{figure}
+
+\begin{table}[ht]
+\centering\footnotesize
+\caption{ACM específico: frecuencia, coordenadas y contribución de las categorías activas a las dos primeras dimensiones.}\label{tab:acmcontrib}
+\tabla{acm_contribuciones}
+\end{table}
+
+\clearpage
+\section{Discusión}
+La investigación con datos sobre IA en la enseñanza de las matemáticas es casi toda reciente: el \pc{\CifPostP} del núcleo es de 2023 en adelante y solo \CifPre{} estudios son anteriores. Con tan pocos estudios previos no es posible comparar el antes y el después de la IA generativa; lo que sí muestra el volumen es un interés sostenido, que no parece pasajero. Ese interés se concentra en una tecnología: \CifNucTipoIaGenerativaLlm{} estudios (\pc{\CifNucTipoIaGenerativaLlmP}) usan modelos de lenguaje generativos como ChatGPT, mientras que otros sistemas de aprendizaje automático que también caben en la definición de IA, y que podrían servir para usos más acotados, aparecen mucho menos. Una explicación posible, que este estudio no mide, es la visibilidad que ganaron estos modelos y la inversión que recibieron: la inversión privada en IA generativa en 2024 fue más de ocho veces la de 2022 \parencite{maslej2025}. Que haya muchos estudios tampoco quiere decir que la evidencia sea sólida: según los resúmenes, solo \CifFbResTemporalidadLongitudinal{} estudios siguen a los participantes en el tiempo, aunque la mayoría no informa la temporalidad.
+
+Frente a las revisiones anteriores, el cambio es de escala y de tecnología. \textcite{hwang2021} reunieron 43 artículos de 1996 a 2020, en los que predominaban los tutores inteligentes y el aprendizaje automático tradicional; casi todos eran cuantitativos y casi ninguno trabajaba con docentes o con estudiantes de media. Entre sus recomendaciones estaban estudiar a esos grupos y usar más métodos cualitativos. \textcite{zawacki2019} se preguntaban dónde estaban los educadores en la investigación sobre IA en la educación superior. Este núcleo responde a las dos: los docentes aparecen y los métodos cualitativos también. Pero, como se discute a continuación, aparecen juntos y separados del resto, de modo que los vacíos que señalaban esas revisiones se llenaron sin que las líneas de investigación se encontraran. Hay dos diferencias que no se pueden leer como cambios del campo. La predicción y el perfilado de estudiantes, un rol importante en ambas revisiones, no aparecen porque este estudio los excluyó por definición (E6). Y el área matemática no se puede comparar, porque el \pc{\CifNucAreaNeP} de los resúmenes no la informa.
+
+\paragraph{Usos de la IA y métodos de investigación.} El ACM ordena el núcleo en tres tipos de estudio, y el hallazgo que consideramos más importante es que cada uno tiene su propio método. La primera dimensión, que concentra el \pc{\CifFcAcmBenzUno} de la inercia corregida, opone dos de ellos. De un lado está la enseñanza: \CifFcAcmExtFuEnsenanzaN{} estudios en los que el docente usa la IA, el \pc{\CifFcAcmExtFuEnsenanzaTipoIaGenerativaLlmP} con IA generativa y el \pc{\CifFcAcmExtFuEnsenanzaMetodoPlaneacionDocenteP} para planear su enseñanza, descritos con métodos cualitativos en el \pc{\CifFcAcmExtFuEnsenanzaDisenoCualitativoP} de los casos. Del otro está el aprendizaje con sistemas adaptativos y tutores inteligentes, en el que casi todos los estudios son de aprendizaje y algo más de la mitad mide el efecto con un diseño cuasiexperimental; la media y la secundaria caen de este lado. La asociación más fuerte del estudio, la de la función con el diseño (V de Cramér = \CifFcAsFuDisenoV), dice lo mismo con otra prueba.
+
+Cada uno de estos dos tipos de estudio deja un hueco que el otro no cubre. Los estudios cualitativos sobre la enseñanza describen cómo el docente usa la IA y qué percibe, pero no miden qué pasa con el aprendizaje de sus estudiantes. Esto tiene una razón concreta: \CifFuEnsenanzaFormDoc{} de esos \CifFcAcmExtFuEnsenanzaN{} estudios (\pc{\CifFuEnsenanzaFormDocP}) son de formación docente, es decir, se hacen con docentes en formación o en ejercicio que diseñan clases o tareas con la IA, casi siempre fuera de un aula con estudiantes. Los cuasiexperimentos sobre el aprendizaje, en cambio, miden si el estudiante mejora, pero no registran qué hizo el profesor ni explican por qué funcionó. El resultado es que no sabemos si un docente que planea con IA logra que sus estudiantes aprendan más, ni por qué un tutor de IA funciona cuando funciona.
+
+El sentido de los resultados sigue la misma división. El resultado favorable se ubica del lado del aprendizaje con sistemas adaptativos, donde llega al \pc{\CifFcAcmExtTipoIaAdaptativoSentidoFavorableP} de los estudios; el desfavorable y el no reportado se ubican del lado de la enseñanza, donde el \pc{\CifFcAcmExtFuEnsenanzaSentidoNoReportaP} de los estudios no dice en qué sentido van sus resultados. Esto no significa que la IA funcione mejor para aprender que para enseñar. Es más probable que refleje lo que cada método permite decir: un cuasiexperimento produce una comparación con dirección, mientras que un estudio cualitativo describe una experiencia que no siempre se resume en mejora o empeora. Como no se evaluó el riesgo de sesgo, tampoco se puede descartar que los estudios con resultados favorables se publiquen más.
+
+La segunda dimensión separa el tercer tipo de estudio: la evaluación, en la que la IA califica, diagnostica, retroalimenta o genera ítems. De sus \CifFcAcmExtFuEvaluacionN{} estudios, el \pc{\CifFcAcmExtFuEvaluacionDisenoEvaluacionSistemaP} juzga a la propia IA con una evaluación de sistema, por ejemplo si califica como un docente, y el \pc{\CifFcAcmExtFuEvaluacionNivelNeP} ni siquiera dice a qué nivel educativo pertenecen las respuestas evaluadas. Dentro de la evaluación conviven dos generaciones de tecnología. El PLN para evaluación, el punto más alejado del mapa, reúne \CifFcAcmExtTipoIaNlpEvaluacionN{} estudios dedicados sobre todo a la calificación automática con aprendizaje automático clásico, y ninguno usa IA generativa; el resto de la evaluación ya se hace con modelos de lenguaje (\pc{\CifFcAcmExtFuEvaluacionTipoIaGenerativaLlmP}) y amplía los usos hacia la retroalimentación y la generación de ítems. La lógica de juzgar a la máquina, sin embargo, se mantiene, y además se extiende fuera de la evaluación: de los \CifFcAcmExtDisenoEvaluacionSistemaN{} estudios con evaluación de sistema, \CifFcAcmExtDisenoEvaluacionSistemaFuAprendizajeN{} son de aprendizaje, muchos de ellos tutores por diálogo cuyas respuestas se juzgan sin estudiantes.
+
+Una hipótesis para este tercer tipo de estudio es que el aprendizaje es un constructo latente, difícil de medir, y que medir además el efecto de la IA sobre él lo es todavía más. Ante esa dificultad, los estudios miden lo que se puede medir con más facilidad: el desempeño de la máquina. Esto no se puede confirmar con los datos de esta revisión, pero conecta con el hueco anterior. Tanto en la enseñanza como en la evaluación, el aprendizaje del estudiante queda fuera de lo que se mide, y la evaluación sigue siendo, en la práctica, una interacción entre el estudiante y el docente que la investigación apenas empieza a tocar.
+
+Hay un punto en el que los tres tipos de estudio se tocan. La tutoría por diálogo y la resolución de problemas, dos de los métodos más frecuentes, se reparten entre los dos lados de la primera dimensión: se estudian tanto con docentes como con estudiantes, y tanto con métodos cualitativos como con cuasiexperimentos. Son, por eso, el lugar natural para los diseños que hacen falta: estudios mixtos que midan el efecto en los estudiantes y, al mismo tiempo, documenten qué hizo el docente y cómo usaron la IA.
+
+\paragraph{El área matemática.} Las áreas matemáticas quedan cerca del origen del mapa: saber si un estudio trata de álgebra, geometría o estadística no ayuda a predecir qué uso de la IA estudia ni con qué método. Junto con el \pc{\CifNucAreaNeP} de resúmenes que no informan el área, esto sugiere que la IA se está estudiando como una herramienta general, y que la matemática que se enseña ocupa un lugar secundario en estos estudios. No es un detalle menor, porque una herramienta para geometría, que es muy visual, no plantea lo mismo que una para probabilidad o para un campo más abstracto. Lo que sí se asocia con el área es el nivel (V = \CifFcAsNivelAreaV, la segunda asociación más fuerte): qué matemática se estudia depende del nivel educativo. El nivel más estudiado es el universitario (\CifNucNivelUniversitario{} estudios), y en el ACM de casos completos, que solo usa los \CifFcAcmCcN{} estudios con todas las variables informadas, la segunda dimensión une el nivel universitario con el cálculo y la opone a la primaria y los números. Una explicación posible es que muchos de los estudios universitarios se hacen en cursos de servicio de otras carreras, como cálculo, álgebra lineal o estadística básica, donde la matemática es una herramienta y no el objeto de estudio. Los resúmenes no permiten comprobarlo; el texto completo sí.
+
+\paragraph{Colombia.} El panorama colombiano reproduce, a pequeña escala, el patrón general. Hay que leerlo con una precisión: lo que sigue describe cómo quedaron los trabajos colombianos frente a los criterios de esta revisión (datos originales, uso de IA según la definición del protocolo y una tarea matemática), no su calidad ni su valor. Un trabajo excluido aquí puede ser valioso para otras preguntas. Con esa precisión, la producción colombiana es reciente (\CifColResPeriodoPost{} de los \CifColCorpus{} registros son posteriores a la IA generativa) y está dispersa: \CifColResInstitucionesDistintas{} instituciones en \CifColCiudades{} ciudades, sin ninguna con más de \CifColResInstitucionesConMasRegistrosN{} registros, lo que indica que todavía no hay grupos consolidados en el tema. De los \CifColExcluidos{} registros excluidos, \CifColECuatro{} lo fueron por no aportar datos originales, en su mayoría revisiones de literatura, y \CifColENueve{} por recoger percepciones de docentes sin una tarea matemática. Estas cifras sugieren un campo en etapa de entrada, que revisa lo hecho en otros lugares antes de producir datos propios, y en el que el docente aparece, como en los estudios de enseñanza, por lo que percibe y no por lo que pasa en el aula.
+
+Los \CifColNucleo{} estudios del núcleo son de aprendizaje: en los tres el usuario de la IA es el estudiante y los datos son de personas, y dos usan IA generativa. Los tres tienen coautores fuera de Colombia, uno de ellos con autores de Indonesia, el país que más aporta al núcleo; la colaboración internacional parece ser, por ahora, la vía por la que la investigación colombiana llega a estudios con datos. La evaluación, el hueco más claro del campo, está vacía en Colombia: ningún estudio del núcleo tiene función evaluativa, y el único registro del corpus que la trata se excluyó por no ajustarse a la definición de IA del protocolo. Más allá del caso colombiano, la producción se concentra en pocos países, lo que sugiere prioridades de investigación distintas, posiblemente ligadas a la política pública y a la financiación de cada país; este estudio no tiene datos para probarlo.
+
+Esto abre una oportunidad concreta. En lugar de partir de cero, la investigación en Colombia puede tomar los resultados de los estudios ya analizados y adaptarlos a su contexto, y puede hacerlo justamente donde el campo tiene sus vacíos: estudios que unan la enseñanza con el aprendizaje, que midan el efecto en los estudiantes y que expliquen por qué funciona la IA, y estudios de evaluación que miren el aprendizaje y no solo a la máquina.
+
+\section{Limitaciones}
+\begin{itemize}
+\item \textbf{Calibración y validación.} El acuerdo inicial entre el autor y los revisores fue $\kappa=\CifKappaCalAutorA$, por debajo del umbral previsto de 0,7, y la calibración no se repitió con las reglas corregidas. La validación posterior con el protocolo final dio $\kappa=\CifValKappa$, pero con \CifValN{} registros su intervalo de confianza es amplio (\CifValIcInf{} a \CifValIcSup), y la muestra se sacó sin un script numerado; el script 36 solo hace la comparación.
+\item \textbf{Alcance de la auditoría.} El $\kappa=\CifKappaAud$ compara dos modelos de IA entre sí, en una muestra estratificada, y baja a \CifKappaAmp{} con la ampliación. De los estudios del núcleo, \CifViaSinReleer{} (\pc{\CifViaSinReleerP}) tienen una sola lectura, la de A. De los excluidos por A, \CifExcSinAuditar{} tampoco tuvieron segunda lectura, y la auditoría mostró que entre ellos puede haber estudios elegibles.
+\item \textbf{Versiones distintas del protocolo.} A leyó con la versión 2.7 y B con la 2.8, más estricta en E9. La diferencia se corrigió con una regla, no con una nueva lectura de todo el corpus.
+\item \textbf{Revisores de la misma familia.} A y B son modelos distintos del mismo proveedor y pueden compartir sesgos.
+\item \textbf{Lectura de resúmenes.} La selección y la codificación se hicieron sobre resúmenes recortados a 1\,200 caracteres, y la extracción de resultados y metodología, sobre los resúmenes completos; una parte de los \emph{no especifica} se debe a esto. El texto completo se leyó solo en una muestra de \CifFbDescargados{} estudios de acceso abierto, que puede no representar a los demás. En \CifFbSinEncabezado{} de esos textos no se identificaron las secciones, y en algunos la sección de resultados no cupo completa. No se evaluó la calidad metodológica ni el riesgo de sesgo de los estudios, por lo que el trabajo no permite concluir sobre la eficacia de la IA: el sentido de los resultados es el que declaran los autores.
+\item \textbf{Una sola lectura en la extracción de resultados.} Los campos de resultado, sentido, diseño, temporalidad y análisis de los \CifFbResN{} resúmenes los leyó solo A, con Claude Haiku. La comparación con Sonnet en la muestra mide el efecto del modelo, pero no hubo segunda lectura del resto.
+\item \textbf{Pruebas y ACM.} Las pruebas de asociación tratan \emph{no especifica} y \emph{no reporta} como faltantes; si la omisión no es al azar, las asociaciones pueden estar sesgadas. Las pruebas con el área usan menos de la mitad del núcleo. Las asociaciones describen el conjunto de estudios publicados, no relaciones causales. En el ACM, la inercia bruta de cada dimensión es baja, como es habitual con muchas categorías, y la interpretación se apoya en la inercia corregida.
+\item \textbf{Codificación del método.} La coincidencia entre revisores en este campo fue del \pc{\CifAcMetodo}. La explicación más probable es que el protocolo nombraba las categorías sin definirlas: las definiciones de la Tabla~\ref{tab:definiciones} se documentaron después de la codificación, y los registros no se volvieron a codificar con ellas. La distribución por método debe leerse con cautela.
+\item \textbf{Cobertura.} No se consultaron Web of Science, ERIC ni SciELO. Solo se admitieron artículos y preprints en inglés, español o portugués, y quedaron fuera las actas de congreso. La ecuación de OpenAlex fue la única con términos en español y portugués.
+\item \textbf{Filtro por título.} F3 descarta los estudios que no nombran la IA y las matemáticas en el título, aunque las traten.
+\item \textbf{Países.} Faltan los de \CifCorpusSinPais{} registros del corpus y \CifSinPais{} del núcleo, y el conteo refleja la afiliación de los autores, no el lugar del estudio.
+\item \textbf{Comparación entre periodos.} Con \CifPre{} estudios del núcleo anteriores a 2023, la comparación es solo descriptiva.
+\item \textbf{Colombia.} Los registros colombianos se identificaron por el país de afiliación de los metadatos y la ciudad, por la sede de la institución registrada en ROR, que puede no ser la sede donde trabajan los autores. Una afiliación ambigua obligó a corregir a mano el país de un registro, y puede haber otras sin detectar. La columna \emph{aborda} la escribió un agente y no se regenera por script. No se hizo una búsqueda específica en bases regionales.
+\end{itemize}
+
+\section{Conclusiones}
+De los \CifCorpus{} resúmenes del corpus, \CifNucleo{} cumplen los criterios de inclusión y forman el núcleo. El \pc{\CifPostP} del núcleo es de 2023 en adelante, y la IA generativa, ausente en los estudios de 2020 a 2022, aparece en el \pc{\CifLlmPostP} de los posteriores.
+
+En el núcleo, la investigación se concentra en la enseñanza y el aprendizaje (\pc{\CifNucSubramaEnsenanzaAprendizajeP}) y en los niveles universitario y de secundaria. La formación docente está en el \pc{\CifNucSubramaFormacionDocenteP} y el currículo en el \pc{\CifNucSubramaCurriculoP}. Más de la mitad de los resúmenes no precisa el área matemática.
+
+La función didáctica supera a la evaluativa (\CifNucFuncionDidactica{} frente a \CifNucFuncionEvaluativa{} estudios): el aprendizaje (\CifFuAprendizaje) y la enseñanza (\CifFuEnsenanza) superan con amplitud a la evaluación por el docente (\CifFuEvalDoc) y por el estudiante (\CifFuEvalEst). La función didáctica se estudia sobre todo con datos de personas, y la evaluativa, con datos de sistema.
+
+Según los resúmenes, el diseño más frecuente es el cuasiexperimental, y \CifFbResSentidoFavorable{} de los \CifFbResN{} estudios reportan un resultado favorable a la IA, sin que se haya evaluado su calidad metodológica. Los resúmenes omiten con frecuencia la temporalidad y el análisis, que el texto completo sí informa. La función-usuario se asocia con el diseño, y el análisis de correspondencias distingue tres perfiles: la enseñanza, estudiada con métodos cualitativos y en la universidad; el aprendizaje, con diseños cuasiexperimentales, tutores y plataformas adaptativas en la escuela, y la evaluación, con evaluación de sistema.
+
+\printbibliography[title={Referencias}]
+
+\clearpage
+\appendix
+\renewcommand{\thesection}{\Alph{section}}
+\section{Ecuaciones de búsqueda}\label{anx:ecuaciones}
+Las búsquedas se hicieron el 9 de diciembre de 2026. Las ecuaciones se transcriben de los archivos usados en la consulta.
+
+\subsection*{Scopus (título, resumen y palabras clave)}
+\VerbatimInput{anexos/ecuacion_scopus.txt}
+\subsection*{Dimensions (título y resumen)}
+\VerbatimInput{anexos/ecuacion_dimensions.txt}
+La exportación se hizo en tres partes, por el límite de registros de la versión gratuita: 2020 a 2024, 2025, y 2026 a 2027.
+\subsection*{OpenAlex (API; título y resumen)}
+\VerbatimInput{../datos/openalex/openalex_2026-12-09_query.txt}
+\subsection*{arXiv (API; resumen)}
+\VerbatimInput{../datos/busqueda/arxiv_2026-12-09_query.txt}
+
+\section{Repositorio}\label{anx:repositorio}
+Los datos, el código y la documentación están en \repourl. La tabla resume su contenido. El archivo \texttt{README.md} explica cómo reproducir el análisis y \texttt{docs/exclusiones.md} lista lo que no se publica y por qué.
+
+\begin{table}[H]
+\small
+\begin{tabular}{@{}L{3.9cm}L{11.6cm}@{}}
+\toprule
+Carpeta o archivo & Contenido \\
+\midrule
+\texttt{README.md} & Resumen del estudio, resultados clave, cómo reproducir, qué no se publica, uso de IA y cómo citar \\
+\texttt{reproducir.sh}, \texttt{requirements.txt} & Script que regenera todas las tablas y figuras desde \texttt{datos/}, y versiones exactas de los paquetes de Python \\
+\texttt{paper/} & Fuente LaTeX, bibliografía y PDF de este artículo \\
+\texttt{docs/} & Búsqueda (ecuaciones y conteos), protocolo y libro de códigos, registro de decisiones, roles e instrucciones de los revisores de IA, bitácora, prueba de reproducibilidad y archivos no publicados \\
+\texttt{datos/corpus.csv} & Una fila por registro del corpus: DOI, EID o identificador de arXiv, base de origen, año, tipo, idioma, país, decisión final, código y vía de la decisión, codificación del núcleo y extracción de resultados y metodología; título, autores y revista tomados de OpenAlex \\
+\texttt{datos/openalex/} & Descarga de OpenAlex del 9 de diciembre de 2026 y consultas por DOI (CC0) \\
+\texttt{datos/cribado/} & Decisiones de los revisores A y B, calibración, auditoría, desacuerdos, reglas y resoluciones del autor, validación posterior y estado final de cada registro (sin títulos ni resúmenes) \\
+\texttt{datos/extraccion/} & Extracción desde los resúmenes y desde los textos completos, dirección y estado de descarga de cada PDF, países completados y caché de ROR \\
+\texttt{datos/busqueda/}, \texttt{datos/geo/} & Consulta de arXiv; polígonos de países de Natural Earth (dominio público) \\
+\texttt{codigo/} & Scripts numerados por etapa (búsqueda, cribado, extracción y análisis), cada carpeta con su README \\
+\texttt{resultados/} & Tablas, macros de cifras y figuras generadas por los scripts \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Declaración de uso de inteligencia artificial}\label{anx:raise}
+Esta declaración sigue la posición conjunta de Cochrane, Campbell, JBI y CEE, que respalda las recomendaciones RAISE para el uso de IA en síntesis de evidencia \parencite{flemyng2025}.
+
+La configuración del proyecto, los roles de los revisores, las instrucciones ejecutadas en cada fase, el registro de decisiones y la bitácora están en la carpeta \texttt{docs/} del repositorio (Anexo~\ref{anx:repositorio}).
+
+\begin{description}
+\item[Herramientas.] Modelos Claude, de Anthropic: Opus o Sonnet para el agente principal, Haiku para el cribado y la extracción desde los resúmenes (Revisor A), y Sonnet para la calibración (A y B), la auditoría y la extracción desde el texto completo (Revisor B). La bitácora del proyecto registra la familia de cada modelo, pero no su versión exacta.
+\item[Entorno de ejecución.] El trabajo se hizo con Claude en un proyecto de la aplicación de escritorio, conectado a la carpeta del estudio. Los scripts de filtros, $\kappa$, consolidación, extracción de texto, comparaciones, pruebas, ACM, tablas y figuras se ejecutaron en el proyecto y se verificaron en Claude Science (Anthropic), en una máquina virtual sin acceso a la red: las tablas coincidieron byte a byte con las del proyecto y las figuras se regeneraron sin error, sin compararlas byte a byte. La verificación comprueba que el cálculo es reproducible; no valida las decisiones de lectura, que tomaron los revisores de IA y el autor, y no incluyó la descarga de las bases ni los muestreos. La lectura de resúmenes y textos la hicieron agentes de Claude en el proyecto, porque Claude Science no está disponible dentro de los proyectos.
+\item[Tareas en las que se usó IA.] Propuesta de aclaraciones al protocolo; lectura de resúmenes, selección y codificación; extracción de resultados y metodología desde resúmenes y textos completos; escritura de la frase sobre lo que aborda cada registro colombiano; escritura de los scripts de filtros, análisis, tablas y figuras; y redacción del borrador de este documento, con excepción de la Discusión, que corresponde al autor.
+\item[Tareas en las que no se usó.] Los filtros F1 a F3, el cálculo de $\kappa$ y todas las cifras son resultado de scripts que cuentan sobre archivos guardados, no de respuestas de un modelo.
+\item[Decisiones humanas.] El autor definió el alcance y los criterios, leyó los \CifCalN{} registros de la calibración y los \CifValN{} de la validación posterior, fijó las reglas para los casos no previstos, resolvió los \CifDesacAutor{} desacuerdos finales y decidió las reglas de la extracción y de los análisis. No leyó uno a uno los \CifLeidos{} resúmenes.
+\item[Validación.] La calibración con el autor dio $\kappa=\CifKappaCalAutorA$ y $\kappa=\CifKappaCalRevA$ tras la discusión. La auditoría entre A y B dio $\kappa=\CifKappaAud$ en la muestra estratificada y \CifKappaAmp{} con la ampliación. La validación posterior a ciegas, con el protocolo final, dio $\kappa=\CifValKappa$ (IC 95\,\%: \CifValIcInf{} a \CifValIcSup). La extracción desde los resúmenes se comparó con la del texto completo en \CifFbDescargados{} estudios, separando el efecto de la fuente y el del modelo.
+\item[Trazabilidad.] Se conservan los datos originales, las decisiones de cada revisor, los desacuerdos, las resoluciones, los scripts y el registro fechado de decisiones, y se publican en el repositorio, salvo las exportaciones de Scopus y Dimensions y los PDF. La semilla de los muestreos es 20261214, salvo la de la muestra de textos completos y de la validación posterior (20261217) y la del \emph{bootstrap} (20261218).
+\item[Responsabilidad.] El autor es responsable del contenido del trabajo, incluidas las partes producidas con ayuda de IA.
+\end{description}
+
+\end{document}

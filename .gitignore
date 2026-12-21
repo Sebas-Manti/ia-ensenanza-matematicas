@@ -1,0 +1,19 @@
+# Sistema y editores
+.DS_Store
+*.swp
+
+# Python
+.venv/
+__pycache__/
+
+# Auxiliares de LaTeX
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.bbl
+*.bcf
+*.blg
+*.run.xml
+*.out
+*.synctex.gz

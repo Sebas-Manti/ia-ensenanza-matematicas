@@ -1,0 +1,6 @@
+par,n,ambos_incluir,solo_1,solo_2,ninguno,acuerdo,kappa,mismo_codigo
+A-B,25,5,0,0,20,1.000,1.000,25
+autor-A,25,3,12,2,8,0.440,-0.000,8
+autor-B,25,3,12,2,8,0.440,-0.000,8
+autor_revisado-A,25,3,4,2,16,0.760,0.348,17
+autor_revisado-B,25,3,4,2,16,0.760,0.348,17

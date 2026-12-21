@@ -1,0 +1,15 @@
+variable,categoria,n,coord_d1,coord_d2,contrib_d1_pct,contrib_d2_pct
+funcion_usuario,aprendizaje,469,-0.456,0.238,7.5,2.4
+funcion_usuario,ensenanza,142,1.319,0.395,19.1,2.0
+funcion_usuario,evaluacion,61,0.345,-2.733,0.6,41.0
+diseno,cualitativo,187,0.967,0.604,13.5,6.1
+diseno,cuasi,217,-0.916,0.383,14.1,2.9
+diseno,evaluacion_sistema,126,0.264,-1.831,0.7,38.0
+diseno,mixto,64,0.379,0.294,0.7,0.5
+nivel,media,78,-0.804,0.197,3.9,0.3
+nivel,primaria,64,-0.577,0.082,1.6,0.0
+nivel,secundaria,144,-0.638,-0.363,4.5,1.7
+nivel,universitario,244,0.68,0.437,8.7,4.2
+tipo_ia,adaptativo,57,-1.386,0.016,8.5,0.0
+tipo_ia,generativa_llm,388,0.549,-0.006,9.0,0.0
+tipo_ia,tutor_inteligente,45,-1.482,0.489,7.6,1.0

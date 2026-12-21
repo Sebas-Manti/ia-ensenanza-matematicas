@@ -1,0 +1,14 @@
+variable,categoria,n,coord_d1,coord_d2
+metodo,gamificacion,9,0.07,0.85
+metodo,otro,12,-0.02,-0.4
+metodo,planeacion_docente,9,0.951,-0.171
+metodo,practica_adaptativa,12,-0.134,0.564
+metodo,proyectos_indagacion,7,0.283,0.276
+metodo,resolucion_problemas,19,-0.081,-0.129
+metodo,tutoria_dialogo,17,-0.363,-0.202
+metodo,visualizacion,15,-0.195,0.229
+analisis,categorizacion,31,0.113,-0.336
+analisis,comparacion,77,-0.328,0.335
+analisis,correlacion,11,-0.615,-0.274
+analisis,descriptivo,20,0.055,-0.309
+analisis,metricas_sistema,14,1.333,-0.601

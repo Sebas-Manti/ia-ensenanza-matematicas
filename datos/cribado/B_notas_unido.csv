@@ -1,0 +1,59 @@
+rid,nota,regla,lote
+R03761,regla_discutible,Herramientas evaluadas por claridad de explicaciones: incluidas como sistema; frontera con E5 difusa,lote_B_01_notas
+R00009,regla_discutible,Tamizaje clínico con ML de dificultades matemáticas: sin regla para diagnóstico neuropsicológico,lote_B_01_notas
+R08410,regla_discutible,Valoración de ChatGPT como evaluador sin tarea matemática clara: frontera E9 difusa,lote_B_01_notas
+R09434,regla_discutible,Tutor LLM probado con diálogos de benchmark: sin regla para benchmarks tutoriales,lote_B_01_notas
+R00520,regla_discutible,Estimar dificultad de ítems con LLM: sin categoría clara de uso evaluativo,lote_B_01_notas
+R05927,regla_discutible,Redes neuronales para puntos de corte de evaluación: E6 o uso evaluativo,lote_B_01_notas
+R00027,regla_discutible,Clasificar ítems con LLM no encaja en uso_eval ni en estudiantes,lote_B_02_notas
+R11139,regla_discutible,Enseñar IA como contenido dentro de matemáticas: I2 no lo resuelve,lote_B_02_notas
+R00460,regla_discutible,Enseñar modelos de predicción de ML como contenido matemático: sin regla,lote_B_02_notas
+R10129,regla_discutible,"Módulo ""deep learning"" declarado IA: ambiguo frente a regla del enfoque pedagógico",lote_B_02_notas
+R00164,regla_discutible,LLM simulando respuestas de estudiantes para formar docentes: tarea educativa indirecta,lote_B_02_notas
+R04436,regla_discutible,Clasificar dificultad de ítems con ML para recomendar: ¿E6 o evaluación válida?,lote_B_03_notas
+R00752,regla_discutible,Estimar dificultad de ítems con NLP/ML: ¿E6 o función evaluativa?,lote_B_03_notas
+R00458,regla_discutible,LLM de tutoría con desaprendizaje de privacidad: ¿E5 o tarea educativa?,lote_B_03_notas
+R06815,regla_discutible,Opiniones tras aplicación de ChatGPT: límite difuso entre E9 e inclusión.,lote_B_03_notas
+R08199,regla_discutible,Prototipo con benchmark comparativo y validación teórica: ¿sistema evaluado o E4?,lote_B_03_notas
+R09695,regla_discutible,LLM genera tarjetas de estadística sin evaluar aprendizaje: ¿E5 o E4?,lote_B_03_notas
+R08261,IA es solo contenido matemático (SVD/PCA); sin sistema de IA en uso,I1/I2: matemática para ML sin IA en uso,lote_B_04_notas
+R09303,"estudiantes usaron tutoría IA, pero resumen sin tarea explícita",E9: percepción sin tarea declarada,lote_B_04_notas
+R06041,resumen dice tesis; tiene experimento con ChatGPT retroalimentando,E7: tesis fuera aunque pase F1,lote_B_04_notas
+R00185,abstract recortado sin participantes visibles; título sugiere impacto medido,I3: D si el recorte oculta los datos,lote_B_04_notas
+R07401,solo validación por tres expertos de medio con IA,I3: validación de expertos cuenta como datos,lote_B_04_notas
+R00117,estudiantes opinan sobre ChatGPT/Symbolab; uso en tarea no explícito,E9: opinión sin tarea explícita en resumen,lote_B_04_notas
+R07272,análisis de prensa sobre IA en educación matemática; no es enseñanza ni evaluación,E3 vs E9: contenido de medios no cubierto,lote_B_04_notas
+R10839,IA declarada sin describir; diseño antes-después,IA declarada sin describir: incluir con tipo_ia ne,lote_B_04_notas
+R00125,Plataforma declarada AI-assisted pero descrita como basada en reglas,IA declarada vs reglas fijas: aclarar cuál prevalece,lote_B_05_notas
+R09842,Resumen dice resultados simulados con n=80,Datos simulados cumplen I3 explícito? Aclarar,lote_B_05_notas
+R03961,"Se analiza el lenguaje de ChatGPT al resolver, no efecto educativo",Función educativa de salida de LLM: límite entre sistema y E5,lote_B_05_notas
+R10588,Publicaciones de foro como datos de uso real de ChatGPT,Datos de foro: ni encuesta ni tarea; aclarar E9,lote_B_05_notas
+R10027,Agente LLM de enseñanza más detección de carga cognitiva,Evaluar estado psicológico: ¿evaluación o analítica E6?,lote_B_05_notas
+R01689,LLM evaluados con examen nacional más docentes observados,Benchmark curricular con alineación pedagógica: límite E5,lote_B_05_notas
+R07765,"Participantes sin nivel educativo, tarea matemática con LLM",Participantes adultos genéricos: ¿cuenta como enseñanza de matemáticas?,lote_B_05_notas
+R07377,"Módulo adaptativo basado en deep learning, probablemente pedagógico",Deep learning ambiguo en título: sin redes neuronales va a E1,lote_B_05_notas
+R10473,Chatbot por escenarios prediseñados de diálogo,Chatbot de guion fijo sin modelo estadístico: E1,lote_B_05_notas
+R09962,regla_discutible,E9 vs incluir cuando hay observación pero tarea matemática no explícita,lote_B_06_notas
+R01068,regla_discutible,E9 vs incluir cuando hay observación pero tarea matemática no explícita,lote_B_06_notas
+R08000,regla_discutible,Percepciones éticas con observación de aula: ¿E9 o incluir?,lote_B_06_notas
+R00838,regla_discutible,Taller sobre GenAI con resultados de aceptación: ¿E9 o incluir?,lote_B_06_notas
+R07019,regla_discutible,LLM resolviendo exámenes más cuestionario sobre explicaciones: ¿sistema o E5?,lote_B_06_notas
+R08432,regla_discutible,IA de fondo en GeoGebra y motivación: E1 o incluir,lote_B_06_notas
+R07432,regla_discutible,IA como contenido enseñado a niños con prueba matemática: ¿E1?,lote_B_06_notas
+R07187,regla_discutible,IA más analítica predictiva con mejora de logro: ¿E6 o incluir?,lote_B_06_notas
+R08895,regla_discutible,Plan de capacitación implementado con resultados de percepción: ¿E9?,lote_B_06_notas
+R08398,regla_discutible,IA mencionada vagamente en observación de aula: ¿incluir o E1?,lote_B_06_notas
+R00749,autoestudio de los propios autores como datos,E4 vs datos originales: ¿el autoestudio de formadores cuenta como datos con personas?,lote_B_07_notas
+R08881,uso de IA en cursos autorreportado; ¿hay tarea dentro del estudio?,E9 exige tarea matemática dentro del estudio; aquí es ambigua,lote_B_07_notas
+R05618,herramientas citadas (GeoGebra) no son claramente IA,I1 exige IA según definición; resumen mezcla herramientas sin distinguir,lote_B_07_notas
+R08689,validación de instrumento de percepción en curso con IA,E9 vs dato original: ¿curso con IA cuenta como tarea?,lote_B_07_notas
+R03424,curso con ChatGPT implementado; datos solo opiniones,E9 ambigua cuando el autor implementa la IA y mide opiniones,lote_B_07_notas
+R09094,uso de IA medido por cuestionario junto con pedagogía GASING,E9 vs incluir: ¿IA integrada en intervención o uso autorreportado?,lote_B_07_notas
+R09168,IA es un componente entre varios; resultados no separados,I1 exige IA parte central; no hay regla sobre intervenciones multicomponente,lote_B_07_notas
+R08385,IA es un componente junto a RA y deep learning pedagógico,I1: no hay regla para intervenciones con varios componentes y DL ambiguo,lote_B_07_notas
+R08554,IA es un componente junto a RA y deep learning pedagógico,I1: no hay regla para intervenciones con varios componentes y DL ambiguo,lote_B_07_notas
+R00451,IA como contexto; resultados sobre ansiedad y habilidad,I1 exige que la IA sea parte de lo evaluado; límite poco claro,lote_B_07_notas
+R11141,Docentes usan ALEKS en aula; encuesta de prácticas sin tarea durante el estudio,E9 aplicado a uso reportado por docentes con plataforma del Anexo A,lote_B_08_notas
+R03640,ChatGPT resuelve problema y se compara con docentes en formación,E5 si solo se mide acierto aunque haya datos de personas,lote_B_08_notas
+R00931,Estudiantes usan ALEKS en su escuela; solo entrevistas de percepción,E9 excluye plataformas del Anexo A usadas en clase real,lote_B_08_notas
+R08060,Retroalimentación de IA sobre problemas formulados por docentes,frontera didáctica/evaluativa: retroalimentación sobre producto terminado,lote_B_08_notas

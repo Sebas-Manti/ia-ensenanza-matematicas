@@ -1,0 +1,15 @@
+variable,categoria,n,pct,motivo
+funcion_usuario,varias,33,4.7,menos_5pct
+diseno,correlacional,28,4.0,menos_5pct
+diseno,encuesta,13,1.8,menos_5pct
+diseno,experimental,27,3.8,menos_5pct
+diseno,ne,43,6.1,ne
+nivel,ne,104,14.8,ne
+nivel,posgrado,29,4.1,menos_5pct
+nivel,preescolar,5,0.7,menos_5pct
+nivel,tecnico_tecnologico,8,1.1,menos_5pct
+nivel,varios,29,4.1,menos_5pct
+tipo_ia,ne,148,21.0,ne
+tipo_ia,nlp_evaluacion,12,1.7,menos_5pct
+tipo_ia,otro,24,3.4,menos_5pct
+tipo_ia,varios,31,4.4,menos_5pct

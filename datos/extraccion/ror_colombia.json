@@ -1,0 +1,143 @@
+{
+ "afiliacion": {
+  "Department of Computer and Decision Sciences, National University of Colombia at Medellín, Medellín, 050034, Colombia": "059yx9a68"
+ },
+ "org": {
+  "00edtwv66": {
+   "ciudad": "Bogotá",
+   "departamento": "Bogota D.C.",
+   "lat": 4.60971,
+   "lng": -74.08175,
+   "nombre": "Secretaría de Educación del Distrito Capital",
+   "pais": "CO"
+  },
+  "01v5nhr20": {
+   "ciudad": "Barranquilla",
+   "departamento": "Atlántico",
+   "lat": 10.96854,
+   "lng": -74.78132,
+   "nombre": "Universidad de la Costa",
+   "pais": "CO"
+  },
+  "027hbqy23": {
+   "ciudad": "Cundinamarca",
+   "departamento": "Cundinamarca",
+   "lat": 5.0,
+   "lng": -74.16667,
+   "nombre": "Fundación Universitaria Internacional de Colombia",
+   "pais": "CO"
+  },
+  "02njbw696": {
+   "ciudad": "Barranquilla",
+   "departamento": "Atlántico",
+   "lat": 10.96854,
+   "lng": -74.78132,
+   "nombre": "Universidad Simón Bolívar",
+   "pais": "CO"
+  },
+  "02sqgkj21": {
+   "ciudad": "Chía",
+   "departamento": "Cundinamarca",
+   "lat": 4.85876,
+   "lng": -74.05866,
+   "nombre": "Universidad de La Sabana",
+   "pais": "CO"
+  },
+  "038mvjn28": {
+   "ciudad": "Santa Marta",
+   "departamento": "Magdalena Department",
+   "lat": 11.23855,
+   "lng": -74.19427,
+   "nombre": "Universidad del Magdalena",
+   "pais": "CO"
+  },
+  "03bp5hc83": {
+   "ciudad": "Medellín",
+   "departamento": "Antioquia",
+   "lat": 6.25184,
+   "lng": -75.56359,
+   "nombre": "Universidad de Antioquia",
+   "pais": "CO"
+  },
+  "03vhr8v79": {
+   "ciudad": "Bogotá",
+   "departamento": "Bogota D.C.",
+   "lat": 4.60971,
+   "lng": -74.08175,
+   "nombre": "Escuela Superior de Administración Pública",
+   "pais": "CO"
+  },
+  "0409zd934": {
+   "ciudad": "Cartagena",
+   "departamento": "Bolívar",
+   "lat": 10.39817,
+   "lng": -75.49328,
+   "nombre": "Universidad de Cartagena",
+   "pais": "CO"
+  },
+  "042335e16": {
+   "ciudad": "Villavicencio",
+   "departamento": "Meta Department",
+   "lat": 4.13238,
+   "lng": -73.62564,
+   "nombre": "Universidad de los Llanos",
+   "pais": "CO"
+  },
+  "047179s14": {
+   "ciudad": "Bogotá",
+   "departamento": "Bogota D.C.",
+   "lat": 4.60971,
+   "lng": -74.08175,
+   "nombre": "Universidad Nacional Abierta y a Distancia",
+   "pais": "CO"
+  },
+  "0474gxy81": {
+   "ciudad": "Bogotá",
+   "departamento": "Bogota D.C.",
+   "lat": 4.60971,
+   "lng": -74.08175,
+   "nombre": "University of La Salle",
+   "pais": "CO"
+  },
+  "04fbb7514": {
+   "ciudad": "Sincelejo",
+   "departamento": "Sucre Department",
+   "lat": 9.3045,
+   "lng": -75.3905,
+   "nombre": "Universidad de Sucre",
+   "pais": "CO"
+  },
+  "04nmbd607": {
+   "ciudad": "Montería",
+   "departamento": "Córdoba",
+   "lat": 8.75081,
+   "lng": -75.87823,
+   "nombre": "Universidad de Córdoba",
+   "pais": "CO"
+  },
+  "050bg0846": {
+   "ciudad": "Pasto",
+   "departamento": "Nariño",
+   "lat": 1.21456,
+   "lng": -77.27846,
+   "nombre": "Universidad de Nariño",
+   "pais": "CO"
+  },
+  "059yx9a68": {
+   "ciudad": "Bogotá",
+   "departamento": "Bogota D.C.",
+   "lat": 4.60971,
+   "lng": -74.08175,
+   "nombre": "Universidad Nacional de Colombia",
+   "pais": "CO"
+  },
+  "05mm1w714": {
+   "ciudad": "Barranquilla",
+   "departamento": "Atlántico",
+   "lat": 10.96854,
+   "lng": -74.78132,
+   "nombre": "Universidad del Atlántico",
+   "pais": "CO"
+  }
+ }
+}

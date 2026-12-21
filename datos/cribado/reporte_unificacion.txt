@@ -1,0 +1,22 @@
+Registros brutos: 18444  {'scopus': 5575, 'dimensions': 5575, 'openalex': 7024, 'arxiv': 270}
+Fusiones por DOI: 6094   fusiones por título+año: 721
+Trabajos únicos: 11629
+Sin resumen: 197
+Sin DOI: 1458
+Aporte único por base (solo aparece ahí): {'scopus': 3555, 'dimensions': 1006, 'openalex': 2443, 'arxiv': 28}
+Combinaciones de bases:
+  scopus: 3555
+  dimensions;openalex: 2505
+  openalex: 2443
+  dimensions;openalex;scopus: 1547
+  dimensions: 1006
+  openalex;scopus: 184
+  dimensions;scopus: 119
+  arxiv;dimensions;openalex;scopus: 99
+  arxiv;dimensions;openalex: 97
+  arxiv: 28
+  arxiv;openalex: 17
+  arxiv;dimensions: 14
+  arxiv;scopus: 11
+  arxiv;openalex;scopus: 3
+  arxiv;dimensions;scopus: 1

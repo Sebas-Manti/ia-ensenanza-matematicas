@@ -1,0 +1,7 @@
+rid,nota,regla
+R00482,regla_discutible,Respuestas sintéticas de estudiantes: ¿cuentan como tarea educativa real (sistema)?
+R00961,regla_discutible,"Autores dicen ""AI-supported"" sin detalle: D por regla de plataformas; criterio experto lo incluiría"
+R04040,regla_discutible,"Autores dicen ""AI-based"" sin detalle: D por regla de plataformas"
+R06260,regla_discutible,"""AI applications"" sin nombre: D por regla de plataformas"
+R01269,regla_discutible,IA como contenido enseñado con matemáticas sin resultados propios: E2 vs E1
+R04311,regla_discutible,Analítica con test psicológico de matemáticas: ¿datos de enseñar? entra como analitica_edm

@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "Si usa estos datos o este código, cítelos así. Para citar el artículo, use preferred-citation."
+title: "Enseñanza de las matemáticas en la era de la IA: datos y código de la revisión sistemática"
+type: dataset
+version: "2026-12-20"
+date-released: "2026-12-20"
+authors:
+  - family-names: "Mantilla Manzano"
+    given-names: "John Sebastián"
+    affiliation: "Fundación Universitaria Konrad Lorenz"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - inteligencia artificial
+  - enseñanza de las matemáticas
+  - evaluación
+  - IA generativa
+  - revisión sistemática
+  - bibliometría
+abstract: >-
+  Datos, código y documentación de una revisión sistemática con análisis
+  bibliométrico de los estudios con datos sobre IA en la enseñanza y la
+  evaluación de las matemáticas desde 2020: 18 444 registros de búsqueda,
+  corpus de 2 546 resúmenes y núcleo de 705 estudios. El código tiene
+  licencia MIT; los datos y las anotaciones del autor, CC BY 4.0
+  (datos/openalex conserva CC0 y datos/geo es de dominio público).
+preferred-citation:
+  type: report
+  title: "Enseñanza de las matemáticas en la era de la IA: revisión sistemática y análisis bibliométrico (2020–2026)"
+  authors:
+    - family-names: "Mantilla Manzano"
+      given-names: "John Sebastián"
+      affiliation: "Fundación Universitaria Konrad Lorenz"
+  institution:
+    name: "Fundación Universitaria Konrad Lorenz"
+  year: 2026
+  notes: "Borrador"

@@ -1,0 +1,16 @@
+TITLE-ABS-KEY(
+  ( math* W/2 (educat* OR teach* OR instruct* OR classroom* OR curricul* OR pedagog* OR student* OR pupil* OR teacher* OR lesson* OR homework OR tutor* OR literacy OR course* OR "word problem*") )
+  OR "mathematics learning" OR "math learning" OR "learning mathematics" OR "learning math" OR "mathematical learning"
+  OR ( (algebra OR geometry OR calculus OR arithmetic OR fractions OR trigonometry OR "linear algebra") W/3 (student* OR pupil* OR teacher* OR classroom* OR school* OR course* OR teaching OR tutor*) )
+  OR "statistics education" OR "statistical literacy" OR "probability education" OR "teaching statistics" OR "STEM education"
+)
+AND TITLE-ABS-KEY(
+  "artificial intelligence" OR "machine learning" OR "deep learning" OR "neural network*"
+  OR "intelligent tutor*" OR "adaptive learning" OR "adaptive system*" OR "personalized learning" OR "personalised learning"
+  OR "learning analytics" OR "educational data mining" OR "knowledge tracing"
+  OR chatgpt OR "large language model*" OR llm OR llms OR "generative AI" OR "generative artificial intelligence"
+  OR "GPT-4" OR "GPT-3" OR "GPT-3.5" OR gemini OR copilot OR "conversational agent*" OR chatbot*
+  OR "natural language processing" OR "automated assessment" OR "automatic grading" OR "automated feedback"
+  OR "recommender system*" OR "AI tutor*" OR "AI assisted" OR "AI based" OR "AI powered"
+)
+AND PUBYEAR > 2019

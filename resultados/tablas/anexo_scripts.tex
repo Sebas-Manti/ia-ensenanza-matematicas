@@ -1,0 +1,148 @@
+% Generado por scripts/25_anexo_scripts.py. No editar a mano.
+\subsection*{\texttt{03\_unificar.py}}
+Une las exportaciones de Scopus, Dimensions, OpenAlex y arXiv y elimina duplicados por DOI y por título normalizado. (164 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/1_busqueda/03_unificar.py}
+
+\subsection*{\texttt{04\_filtros.py}}
+Aplica los filtros F1 (tipo), F2 (idioma y año) y F3 (título), retira los registros sin resumen (E8) y corta los lotes de lectura. (415 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/2_cribado/04_filtros.py}
+
+\subsection*{\texttt{05\_calibracion.py}}
+Sortea los 25 registros de la calibración (semilla 20261214). (32 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/2_cribado/05_calibracion.py}
+
+\subsection*{\texttt{06\_validar\_codificacion.py}}
+Valida el formato de cada archivo de codificación contra el libro de códigos. (54 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/2_cribado/06_validar_codificacion.py}
+
+\subsection*{\texttt{07\_kappa\_calibracion.py}}
+Calcula el kappa de Cohen de la calibración entre el autor, A y B, y lista los desacuerdos. (37 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/2_cribado/07_kappa_calibracion.py}
+
+\subsection*{\texttt{08\_unir\_P4.py}}
+Valida y une los 21 lotes del Revisor A y cuenta sus decisiones. (26 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/2_cribado/08_unir_P4.py}
+
+\subsection*{\texttt{09\_aplicar\_correcciones.py}}
+Aplica las reglas del autor sobre la lectura de A (protocolo 2.8) sin modificar los lotes originales. (28 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/2_cribado/09_aplicar_correcciones.py}
+
+\subsection*{\texttt{10\_muestra\_B.py}}
+Arma la muestra estratificada de la auditoría de B (todos los dudosos, 20 \% de incluidos y 20 \% de excluidos). (31 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/2_cribado/10_muestra_B.py}
+
+\subsection*{\texttt{11\_comparar\_AB.py}}
+Compara A y B, calcula el acuerdo de la auditoría y separa los desacuerdos explicados por E9 de los demás. (71 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/2_cribado/11_comparar_AB.py}
+
+\subsection*{\texttt{12\_muestra\_B2.py}}
+Arma la ampliación dirigida de la auditoría: incluidos de A con diseño encuesta, cualitativo, mixto o no especificado. (33 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/2_cribado/12_muestra_B2.py}
+
+\subsection*{\texttt{13\_finalizar.py}}
+Aplica las reglas de resolución (E9, DD, decisión del autor) y escribe el estado final de cada registro y el núcleo. (80 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/2_cribado/13_finalizar.py}
+
+\subsection*{\texttt{14\_hoja\_resolucion.py}}
+Prepara la hoja con los desacuerdos y sus resúmenes para que el autor los resuelva. (21 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/2_cribado/14_hoja_resolucion.py}
+
+\subsection*{\texttt{comun\_p6.py}}
+Utilidades compartidas por los scripts de análisis: rutas, carga del corpus y del núcleo, etiquetas y tablas. (111 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/4_analisis/comun_p6.py}
+
+\subsection*{\texttt{15\_prisma.py}}
+Calcula las cifras del PRISMA, escribe las macros base de cifras.tex y dibuja el diagrama. (88 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/4_analisis/15_prisma.py}
+
+\subsection*{\texttt{16\_concentrados.py}}
+Concentrados del núcleo por nivel, subrama, área, contenido, función, método, usuario y tipo de IA. (31 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/4_analisis/16_concentrados.py}
+
+\subsection*{\texttt{17\_produccion.py}}
+Producción por año y periodo en el corpus y en el núcleo. (64 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/4_analisis/17_produccion.py}
+
+\subsection*{\texttt{18\_mapa.py}}
+Completa los países de afiliación desde los datos crudos y dibuja el mapa de densidad del corpus y del núcleo. (68 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/4_analisis/18_mapa.py}
+
+\subsection*{\texttt{19\_funcion\_usuario.py}}
+Clasifica el núcleo en enseñanza, aprendizaje, evaluación por el estudiante y evaluación por el docente. (70 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/4_analisis/19_funcion_usuario.py}
+
+\subsection*{\texttt{20\_contingencia.py}}
+Tablas de contingencia del núcleo: nivel, método y área por función. (20 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/4_analisis/20_contingencia.py}
+
+\subsection*{\texttt{21\_colombia.py}}
+Lista los registros del corpus con afiliación colombiana, con institución y ciudad (ROR), y dibuja el mapa por ciudad. (227 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/4_analisis/21_colombia.py}
+
+\subsection*{\texttt{22\_cifras\_paper.py}}
+Agrega a cifras.tex las macros del artículo y escribe sus tablas complementarias. (309 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/4_analisis/22_cifras_paper.py}
+
+\subsection*{\texttt{23\_anexo\_decisiones.py}}
+Convierte el registro de decisiones del autor en la tabla del anexo. (25 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/4_analisis/23_anexo_decisiones.py}
+
+\subsection*{\texttt{24\_diagrama\_proceso.py}}
+Dibuja el diagrama de flujo del proceso de selección (quién decide y con qué n). (60 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/4_analisis/24_diagrama_proceso.py}
+
+\subsection*{\texttt{25\_anexo\_scripts.py}}
+Genera este anexo. (56 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/4_analisis/25_anexo_scripts.py}
+
+\subsection*{\texttt{26\_lotes\_fase\_b.py}}
+Fase B: lotes de resúmenes del núcleo y de los registros colombianos para la extracción. (24 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/3_extraccion/26_lotes_fase_b.py}
+
+\subsection*{\texttt{27\_validar\_fase\_b.py}}
+Fase B: valida ids y etiquetas de la extracción (resumen, texto completo o resumen leído por Sonnet) e imprime el \% de ne. (47 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/3_extraccion/27_validar_fase_b.py}
+
+\subsection*{\texttt{28\_muestra\_texto.py}}
+Fase B: muestra estratificada por función × usuario y descarga de los PDF de acceso abierto. (92 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/3_extraccion/28_muestra_texto.py}
+
+\subsection*{\texttt{29\_extraer\_texto.py}}
+Fase B: extrae método y resultados del PDF, priorizando la sección de resultados. (72 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/3_extraccion/29_extraer_texto.py}
+
+\subsection*{\texttt{30\_lotes\_texto.py}}
+Fase B: lotes de textos completos para los agentes. (12 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/3_extraccion/30_lotes_texto.py}
+
+\subsection*{\texttt{31\_resumen\_vs\_texto.py}}
+Fase B: compara la extracción por fuente (resumen vs. texto) y por modelo (Haiku vs. Sonnet). (55 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/3_extraccion/31_resumen_vs_texto.py}
+
+\subsection*{\texttt{32\_lote\_resumen\_sonnet.py}}
+Fase B: lote con los resúmenes de la muestra para la relectura con Sonnet. (15 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/3_extraccion/32_lote_resumen_sonnet.py}
+
+\subsection*{\texttt{33\_tematicas.py}}
+Fase C: resultados por temática (área × función-usuario): diseño, temporalidad, análisis, sentido y resultados típicos. (54 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/4_analisis/33_tematicas.py}
+
+\subsection*{\texttt{34\_asociacion\_acm.py}}
+Fase C: chi cuadrado (o Monte Carlo) con Holm y V de Cramér por pares; ACM de casos completos (sensibilidad). (134 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/4_analisis/34_asociacion_acm.py}
+
+\subsection*{\texttt{35\_acm\_especifica.py}}
+Fase C: ACM específica con los 705 estudios (ne como categoría pasiva; área y sentido suplementarias). (159 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/4_analisis/35_acm_especifica.py}
+
+\subsection*{\texttt{36\_validacion.py}}
+Validación posterior: kappa del autor (a ciegas) frente a la decisión final, con IC bootstrap. (50 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/2_cribado/36_validacion.py}
+
+\subsection*{\texttt{37\_sankey.py}}
+Diagrama de flujo (Sankey) del núcleo: usuario de la IA, función y método o uso evaluativo. (110 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/4_analisis/37_sankey.py}
+
+\subsection*{\texttt{38\_acm\_extremos.py}}
+ACM específica: categorías alejadas del centro y pasivas raras, con su perfil y los estudios más extremos. (114 líneas.)
+\VerbatimInput[fontsize=\letramd]{../codigo/4_analisis/38_acm_extremos.py}

@@ -1,0 +1,30 @@
+Licencia de los datos, las anotaciones del autor y la documentación
+====================================================================
+
+Copyright (c) 2026 John Sebastián Mantilla Manzano
+
+Salvo lo indicado abajo, los datos (datos/), las anotaciones del autor
+(datos/cribado/correcciones_*.csv), los resultados (resultados/), la documentación
+(docs/, README.md) y el artículo (paper/) se distribuyen con la licencia
+Creative Commons Atribución 4.0 Internacional (CC BY 4.0).
+
+Se pueden copiar, redistribuir, adaptar y usar con cualquier fin, también comercial,
+siempre que se dé el crédito adecuado (ver CITATION.cff o la sección «Cómo citar» del
+README), se enlace la licencia y se indique si se hicieron cambios.
+
+Resumen:        https://creativecommons.org/licenses/by/4.0/deed.es
+Texto legal:    https://creativecommons.org/licenses/by/4.0/legalcode.es
+Identificador:  CC-BY-4.0
+
+Excepciones (conservan su licencia de origen)
+---------------------------------------------
+- datos/openalex/: datos de OpenAlex (OurResearch), distribuidos con CC0 1.0
+  (dominio público; https://creativecommons.org/publicdomain/zero/1.0/).
+  Se publican como se descargaron, salvo que las direcciones de correo se
+  reemplazaron por «[correo]».
+- datos/extraccion/ror_colombia.json: respuestas de ROR (Research Organization
+  Registry), distribuidas con CC0 1.0.
+- datos/geo/: polígonos de países de Natural Earth, de dominio público
+  (https://www.naturalearthdata.com/about/terms-of-use/).
+
+El código (codigo/, reproducir.sh, requirements.txt) tiene licencia MIT: ver LICENSE.

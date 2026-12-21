@@ -1,0 +1,13 @@
+tipo,variable,categoria,n,desv_d1,desv_d2,eje_dominante,motivo,ejemplos
+activa,tipo_ia,tutor_inteligente,45,-1.482,0.489,1,alejada,R00163|R03589
+activa,tipo_ia,adaptativo,57,-1.386,0.016,1,alejada,R01140|R03781
+suplementaria_0_1,metodo,practica_adaptativa,66,-1.354,0.051,1,alejada,R00163|R04801
+pasiva,nivel,preescolar,5,-0.545,0.005,1,rara,R00728|R01863
+pasiva,nivel,tecnico_tecnologico,8,-0.228,0.058,1,rara,R05334|R02104
+suplementaria_0_1,metodo,planeacion_docente,98,1.285,0.353,1,alejada,R00087|R00139
+activa,funcion_usuario,ensenanza,142,1.319,0.395,1,alejada,R00087|R00139
+pasiva,tipo_ia,nlp_evaluacion,12,0.313,-2.823,2,alejada+rara,R00106|R11138
+activa,funcion_usuario,evaluacion,61,0.345,-2.733,2,alejada,R00078|R00482
+suplementaria_0_1,analisis,metricas_sistema,70,0.265,-1.921,2,alejada,R00078|R00482
+activa,diseno,evaluacion_sistema,126,0.264,-1.83,2,alejada,R00078|R00482
+pasiva,diseno,encuesta,13,0.067,0.258,2,rara,R07858|R04001

@@ -1,0 +1,936 @@
+rid,decision,codigo,nivel,subrama,contenido,area,funcion,uso_eval,metodo,usuario_ia,tipo_ia,tipo_dato,diseno,detalle_otro,lote
+R08638,incluir,,media,ensenanza_aprendizaje,competencia matemática grado 10,ne,didactica,na,practica_adaptativa,estudiante,adaptativo,personas,cuasi,,lote_B_01
+R08861,excluir,E9,,,,,,,,,,,,,lote_B_01
+R02123,excluir,E9,,,,,,,,,,,,,lote_B_01
+R03761,incluir,,ne,ensenanza_aprendizaje,cálculo de integrales básicas a avanzadas,calculo,didactica,na,resolucion_problemas,estudiante,generativa_llm,sistema,evaluacion_sistema,,lote_B_01
+R07384,incluir,,primaria,ensenanza_aprendizaje;dificultades_errores,matemáticas con dificultades de aprendizaje,ne,didactica,na,ne,estudiante,ne,personas,cuasi,,lote_B_01
+R00038,incluir,,universitario,ensenanza_aprendizaje,matemáticas universitarias,ne,didactica,na,resolucion_problemas,estudiante,ne,personas,cuasi,,lote_B_01
+R07719,incluir,,secundaria,ensenanza_aprendizaje,problemas verbales personalizados,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,mixto,,lote_B_01
+R08302,excluir,E9,,,,,,,,,,,,,lote_B_01
+R10681,excluir,E4,,,,,,,,,,,,,lote_B_01
+R10355,excluir,E4,,,,,,,,,,,,,lote_B_01
+R08783,excluir,E1,,,,,,,,,,,,,lote_B_01
+R10132,incluir,,universitario,ensenanza_aprendizaje,series matemáticas,calculo,didactica,na,colaborativo,estudiante,generativa_llm,personas,mixto,,lote_B_01
+R08266,excluir,E5,,,,,,,,,,,,,lote_B_01
+R05909,excluir,E4,,,,,,,,,,,,,lote_B_01
+R06730,excluir,E5,,,,,,,,,,,,,lote_B_01
+R08847,excluir,E9,,,,,,,,,,,,,lote_B_01
+R07895,excluir,E5,,,,,,,,,,,,,lote_B_01
+R08289,excluir,E9,,,,,,,,,,,,,lote_B_01
+R07394,incluir,,ne,ensenanza_aprendizaje,relaciones de trabajo en cultivo de sisal,modelacion,didactica,na,proyectos_indagacion,estudiante,ne,personas,cualitativo,,lote_B_01
+R08578,excluir,E7,,,,,,,,,,,,,lote_B_01
+R07029,excluir,E9,,,,,,,,,,,,,lote_B_01
+R02174,incluir,,media,ensenanza_aprendizaje,matemáticas grado 11,ne,didactica,na,practica_adaptativa,estudiante,ne,personas,cuasi,,lote_B_01
+R05973,excluir,E4,,,,,,,,,,,,,lote_B_01
+R07727,excluir,E4,,,,,,,,,,,,,lote_B_01
+R08174,excluir,E5,,,,,,,,,,,,,lote_B_01
+R00470,excluir,E4,,,,,,,,,,,,,lote_B_01
+R11512,excluir,E2,,,,,,,,,,,,,lote_B_01
+R06710,excluir,E5,,,,,,,,,,,,,lote_B_01
+R07882,dudoso,D,media,ensenanza_aprendizaje,sistemas de ecuaciones lineales de tres variables,algebra,didactica,na,tutoria_dialogo,estudiante,ne,personas,diseno_evaluado,,lote_B_01
+R08857,incluir,,primaria,ensenanza_aprendizaje,razonamiento matemático y habilidad visoespacial,ne,didactica,na,visualizacion,estudiante,ne,personas,cuasi,,lote_B_01
+R09829,excluir,E4,,,,,,,,,,,,,lote_B_01
+R04846,excluir,E9,,,,,,,,,,,,,lote_B_01
+R03348,excluir,E9,,,,,,,,,,,,,lote_B_01
+R00009,dudoso,D_regla,ne,evaluacion;dificultades_errores,cálculo mental y problemas verbales aritméticos,numeros,evaluativa,diagnostico,ne,estudiante,otro,personas,diseno_evaluado,ML tamizaje riesgo dificultad matemática,lote_B_01
+R00044,excluir,E1,,,,,,,,,,,,,lote_B_01
+R00885,incluir,,primaria,ensenanza_aprendizaje,alfabetización disciplinar matemática en 1er grado,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_01
+R07998,excluir,E4,,,,,,,,,,,,,lote_B_01
+R08198,incluir,,universitario,ensenanza_aprendizaje,cálculo diferencial e integral,calculo,didactica,na,tutoria_dialogo;resolucion_problemas,estudiante,generativa_llm,personas,mixto,,lote_B_01
+R06976,excluir,E1,,,,,,,,,,,,,lote_B_01
+R09058,incluir,,universitario,ensenanza_aprendizaje,integrales dobles,calculo,didactica,na,tutoria_dialogo,estudiante,ne,personas,cuasi,,lote_B_01
+R06199,excluir,E4,,,,,,,,,,,,,lote_B_01
+R07844,incluir,,secundaria,ensenanza_aprendizaje,ecuaciones y resolución de problemas,algebra,didactica,na,resolucion_problemas,estudiante,ne,personas,cuasi,,lote_B_01
+R00537,excluir,E4,,,,,,,,,,,,,lote_B_01
+R08130,incluir,,universitario,formacion_docente;ensenanza_aprendizaje,planeación de clases de matemáticas,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_01
+R11001,incluir,,secundaria,ensenanza_aprendizaje,modelación matemática y álgebra con IA,modelacion,didactica,na,resolucion_problemas;proyectos_indagacion,estudiante,ne,personas,cualitativo,,lote_B_01
+R08443,excluir,E1,,,,,,,,,,,,,lote_B_01
+R08410,dudoso,D_regla,universitario,evaluacion;formacion_docente,retroalimentación y calificación con ChatGPT,ne,evaluativa,calificacion;retroalimentacion,ne,estudiante,generativa_llm,personas,mixto,,lote_B_01
+R07645,incluir,,ne,ensenanza_aprendizaje,aprendizaje personalizado en matemáticas,ne,didactica,na,practica_adaptativa,estudiante,adaptativo,personas,cuasi,,lote_B_01
+R01526,incluir,,ne,evaluacion,pruebas por inducción matemática,discretas_logica,evaluativa,calificacion;retroalimentacion,ne,ambos,nlp_evaluacion;generativa_llm,sistema,evaluacion_sistema,,lote_B_01
+R08100,excluir,E5,,,,,,,,,,,,,lote_B_01
+R10710,excluir,E4,,,,,,,,,,,,,lote_B_01
+R10119,excluir,E4,,,,,,,,,,,,,lote_B_01
+R09635,excluir,E1,,,,,,,,,,,,,lote_B_01
+R10743,excluir,E4,,,,,,,,,,,,,lote_B_01
+R00597,excluir,E6,,,,,,,,,,,,,lote_B_01
+R00494,incluir,,ne,evaluacion,preguntas abiertas basadas en habilidades,ne,evaluativa,calificacion,ne,docente,generativa_llm,sistema,evaluacion_sistema,,lote_B_01
+R08735,excluir,E9,,,,,,,,,,,,,lote_B_01
+R05660,incluir,,secundaria,ensenanza_aprendizaje,respuestas a preguntas de conceptos matemáticos,ne,didactica,na,tutoria_dialogo,estudiante,generativa_llm,sistema,evaluacion_sistema,,lote_B_01
+R00669,incluir,,ne,ensenanza_aprendizaje,problemas de lógica formal,discretas_logica,didactica,na,ne,estudiante,generativa_llm,sistema,evaluacion_sistema,,lote_B_01
+R02772,incluir,,media,ensenanza_aprendizaje,problemas de libros de texto interactivos,ne,didactica,na,resolucion_problemas,ambos,generativa_llm,personas,mixto,,lote_B_01
+R05755,excluir,E4,,,,,,,,,,,,,lote_B_01
+R08161,excluir,E9,,,,,,,,,,,,,lote_B_01
+R05999,excluir,E9,,,,,,,,,,,,,lote_B_01
+R07281,excluir,E4,,,,,,,,,,,,,lote_B_01
+R06057,excluir,E6,,,,,,,,,,,,,lote_B_01
+R07344,incluir,,primaria;secundaria;media,evaluacion;ensenanza_aprendizaje,retroalimentación en cuestionarios de matemáticas,ne,evaluativa,retroalimentacion,ne,estudiante,generativa_llm,personas,experimental,,lote_B_01
+R01119,excluir,E4,,,,,,,,,,,,,lote_B_01
+R08382,excluir,E9,,,,,,,,,,,,,lote_B_01
+R10802,excluir,E4,,,,,,,,,,,,,lote_B_01
+R09516,incluir,,universitario,ensenanza_aprendizaje,cálculo diferencial,calculo,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,encuesta,,lote_B_01
+R10546,excluir,E9,,,,,,,,,,,,,lote_B_01
+R10641,excluir,E4,,,,,,,,,,,,,lote_B_01
+R00147,incluir,,primaria;secundaria,evaluacion;curriculo,generación de preguntas por concepto y competencia,varias,evaluativa,generacion_items,ne,docente,generativa_llm,sistema,evaluacion_sistema,,lote_B_01
+R09164,excluir,E4,,,,,,,,,,,,,lote_B_01
+R09411,excluir,E9,,,,,,,,,,,,,lote_B_01
+R09899,excluir,E4,,,,,,,,,,,,,lote_B_01
+R08256,incluir,,universitario,ensenanza_aprendizaje;formacion_docente,actitudes hacia el cálculo,calculo,didactica,na,colaborativo;proyectos_indagacion,estudiante,generativa_llm,personas,cuasi,,lote_B_01
+R09213,excluir,E2,,,,,,,,,,,,,lote_B_01
+R05196,excluir,E4,,,,,,,,,,,,,lote_B_01
+R09434,incluir,,ne,ensenanza_aprendizaje,tutoría de problemas matemáticos con diálogo,ne,didactica,na,tutoria_dialogo,estudiante,generativa_llm;tutor_inteligente,sistema,evaluacion_sistema,,lote_B_01
+R01351,dudoso,D,primaria,ensenanza_aprendizaje,logro matemático y autorregulación en sexto grado,ne,didactica,na,practica_adaptativa,estudiante,adaptativo,personas,cuasi,,lote_B_01
+R09023,excluir,E9,,,,,,,,,,,,,lote_B_01
+R05653,incluir,,ne,evaluacion,calificación de respuestas abiertas de estudiantes,ne,evaluativa,calificacion,ne,docente,generativa_llm;nlp_evaluacion,sistema,evaluacion_sistema,,lote_B_01
+R03573,excluir,E9,,,,,,,,,,,,,lote_B_01
+R10836,excluir,E4,,,,,,,,,,,,,lote_B_01
+R05927,excluir,E6,,,,,,,,,,,,,lote_B_01
+R05815,excluir,E9,,,,,,,,,,,,,lote_B_01
+R02643,excluir,E6,,,,,,,,,,,,,lote_B_01
+R04765,excluir,E1,,,,,,,,,,,,,lote_B_01
+R06245,excluir,E4,,,,,,,,,,,,,lote_B_01
+R09774,excluir,E4,,,,,,,,,,,,,lote_B_01
+R09952,incluir,,universitario,ensenanza_aprendizaje,"optimización, derivación e integración",calculo,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,experimental,,lote_B_01
+R11135,excluir,E9,,,,,,,,,,,,,lote_B_01
+R01399,incluir,,universitario,formacion_docente;ensenanza_aprendizaje,planeación y práctica docente de matemáticas con IA,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_01
+R08094,excluir,E4,,,,,,,,,,,,,lote_B_01
+R09185,excluir,E4,,,,,,,,,,,,,lote_B_01
+R00066,excluir,E6,,,,,,,,,,,,,lote_B_01
+R07340,incluir,,secundaria,dificultades_errores;ensenanza_aprendizaje,problemas verbales de suma y resta con dislexia,numeros,didactica,na,visualizacion,estudiante,ne,personas,cualitativo,,lote_B_01
+R00393,excluir,E5,,,,,,,,,,,,,lote_B_01
+R02526,excluir,E6,,,,,,,,,,,,,lote_B_01
+R07023,incluir,,ne,evaluacion,problemas matemáticos abiertos,ne,evaluativa,retroalimentacion,ne,docente,generativa_llm,sistema,evaluacion_sistema,,lote_B_01
+R00153,excluir,E6,,,,,,,,,,,,,lote_B_01
+R08140,excluir,E4,,,,,,,,,,,,,lote_B_01
+R10271,incluir,,media,ensenanza_aprendizaje;dificultades_errores,razonamiento probabilístico y pensamiento estadístico,estadistica_probabilidad,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,experimental,,lote_B_01
+R07205,excluir,E4,,,,,,,,,,,,,lote_B_01
+R01323,excluir,E9,,,,,,,,,,,,,lote_B_01
+R08155,incluir,,universitario,ensenanza_aprendizaje,límites derivadas e integrales,calculo,didactica,na,proyectos_indagacion;visualizacion,estudiante,generativa_llm,personas,diseno_evaluado,,lote_B_01
+R11002,excluir,E3,,,,,,,,,,,,,lote_B_01
+R08370,incluir,,media,ensenanza_aprendizaje,geometría espacial,geometria,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,cualitativo,,lote_B_01
+R05888,dudoso,D,media,ensenanza_aprendizaje,resultados de aprendizaje en matemáticas,ne,didactica,na,practica_adaptativa,estudiante,adaptativo,personas,cuasi,,lote_B_01
+R00520,dudoso,D_regla,ne,evaluacion;curriculo,dificultad de problemas verbales,ne,evaluativa,diagnostico,ne,docente,generativa_llm,sistema,evaluacion_sistema,,lote_B_01
+R07058,dudoso,D,universitario,formacion_docente,preguntas de futuros docentes en matemáticas de primaria,ne,didactica,na,otro,docente,ne,personas,cuasi,simulador de ensayo con retroalimentación,lote_B_01
+R00339,excluir,E9,,,,,,,,,,,,,lote_B_01
+R08794,incluir,,universitario,ensenanza_aprendizaje;dificultades_errores,resolución de problemas algebraicos y verificación,algebra,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,experimental,,lote_B_01
+R05592,excluir,E5,,,,,,,,,,,,,lote_B_01
+R01701,excluir,E1,,,,,,,,,,,,,lote_B_01
+R07087,dudoso,D,universitario,ensenanza_aprendizaje,análisis matemático,calculo,didactica,na,tutoria_dialogo,estudiante,ne,personas,cuasi,,lote_B_01
+R09931,excluir,E4,,,,,,,,,,,,,lote_B_01
+R00526,incluir,,ne,ensenanza_aprendizaje,estadística descriptiva e inferencial,estadistica_probabilidad,didactica,na,resolucion_problemas,estudiante,generativa_llm,sistema,evaluacion_sistema,,lote_B_01
+R06837,excluir,E4,,,,,,,,,,,,,lote_B_01
+R02001,excluir,E4,,,,,,,,,,,,,lote_B_01
+R00256,excluir,E4,,,,,,,,,,,,,lote_B_01
+R10071,excluir,E4,,,,,,,,,,,,,lote_B_01
+R02109,incluir,,secundaria,ensenanza_aprendizaje;formacion_docente,materiales didácticos para diversidad de aprendizajes,ne,didactica,na,planeacion_docente,docente,ne,personas,cualitativo,,lote_B_01
+R09082,excluir,E1,,,,,,,,,,,,,lote_B_01
+R00754,dudoso,D,ne,evaluacion,calificación de respuestas cortas matemáticas y ciencias,ne,evaluativa,calificacion,ne,docente,nlp_evaluacion,sistema,evaluacion_sistema,,lote_B_02
+R08813,excluir,E9,,,,,,,,,,,,,lote_B_02
+R01619,excluir,E4,,,,,,,,,,,,,lote_B_02
+R10009,excluir,E9,,,,,,,,,,,,,lote_B_02
+R07173,excluir,E4,,,,,,,,,,,,,lote_B_02
+R04132,excluir,E2,,,,,,,,,,,,,lote_B_02
+R08533,excluir,E1,,,,,,,,,,,,,lote_B_02
+R08055,excluir,E9,,,,,,,,,,,,,lote_B_02
+R10563,excluir,E4,,,,,,,,,,,,,lote_B_02
+R04769,excluir,E6,,,,,,,,,,,,,lote_B_02
+R00186,excluir,E1,,,,,,,,,,,,,lote_B_02
+R07306,excluir,E6,,,,,,,,,,,,,lote_B_02
+R02137,dudoso,D,primaria,ensenanza_aprendizaje,decisiones docentes con sistema adaptativo en fracciones,numeros,didactica,na,practica_adaptativa,docente,adaptativo,personas,cualitativo,,lote_B_02
+R10031,excluir,E9,,,,,,,,,,,,,lote_B_02
+R08117,dudoso,D,secundaria,ensenanza_aprendizaje,tareas matemáticas abiertas con IA generativa,modelacion,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,cualitativo,,lote_B_02
+R07832,excluir,E9,,,,,,,,,,,,,lote_B_02
+R07124,excluir,E4,,,,,,,,,,,,,lote_B_02
+R04706,excluir,E5,,,,,,,,,,,,,lote_B_02
+R08755,incluir,,media,ensenanza_aprendizaje,funciones matemáticas,algebra,didactica,na,practica_adaptativa,estudiante,adaptativo,personas,cuasi,,lote_B_02
+R00998,incluir,,universitario,ensenanza_aprendizaje,ensayo de resolución de problemas matemáticos con chatbots,ne,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,cuasi,,lote_B_02
+R01040,dudoso,D_regla,primaria,evaluacion;ensenanza_aprendizaje,fracciones: perfiles cognitivos y aprendizaje,numeros,evaluativa,diagnostico,ne,estudiante,otro,personas,mixto,agrupamiento de perfiles cognitivos,lote_B_02
+R09876,excluir,E4,,,,,,,,,,,,,lote_B_02
+R11028,excluir,E4,,,,,,,,,,,,,lote_B_02
+R00948,excluir,E1,,,,,,,,,,,,,lote_B_02
+R02995,excluir,E4,,,,,,,,,,,,,lote_B_02
+R11625,excluir,E3,,,,,,,,,,,,,lote_B_02
+R02104,incluir,,tecnico_tecnologico,ensenanza_aprendizaje,ejercicios personalizados de matemáticas,ne,didactica,na,practica_adaptativa,estudiante,adaptativo,personas,cuasi,,lote_B_02
+R00164,incluir,,universitario,formacion_docente,respuestas de LLM a problemas de texto para formar docentes,ne,didactica,na,otro,docente,generativa_llm,sistema,evaluacion_sistema,simulación de respuestas de estudiantes,lote_B_02
+R09443,excluir,E4,,,,,,,,,,,,,lote_B_02
+R06954,excluir,E5,,,,,,,,,,,,,lote_B_02
+R01473,incluir,,universitario,formacion_docente,planeación de clases de matemáticas con IA generativa,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_02
+R01080,excluir,E6,,,,,,,,,,,,,lote_B_02
+R00190,excluir,E6,,,,,,,,,,,,,lote_B_02
+R09110,excluir,E9,,,,,,,,,,,,,lote_B_02
+R09914,incluir,,secundaria,ensenanza_aprendizaje,resolución de problemas con tutor virtual,ne,didactica,na,tutoria_dialogo;resolucion_problemas,estudiante,generativa_llm,personas,ne,,lote_B_02
+R05556,excluir,E5,,,,,,,,,,,,,lote_B_02
+R10498,excluir,E1,,,,,,,,,,,,,lote_B_02
+R00979,excluir,E1,,,,,,,,,,,,,lote_B_02
+R09832,excluir,E4,,,,,,,,,,,,,lote_B_02
+R11139,dudoso,D_regla,primaria,curriculo;ensenanza_aprendizaje,pensamiento sobre IA integrado al currículo matemático,ne,didactica,na,proyectos_indagacion,estudiante,ne,personas,cualitativo,,lote_B_02
+R00392,excluir,E4,,,,,,,,,,,,,lote_B_02
+R07284,excluir,E4,,,,,,,,,,,,,lote_B_02
+R03667,excluir,E4,,,,,,,,,,,,,lote_B_02
+R06874,excluir,E4,,,,,,,,,,,,,lote_B_02
+R01228,excluir,E5,,,,,,,,,,,,,lote_B_02
+R09490,excluir,E4,,,,,,,,,,,,,lote_B_02
+R02510,incluir,,secundaria,ensenanza_aprendizaje,álgebra de octavo grado y emociones académicas,algebra,didactica,na,ne,estudiante,ne,personas,mixto,,lote_B_02
+R00027,dudoso,D_regla,varios,evaluacion,clasificación cognitiva de ítems de examen de matemáticas,varias,evaluativa,generacion_items,ne,docente,generativa_llm,sistema,evaluacion_sistema,,lote_B_02
+R11039,incluir,,universitario,ensenanza_aprendizaje,resolución de problemas de matemática superior,ne,didactica,na,resolucion_problemas,estudiante,ne,personas,cuasi,,lote_B_02
+R02312,incluir,,secundaria,ensenanza_aprendizaje,contenidos de matemáticas de secundaria,ne,didactica,na,otro,estudiante,generativa_llm,personas,diseno_evaluado,aprender enseñando con agente,lote_B_02
+R05633,excluir,E5,,,,,,,,,,,,,lote_B_02
+R07392,excluir,E9,,,,,,,,,,,,,lote_B_02
+R05751,excluir,E1,,,,,,,,,,,,,lote_B_02
+R10179,excluir,E9,,,,,,,,,,,,,lote_B_02
+R10527,excluir,E9,,,,,,,,,,,,,lote_B_02
+R09746,excluir,E4,,,,,,,,,,,,,lote_B_02
+R06715,excluir,E9,,,,,,,,,,,,,lote_B_02
+R08936,excluir,E9,,,,,,,,,,,,,lote_B_02
+R00809,incluir,,ne,ensenanza_aprendizaje;evaluacion,asistencia matemática y diagnóstico docente,ne,ambas,diagnostico,tutoria_dialogo,ambos,generativa_llm,personas,cuasi,,lote_B_02
+R10061,excluir,E4,,,,,,,,,,,,,lote_B_02
+R00876,excluir,E5,,,,,,,,,,,,,lote_B_02
+R00486,incluir,,universitario,formacion_docente,ingeniería de prompts en actividades matemáticas,ne,didactica,na,colaborativo,ambos,generativa_llm,personas,cualitativo,,lote_B_02
+R02048,incluir,,primaria,ensenanza_aprendizaje,desempeño matemático y resolución de problemas,ne,didactica,na,ne,ambos,ne,personas,mixto,,lote_B_02
+R00286,excluir,E9,,,,,,,,,,,,,lote_B_02
+R09072,excluir,E4,,,,,,,,,,,,,lote_B_02
+R08249,dudoso,D,media;universitario,ensenanza_aprendizaje,aprendizaje en ciencias y matemáticas con herramientas de IA,ne,didactica,na,practica_adaptativa,estudiante,adaptativo,personas,mixto,,lote_B_02
+R04663,dudoso,D,posgrado,formacion_docente,discurso en el aula (talk moves),ne,evaluativa,retroalimentacion,ne,docente,nlp_evaluacion,personas,mixto,,lote_B_02
+R02251,excluir,E5,,,,,,,,,,,,,lote_B_02
+R08106,excluir,E9,,,,,,,,,,,,,lote_B_02
+R10307,dudoso,D,universitario,ensenanza_aprendizaje;evaluacion,matemática avanzada con diagnóstico y recomendación,calculo,ambas,diagnostico;retroalimentacion,practica_adaptativa,ambos,adaptativo,personas,ne,,lote_B_02
+R01626,excluir,E9,,,,,,,,,,,,,lote_B_02
+R08183,excluir,E1,,,,,,,,,,,,,lote_B_02
+R08317,excluir,E9,,,,,,,,,,,,,lote_B_02
+R06724,excluir,E4,,,,,,,,,,,,,lote_B_02
+R07462,excluir,E4,,,,,,,,,,,,,lote_B_02
+R10338,excluir,E4,,,,,,,,,,,,,lote_B_02
+R07729,incluir,,ne,ensenanza_aprendizaje;dificultades_errores,resolución de problemas con LLM para estudiantes con discapacidad visual,ne,didactica,na,tutoria_dialogo,ambos,generativa_llm,personas,mixto,,lote_B_02
+R09855,excluir,E4,,,,,,,,,,,,,lote_B_02
+R08575,excluir,E9,,,,,,,,,,,,,lote_B_02
+R06358,excluir,E4,,,,,,,,,,,,,lote_B_02
+R01413,excluir,E9,,,,,,,,,,,,,lote_B_02
+R06144,dudoso,D,ne,ensenanza_aprendizaje,conceptos algebraicos con GeoGebra y aprendizaje adaptativo,algebra,didactica,na,visualizacion,estudiante,adaptativo,personas,cuasi,,lote_B_02
+R08041,excluir,E4,,,,,,,,,,,,,lote_B_02
+R03589,incluir,,media,ensenanza_aprendizaje,resolución de problemas difíciles con pistas adaptativas,ne,didactica,na,resolucion_problemas,estudiante,tutor_inteligente,personas,cuasi,,lote_B_02
+R00757,incluir,,universitario,formacion_docente;dificultades_errores,reconocimiento y corrección de errores en problemas de ChatGPT,ne,didactica,na,resolucion_problemas,docente,generativa_llm,personas,ne,,lote_B_02
+R05608,excluir,E4,,,,,,,,,,,,,lote_B_02
+R03863,excluir,E1,,,,,,,,,,,,,lote_B_02
+R10129,incluir,,media,ensenanza_aprendizaje,lógica matemática,discretas_logica,didactica,na,practica_adaptativa,estudiante,adaptativo,personas,cuasi,,lote_B_02
+R08848,excluir,E4,,,,,,,,,,,,,lote_B_02
+R04858,excluir,E4,,,,,,,,,,,,,lote_B_02
+R00895,excluir,E1,,,,,,,,,,,,,lote_B_02
+R08821,excluir,E9,,,,,,,,,,,,,lote_B_02
+R05411,excluir,E4,,,,,,,,,,,,,lote_B_02
+R06915,dudoso,D,media,ensenanza_aprendizaje,aprendizaje de matemáticas y ciencias con tutor de IA,ne,didactica,na,practica_adaptativa,estudiante,tutor_inteligente,personas,cuasi,,lote_B_02
+R10171,excluir,E7,,,,,,,,,,,,,lote_B_02
+R00248,incluir,,secundaria,ensenanza_aprendizaje,aprendizaje de matemáticas de 8.º y 9.º con tutor inteligente,ne,didactica,na,practica_adaptativa,estudiante,tutor_inteligente,personas,cuasi,,lote_B_02
+R05613,incluir,,secundaria,ensenanza_aprendizaje,respuestas a preguntas de estudiantes con LLM y grafo de conocimiento,ne,didactica,na,tutoria_dialogo,estudiante,generativa_llm,sistema,evaluacion_sistema,,lote_B_02
+R00255,excluir,E4,,,,,,,,,,,,,lote_B_02
+R10639,excluir,E4,,,,,,,,,,,,,lote_B_02
+R02016,excluir,E9,,,,,,,,,,,,,lote_B_02
+R07490,excluir,E4,,,,,,,,,,,,,lote_B_02
+R00460,dudoso,D_regla,media,curriculo;ensenanza_aprendizaje,modelos matemáticos de predicción con aprendizaje automático y ética,estadistica_probabilidad,didactica,na,proyectos_indagacion,estudiante,ne,personas,cualitativo,,lote_B_02
+R08142,incluir,,universitario,formacion_docente,diseño de lecciones de matemáticas con IA y temas ambientales,varias,didactica,na,planeacion_docente,docente,ne,personas,cualitativo,,lote_B_02
+R05575,excluir,E9,,,,,,,,,,,,,lote_B_02
+R07726,excluir,E9,,,,,,,,,,,,,lote_B_02
+R10215,excluir,E7,,,,,,,,,,,,,lote_B_02
+R08126,incluir,,posgrado,formacion_docente,pensamiento de orden superior y resolución de problemas,ne,didactica,na,planeacion_docente,docente,ne,personas,mixto,,lote_B_02
+R08008,excluir,E9,,,,,,,,,,,,,lote_B_02
+R01032,incluir,,universitario,formacion_docente,problemas estadísticos resueltos con ChatGPT,estadistica_probabilidad,didactica,na,resolucion_problemas,docente,generativa_llm,personas,mixto,,lote_B_02
+R07280,excluir,E4,,,,,,,,,,,,,lote_B_02
+R00812,incluir,,ne,ensenanza_aprendizaje,problemas de pensamiento de orden superior en álgebra y lógica,varias,didactica,na,planeacion_docente,docente,generativa_llm,sistema,evaluacion_sistema,,lote_B_02
+R09560,excluir,E9,,,,,,,,,,,,,lote_B_02
+R00974,excluir,E9,,,,,,,,,,,,,lote_B_02
+R02191,excluir,E9,,,,,,,,,,,,,lote_B_02
+R08971,incluir,,posgrado;universitario,formacion_docente,problemas de texto y preguntas para el razonamiento,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_02
+R06769,incluir,,universitario,formacion_docente,"fracciones, decimales y porcentajes en problemas reales",numeros,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_02
+R00704,excluir,E4,,,,,,,,,,,,,lote_B_02
+R08485,dudoso,D,varios,ensenanza_aprendizaje,aprendizaje de matemáticas con TIC e IA,ne,didactica,na,ne,estudiante,ne,personas,cuasi,,lote_B_02
+R05736,excluir,E4,,,,,,,,,,,,,lote_B_02
+R00463,dudoso,D,ne,ensenanza_aprendizaje,actitud hacia las matemáticas,ne,didactica,na,tutoria_dialogo,estudiante,ne,personas,experimental,,lote_B_02
+R08135,excluir,E9,,,,,,,,,,,,,lote_B_02
+R09581,excluir,E4,,,,,,,,,,,,,lote_B_02
+R06103,incluir,,ne,evaluacion,preguntas de opción múltiple sobre vectores,algebra,evaluativa,generacion_items,ne,docente,generativa_llm,sistema,evaluacion_sistema,,lote_B_02
+R04515,excluir,E1,,,,,,,,,,,,,lote_B_02
+R08425,incluir,,primaria,ensenanza_aprendizaje,geometría plana y numeración,geometria,didactica,na,gamificacion;practica_adaptativa,estudiante,adaptativo,personas,diseno_evaluado,,lote_B_02
+R03158,incluir,,ne,ensenanza_aprendizaje,derivada y razón de cambio,calculo,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,cualitativo,,lote_B_03
+R00348,excluir,E6,,,,,,,,,,,,,lote_B_03
+R06897,incluir,,ne,ensenanza_aprendizaje,métodos de integración y metacognición,calculo,didactica,na,tutoria_dialogo,estudiante,ne,personas,diseno_evaluado,,lote_B_03
+R00034,excluir,E9,,,,,,,,,,,,,lote_B_03
+R02162,excluir,E6,,,,,,,,,,,,,lote_B_03
+R01879,incluir,,universitario,ensenanza_aprendizaje,tareas de creatividad matemática,ne,didactica,na,colaborativo,estudiante,generativa_llm,personas,cuasi,,lote_B_03
+R04050,excluir,E6,,,,,,,,,,,,,lote_B_03
+R11185,dudoso,D,primaria,ensenanza_aprendizaje,ne,ne,didactica,na,practica_adaptativa,estudiante,adaptativo,personas,cualitativo,,lote_B_03
+R09632,excluir,E4,,,,,,,,,,,,,lote_B_03
+R01186,incluir,,media,ensenanza_aprendizaje,razonamiento geométrico y demostración,geometria,didactica,na,visualizacion,estudiante,generativa_llm,personas,cuasi,,lote_B_03
+R09917,excluir,E4,,,,,,,,,,,,,lote_B_03
+R05728,excluir,E9,,,,,,,,,,,,,lote_B_03
+R07876,excluir,E4,,,,,,,,,,,,,lote_B_03
+R07838,excluir,E9,,,,,,,,,,,,,lote_B_03
+R04566,excluir,E6,,,,,,,,,,,,,lote_B_03
+R02045,incluir,,media,ensenanza_aprendizaje,resolución de problemas de matemáticas de secundaria,ne,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,experimental,,lote_B_03
+R08492,excluir,E9,,,,,,,,,,,,,lote_B_03
+R04917,excluir,E6,,,,,,,,,,,,,lote_B_03
+R09971,excluir,E4,,,,,,,,,,,,,lote_B_03
+R07566,excluir,E1,,,,,,,,,,,,,lote_B_03
+R10285,excluir,E4,,,,,,,,,,,,,lote_B_03
+R08166,excluir,E4,,,,,,,,,,,,,lote_B_03
+R10504,excluir,E4,,,,,,,,,,,,,lote_B_03
+R08064,excluir,E9,,,,,,,,,,,,,lote_B_03
+R09631,excluir,E4,,,,,,,,,,,,,lote_B_03
+R07877,incluir,,secundaria,ensenanza_aprendizaje,preguntas ambiguas de matemáticas,ne,didactica,na,tutoria_dialogo,estudiante,generativa_llm,sistema,evaluacion_sistema,,lote_B_03
+R09313,excluir,E4,,,,,,,,,,,,,lote_B_03
+R08610,excluir,E9,,,,,,,,,,,,,lote_B_03
+R10882,excluir,E9,,,,,,,,,,,,,lote_B_03
+R02347,incluir,,secundaria,ensenanza_aprendizaje;curriculo,pensamiento computacional con GeoGebra,geometria,didactica,na,proyectos_indagacion,estudiante,generativa_llm,personas,diseno_evaluado,,lote_B_03
+R10416,excluir,E4,,,,,,,,,,,,,lote_B_03
+R03256,incluir,,universitario,evaluacion;formacion_docente,evaluaciones sobre población y muestra,estadistica_probabilidad,evaluativa,generacion_items,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_03
+R01442,excluir,E1,,,,,,,,,,,,,lote_B_03
+R08081,excluir,E1,,,,,,,,,,,,,lote_B_03
+R07753,excluir,E4,,,,,,,,,,,,,lote_B_03
+R09695,excluir,E5,,,,,,,,,,,,,lote_B_03
+R08199,incluir,,secundaria,ensenanza_aprendizaje,tutoría de matemáticas con currículo colombiano,ne,didactica,na,tutoria_dialogo,estudiante,generativa_llm,sistema,evaluacion_sistema,,lote_B_03
+R03905,excluir,E1,,,,,,,,,,,,,lote_B_03
+R08378,incluir,,secundaria,ensenanza_aprendizaje;dificultades_errores,resiliencia matemática y barreras de aprendizaje,ne,didactica,na,otro,estudiante,ne,personas,cualitativo,aprendizaje asistido por IA y resiliencia,lote_B_03
+R07076,excluir,E5,,,,,,,,,,,,,lote_B_03
+R08192,excluir,E9,,,,,,,,,,,,,lote_B_03
+R06815,incluir,,secundaria,ensenanza_aprendizaje,uso de ChatGPT en matemáticas,ne,didactica,na,tutoria_dialogo,ambos,generativa_llm,personas,cualitativo,,lote_B_03
+R02808,incluir,,universitario,formacion_docente;ensenanza_aprendizaje,noticing en clases de álgebra secundaria,algebra,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,diseno_evaluado,,lote_B_03
+R06749,excluir,E4,,,,,,,,,,,,,lote_B_03
+R01424,excluir,E4,,,,,,,,,,,,,lote_B_03
+R03415,excluir,E6,,,,,,,,,,,,,lote_B_03
+R08607,excluir,E4,,,,,,,,,,,,,lote_B_03
+R00077,excluir,E1,,,,,,,,,,,,,lote_B_03
+R10411,incluir,,posgrado,formacion_docente,creación de recursos interactivos,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_03
+R08056,excluir,E5,,,,,,,,,,,,,lote_B_03
+R09668,excluir,E4,,,,,,,,,,,,,lote_B_03
+R10795,excluir,E4,,,,,,,,,,,,,lote_B_03
+R01757,excluir,E4,,,,,,,,,,,,,lote_B_03
+R06736,incluir,,universitario,ensenanza_aprendizaje,uso de chatbots en aprendizaje matemático,ne,didactica,na,tutoria_dialogo,estudiante,ne,personas,mixto,,lote_B_03
+R02945,excluir,E9,,,,,,,,,,,,,lote_B_03
+R00334,excluir,E9,,,,,,,,,,,,,lote_B_03
+R07711,excluir,E4,,,,,,,,,,,,,lote_B_03
+R06910,incluir,,universitario,formacion_docente;ensenanza_aprendizaje,verificar soluciones generadas por ChatGPT,ne,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,ne,,lote_B_03
+R05550,excluir,E4,,,,,,,,,,,,,lote_B_03
+R03352,incluir,,universitario,formacion_docente;ensenanza_aprendizaje,Cálculo I,calculo,didactica,na,tutoria_dialogo,estudiante,generativa_llm;tutor_inteligente,personas,experimental,,lote_B_03
+R00628,excluir,E9,,,,,,,,,,,,,lote_B_03
+R07428,excluir,E4,,,,,,,,,,,,,lote_B_03
+R07503,excluir,E1,,,,,,,,,,,,,lote_B_03
+R09913,incluir,,secundaria,evaluacion,ne,ne,evaluativa,generacion_items,planeacion_docente,docente,generativa_llm,sistema,evaluacion_sistema,,lote_B_03
+R07117,excluir,E4,,,,,,,,,,,,,lote_B_03
+R00956,excluir,E4,,,,,,,,,,,,,lote_B_03
+R02167,excluir,E4,,,,,,,,,,,,,lote_B_03
+R06699,incluir,,universitario,ensenanza_aprendizaje,investigación matemática; resolución de problemas y modelación,modelacion,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,cualitativo,,lote_B_03
+R03291,excluir,E6,,,,,,,,,,,,,lote_B_03
+R03988,incluir,,secundaria,ensenanza_aprendizaje;dificultades_errores,multiplicación y división de fracciones,numeros,didactica,na,tutoria_dialogo,estudiante,tutor_inteligente,personas,cuasi,,lote_B_03
+R07223,excluir,E5,,,,,,,,,,,,,lote_B_03
+R05441,excluir,E6,,,,,,,,,,,,,lote_B_03
+R06415,dudoso,D,universitario,evaluacion,problemas verbales para examen de matemáticas,ne,evaluativa,generacion_items,planeacion_docente,docente,generativa_llm,sistema,evaluacion_sistema,,lote_B_03
+R08082,excluir,E9,,,,,,,,,,,,,lote_B_03
+R08381,excluir,E4,,,,,,,,,,,,,lote_B_03
+R07605,excluir,E6,,,,,,,,,,,,,lote_B_03
+R08253,excluir,E9,,,,,,,,,,,,,lote_B_03
+R08050,excluir,E4,,,,,,,,,,,,,lote_B_03
+R09161,excluir,E9,,,,,,,,,,,,,lote_B_03
+R09144,excluir,E3,,,,,,,,,,,,,lote_B_03
+R09498,incluir,,universitario,ensenanza_aprendizaje,conceptos de cálculo,calculo,didactica,na,proyectos_indagacion,estudiante,ne,personas,diseno_evaluado,,lote_B_03
+R08316,incluir,,universitario,ensenanza_aprendizaje,ne,ne,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,mixto,,lote_B_03
+R11066,excluir,E4,,,,,,,,,,,,,lote_B_03
+R05648,incluir,,universitario,ensenanza_aprendizaje,estadística de encuestas y análisis de datos,estadistica_probabilidad,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,mixto,,lote_B_03
+R01075,excluir,E5,,,,,,,,,,,,,lote_B_03
+R04436,excluir,E6,,,,,,,,,,,,,lote_B_03
+R07794,excluir,E4,,,,,,,,,,,,,lote_B_03
+R05533,excluir,E5,,,,,,,,,,,,,lote_B_03
+R04001,incluir,,universitario,formacion_docente;ensenanza_aprendizaje,didáctica de la geometría,geometria,didactica,na,proyectos_indagacion,estudiante,ne,personas,encuesta,,lote_B_03
+R05831,excluir,E5,,,,,,,,,,,,,lote_B_03
+R00458,excluir,E5,,,,,,,,,,,,,lote_B_03
+R09547,incluir,,universitario,ensenanza_aprendizaje,ecuaciones diferenciales ordinarias,calculo,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,ne,,lote_B_03
+R04719,excluir,E1,,,,,,,,,,,,,lote_B_03
+R07834,excluir,E4,,,,,,,,,,,,,lote_B_03
+R10396,incluir,,secundaria,ensenanza_aprendizaje,ne,ne,didactica,na,practica_adaptativa,estudiante,adaptativo,personas,cuasi,,lote_B_03
+R06876,excluir,E4,,,,,,,,,,,,,lote_B_03
+R08179,excluir,E5,,,,,,,,,,,,,lote_B_03
+R01116,incluir,,universitario,ensenanza_aprendizaje,concavidad de una función y recta tangente,calculo,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,cualitativo,,lote_B_03
+R03001,incluir,,universitario,formacion_docente,resolución de tareas matemáticas con ChatGPT,ne,didactica,na,resolucion_problemas,docente,generativa_llm,personas,cualitativo,,lote_B_03
+R00990,incluir,,primaria,ensenanza_aprendizaje,conexiones matemáticas en geometría,geometria,didactica,na,proyectos_indagacion,estudiante,ne,personas,mixto,,lote_B_03
+R07123,incluir,,posgrado,formacion_docente,diseño de lecciones con tutores inteligentes,ne,didactica,na,planeacion_docente,docente,tutor_inteligente,personas,cualitativo,,lote_B_03
+R07244,excluir,E4,,,,,,,,,,,,,lote_B_03
+R06983,incluir,,secundaria,ensenanza_aprendizaje,procedimientos en números y álgebra,algebra,didactica,na,practica_adaptativa,estudiante,tutor_inteligente,personas,experimental,,lote_B_03
+R05567,excluir,E4,,,,,,,,,,,,,lote_B_03
+R09690,excluir,E4,,,,,,,,,,,,,lote_B_03
+R01664,incluir,,secundaria,ensenanza_aprendizaje,competencias de modelación matemática,modelacion,didactica,na,visualizacion,estudiante,ne,personas,mixto,,lote_B_03
+R03678,incluir,,secundaria,ensenanza_aprendizaje,ne,ne,didactica,na,otro,estudiante,otro,personas,cuasi,recomendador CNN y enseñanza híbrida,lote_B_03
+R09075,excluir,E1,,,,,,,,,,,,,lote_B_03
+R06878,excluir,E5,,,,,,,,,,,,,lote_B_03
+R07799,excluir,E7,,,,,,,,,,,,,lote_B_03
+R07792,excluir,E5,,,,,,,,,,,,,lote_B_03
+R10011,excluir,E4,,,,,,,,,,,,,lote_B_03
+R06701,incluir,,secundaria,ensenanza_aprendizaje,problemas verbales de matemáticas,numeros,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,ne,,lote_B_03
+R08049,excluir,E4,,,,,,,,,,,,,lote_B_03
+R10777,excluir,E4,,,,,,,,,,,,,lote_B_03
+R10597,excluir,E4,,,,,,,,,,,,,lote_B_03
+R03364,excluir,E1,,,,,,,,,,,,,lote_B_03
+R09000,excluir,E4,,,,,,,,,,,,,lote_B_03
+R05571,excluir,E9,,,,,,,,,,,,,lote_B_03
+R10830,excluir,E1,,,,,,,,,,,,,lote_B_03
+R00752,excluir,E6,,,,,,,,,,,,,lote_B_03
+R00572,incluir,,posgrado,formacion_docente,diseño de tarea de modelación con probabilidad,modelacion,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_03
+R01010,excluir,E5,,,,,,,,,,,,,lote_B_03
+R00497,excluir,E1,,,,,,,,,,,,,lote_B_03
+R02271,excluir,E9,,,,,,,,,,,,,lote_B_03
+R09303,excluir,E9,,,,,,,,,,,,,lote_B_04
+R08459,incluir,,media,evaluacion,resolución de problemas matemáticos escolares,ne,evaluativa,diagnostico,otro,ambos,generativa_llm,sistema,evaluacion_sistema,evaluación automatizada con ChatGPT,lote_B_04
+R10899,dudoso,D,universitario,ensenanza_aprendizaje,matemáticas universitarias de primer año,ne,didactica,na,practica_adaptativa,estudiante,ne,personas,cuasi,,lote_B_04
+R07872,incluir,,secundaria,ensenanza_aprendizaje,verificación en resolución de problemas (Pólya),varias,didactica,na,resolucion_problemas,docente,generativa_llm,sistema,evaluacion_sistema,,lote_B_04
+R06940,dudoso,D,primaria,ensenanza_aprendizaje,figuras espaciales; creatividad en resolución de problemas,geometria,didactica,na,gamificacion;visualizacion,estudiante,ne,personas,cuasi,,lote_B_04
+R06861,excluir,E5,,,,,,,,,,,,,lote_B_04
+R09071,excluir,E1,,,,,,,,,,,,,lote_B_04
+R05856,excluir,E6,,,,,,,,,,,,,lote_B_04
+R08329,excluir,E1,,,,,,,,,,,,,lote_B_04
+R07273,excluir,E4,,,,,,,,,,,,,lote_B_04
+R10141,excluir,E4,,,,,,,,,,,,,lote_B_04
+R05932,excluir,E4,,,,,,,,,,,,,lote_B_04
+R05565,excluir,E5,,,,,,,,,,,,,lote_B_04
+R03438,dudoso,D,media,ensenanza_aprendizaje,resolución de problemas matemáticos en ASSISTments,ne,didactica,na,tutoria_dialogo,estudiante,ne,personas,experimental,,lote_B_04
+R02068,excluir,E4,,,,,,,,,,,,,lote_B_04
+R02051,excluir,E6,,,,,,,,,,,,,lote_B_04
+R06262,excluir,E9,,,,,,,,,,,,,lote_B_04
+R00673,excluir,E9,,,,,,,,,,,,,lote_B_04
+R09637,excluir,E4,,,,,,,,,,,,,lote_B_04
+R03338,excluir,E6,,,,,,,,,,,,,lote_B_04
+R01539,excluir,E9,,,,,,,,,,,,,lote_B_04
+R00877,excluir,E4,,,,,,,,,,,,,lote_B_04
+R10447,excluir,E4,,,,,,,,,,,,,lote_B_04
+R07736,excluir,E4,,,,,,,,,,,,,lote_B_04
+R09119,incluir,,secundaria,ensenanza_aprendizaje,transformaciones geométricas y pensamiento computacional,geometria,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,diseno_evaluado,,lote_B_04
+R06776,incluir,,ne,ensenanza_aprendizaje;curriculo,enseñanza del triángulo de Sierpinski (fractales),geometria,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_04
+R08228,excluir,E4,,,,,,,,,,,,,lote_B_04
+R08261,dudoso,D_regla,media,curriculo;ensenanza_aprendizaje,descomposición matricial SVD y PCA para fundamentos de IA,algebra,didactica,na,resolucion_problemas,estudiante,ne,personas,cualitativo,,lote_B_04
+R11312,excluir,E5,,,,,,,,,,,,,lote_B_04
+R00966,incluir,,universitario,ensenanza_aprendizaje;formacion_docente,cálculo integral,calculo,didactica,na,otro,estudiante,generativa_llm,personas,cuasi,aula invertida con ChatGPT,lote_B_04
+R07720,excluir,E4,,,,,,,,,,,,,lote_B_04
+R07237,excluir,E5,,,,,,,,,,,,,lote_B_04
+R00962,excluir,E4,,,,,,,,,,,,,lote_B_04
+R06768,excluir,E4,,,,,,,,,,,,,lote_B_04
+R04438,incluir,,primaria,evaluacion,legibilidad de problemas verbales en ítems de evaluación,ne,evaluativa,generacion_items,ne,docente,generativa_llm,sistema,evaluacion_sistema,,lote_B_04
+R02153,incluir,,universitario,formacion_docente,noticing y preguntas docentes en matemáticas de primaria,ne,didactica,na,otro,docente,ne,personas,experimental,estudiante virtual con chatbot,lote_B_04
+R08149,excluir,E2,,,,,,,,,,,,,lote_B_04
+R06890,excluir,E4,,,,,,,,,,,,,lote_B_04
+R08349,excluir,E4,,,,,,,,,,,,,lote_B_04
+R06668,excluir,E4,,,,,,,,,,,,,lote_B_04
+R05140,excluir,E6,,,,,,,,,,,,,lote_B_04
+R08916,excluir,E1,,,,,,,,,,,,,lote_B_04
+R02079,excluir,E5,,,,,,,,,,,,,lote_B_04
+R10468,dudoso,D,media,ensenanza_aprendizaje,comprensión conceptual y resolución de problemas,ne,didactica,na,practica_adaptativa,estudiante,ne,personas,cuasi,,lote_B_04
+R04860,excluir,E1,,,,,,,,,,,,,lote_B_04
+R06041,excluir,E7,,,,,,,,,,,,,lote_B_04
+R01219,excluir,E9,,,,,,,,,,,,,lote_B_04
+R05598,excluir,E4,,,,,,,,,,,,,lote_B_04
+R01511,excluir,E4,,,,,,,,,,,,,lote_B_04
+R00352,incluir,,universitario,formacion_docente,planeación de lecciones y evaluación crítica de sugerencias de IA,ne,didactica,na,planeacion_docente,docente,ne,personas,cualitativo,,lote_B_04
+R01081,excluir,E4,,,,,,,,,,,,,lote_B_04
+R09099,excluir,E4,,,,,,,,,,,,,lote_B_04
+R02409,excluir,E4,,,,,,,,,,,,,lote_B_04
+R00183,incluir,,primaria,ensenanza_aprendizaje,matemáticas de segundo grado,ne,didactica,na,practica_adaptativa,estudiante,tutor_inteligente,personas,experimental,,lote_B_04
+R06899,excluir,E4,,,,,,,,,,,,,lote_B_04
+R02129,incluir,,primaria,ensenanza_aprendizaje;dificultades_errores,ansiedad matemática en primaria,ne,didactica,na,ne,estudiante,generativa_llm,personas,mixto,,lote_B_04
+R00185,dudoso,D,ne,ensenanza_aprendizaje,ecuaciones cuadráticas,algebra,didactica,na,colaborativo,estudiante,ne,personas,ne,,lote_B_04
+R00106,incluir,,secundaria,evaluacion,calificación de preguntas abiertas de matemáticas,ne,evaluativa,calificacion,ne,docente,nlp_evaluacion,sistema,evaluacion_sistema,,lote_B_04
+R02005,incluir,,universitario;posgrado,formacion_docente;ensenanza_aprendizaje,planes de clase 5E con historias matemáticas,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_04
+R06792,excluir,E5,,,,,,,,,,,,,lote_B_04
+R05043,excluir,E4,,,,,,,,,,,,,lote_B_04
+R06625,excluir,E9,,,,,,,,,,,,,lote_B_04
+R09596,excluir,E4,,,,,,,,,,,,,lote_B_04
+R09425,excluir,E4,,,,,,,,,,,,,lote_B_04
+R09705,excluir,E7,,,,,,,,,,,,,lote_B_04
+R06140,excluir,E4,,,,,,,,,,,,,lote_B_04
+R00400,excluir,E9,,,,,,,,,,,,,lote_B_04
+R07401,incluir,,ne,curriculo,medio de aprendizaje de matemáticas con valores islámicos,ne,didactica,na,ne,estudiante,ne,personas,diseno_evaluado,,lote_B_04
+R05647,excluir,E4,,,,,,,,,,,,,lote_B_04
+R00929,excluir,E5,,,,,,,,,,,,,lote_B_04
+R00521,excluir,E4,,,,,,,,,,,,,lote_B_04
+R00117,excluir,E9,,,,,,,,,,,,,lote_B_04
+R00485,incluir,,secundaria,ensenanza_aprendizaje,fracciones,numeros,didactica,na,practica_adaptativa,estudiante,tutor_inteligente;generativa_llm;adaptativo,personas,cuasi,,lote_B_04
+R00072,excluir,E4,,,,,,,,,,,,,lote_B_04
+R01213,incluir,,universitario,formacion_docente;evaluacion,modelación matemática y diseño de tareas,modelacion,evaluativa,retroalimentacion,otro,docente,generativa_llm,personas,mixto,retroalimentación de IA y de pares,lote_B_04
+R02386,excluir,E4,,,,,,,,,,,,,lote_B_04
+R04760,excluir,E4,,,,,,,,,,,,,lote_B_04
+R00086,excluir,E9,,,,,,,,,,,,,lote_B_04
+R07399,excluir,E1,,,,,,,,,,,,,lote_B_04
+R04138,excluir,E1,,,,,,,,,,,,,lote_B_04
+R08472,excluir,E4,,,,,,,,,,,,,lote_B_04
+R08052,excluir,E9,,,,,,,,,,,,,lote_B_04
+R09234,excluir,E4,,,,,,,,,,,,,lote_B_04
+R08588,excluir,E9,,,,,,,,,,,,,lote_B_04
+R03087,dudoso,D,secundaria,ensenanza_aprendizaje,pensamiento crítico y razonamiento lógico,ne,didactica,na,practica_adaptativa,estudiante,ne,personas,mixto,,lote_B_04
+R07220,excluir,E4,,,,,,,,,,,,,lote_B_04
+R04466,excluir,E4,,,,,,,,,,,,,lote_B_04
+R09554,incluir,,secundaria,ensenanza_aprendizaje,andamiaje de la modelación matemática,modelacion,didactica,na,tutoria_dialogo,estudiante,generativa_llm,sistema,evaluacion_sistema,,lote_B_04
+R11419,excluir,E3,,,,,,,,,,,,,lote_B_04
+R09211,incluir,,primaria,ensenanza_aprendizaje,rendimiento y cálculo básico en cuarto grado,numeros,didactica,na,practica_adaptativa,estudiante,ne,personas,cuasi,,lote_B_04
+R09629,excluir,E4,,,,,,,,,,,,,lote_B_04
+R10491,excluir,E4,,,,,,,,,,,,,lote_B_04
+R07409,excluir,E4,,,,,,,,,,,,,lote_B_04
+R09666,excluir,E9,,,,,,,,,,,,,lote_B_04
+R09817,excluir,E3,,,,,,,,,,,,,lote_B_04
+R08125,excluir,E1,,,,,,,,,,,,,lote_B_04
+R02270,excluir,E9,,,,,,,,,,,,,lote_B_04
+R10455,excluir,E4,,,,,,,,,,,,,lote_B_04
+R08015,excluir,E9,,,,,,,,,,,,,lote_B_04
+R05961,excluir,E7,,,,,,,,,,,,,lote_B_04
+R07383,excluir,E1,,,,,,,,,,,,,lote_B_04
+R00900,excluir,E4,,,,,,,,,,,,,lote_B_04
+R04464,excluir,E4,,,,,,,,,,,,,lote_B_04
+R06923,excluir,E9,,,,,,,,,,,,,lote_B_04
+R11050,excluir,E4,,,,,,,,,,,,,lote_B_04
+R06839,incluir,,universitario,ensenanza_aprendizaje,conceptos de cálculo con ChatGPT,calculo,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,cualitativo,,lote_B_04
+R06050,excluir,E4,,,,,,,,,,,,,lote_B_04
+R00694,incluir,,universitario,ensenanza_aprendizaje,creatividad matemática en tarea de resolución de problemas,ne,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,cuasi,,lote_B_04
+R08952,incluir,,universitario,ensenanza_aprendizaje,conceptos matemáticos en cultura local (etnomatemática),varias,didactica,na,proyectos_indagacion,estudiante,otro;generativa_llm,personas,cualitativo,visión por computador,lote_B_04
+R01272,dudoso,D,universitario,ensenanza_aprendizaje,razonamiento lógico en cálculo; calidad de prompts,calculo,didactica,na,ne,estudiante,generativa_llm,personas,ne,,lote_B_04
+R08664,excluir,E9,,,,,,,,,,,,,lote_B_04
+R06931,excluir,E9,,,,,,,,,,,,,lote_B_04
+R09501,excluir,E4,,,,,,,,,,,,,lote_B_04
+R00170,incluir,,ne,ensenanza_aprendizaje,ne,ne,didactica,na,practica_adaptativa,estudiante,adaptativo,sistema,evaluacion_sistema,,lote_B_04
+R09290,excluir,E4,,,,,,,,,,,,,lote_B_04
+R01078,incluir,,posgrado,formacion_docente;ensenanza_aprendizaje,tareas de indagación en geometría de primaria,geometria,didactica,na,planeacion_docente,docente,generativa_llm,personas,mixto,,lote_B_04
+R10839,incluir,,ne,ensenanza_aprendizaje,ne,ne,didactica,na,ne,estudiante,ne,personas,cuasi,,lote_B_04
+R08238,incluir,,universitario,ensenanza_aprendizaje,gráfica de funciones racionales,algebra,didactica,na,visualizacion;tutoria_dialogo,estudiante,generativa_llm,personas,cuasi,,lote_B_04
+R07272,excluir,E3,,,,,,,,,,,,,lote_B_04
+R04218,excluir,E1,,,,,,,,,,,,,lote_B_04
+R10024,excluir,E4,,,,,,,,,,,,,lote_B_04
+R09260,excluir,E3,,,,,,,,,,,,,lote_B_04
+R11041,excluir,E4,,,,,,,,,,,,,lote_B_04
+R05727,excluir,E4,,,,,,,,,,,,,lote_B_04
+R06865,excluir,E9,,,,,,,,,,,,,lote_B_04
+R08239,incluir,,primaria,ensenanza_aprendizaje,resolución de problemas matemáticos,ne,didactica,na,ne,estudiante,ne,personas,cuasi,,lote_B_05
+R08820,incluir,,secundaria,ensenanza_aprendizaje,razonamiento matemático,ne,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,cuasi,,lote_B_05
+R07185,excluir,E4,,,,,,,,,,,,,lote_B_05
+R10184,incluir,,primaria,ensenanza_aprendizaje,pensamiento lógico matemático,ne,didactica,na,ne,estudiante,ne,personas,cuasi,,lote_B_05
+R04004,excluir,E9,,,,,,,,,,,,,lote_B_05
+R00125,dudoso,D_regla,secundaria,ensenanza_aprendizaje;dificultades_errores,fracciones,numeros,didactica,na,practica_adaptativa;visualizacion,estudiante,adaptativo,personas,cuasi,,lote_B_05
+R09116,excluir,E4,,,,,,,,,,,,,lote_B_05
+R08963,incluir,,primaria,ensenanza_aprendizaje,fracciones y pensamiento crítico,numeros,didactica,na,proyectos_indagacion,estudiante,ne,personas,diseno_evaluado,,lote_B_05
+R00880,excluir,E9,,,,,,,,,,,,,lote_B_05
+R05142,dudoso,D,universitario,ensenanza_aprendizaje,matemáticas básicas remediales,ne,didactica,na,practica_adaptativa,estudiante,adaptativo,personas,mixto,,lote_B_05
+R09922,excluir,E4,,,,,,,,,,,,,lote_B_05
+R00973,excluir,E9,,,,,,,,,,,,,lote_B_05
+R02147,incluir,,primaria,ensenanza_aprendizaje,lecciones de matemáticas motivacionales,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,mixto,,lote_B_05
+R07400,excluir,E1,,,,,,,,,,,,,lote_B_05
+R07330,incluir,,media,ensenanza_aprendizaje,ecuaciones y funciones cuadráticas,algebra,didactica,na,practica_adaptativa,estudiante,adaptativo,sistema,evaluacion_sistema,,lote_B_05
+R00564,excluir,E9,,,,,,,,,,,,,lote_B_05
+R05596,excluir,E4,,,,,,,,,,,,,lote_B_05
+R07859,dudoso,D,ne,ensenanza_aprendizaje,matemáticas en estudiantes en riesgo,ne,didactica,na,practica_adaptativa,estudiante,adaptativo,personas,cuasi,,lote_B_05
+R07036,excluir,E4,,,,,,,,,,,,,lote_B_05
+R07910,excluir,E9,,,,,,,,,,,,,lote_B_05
+R08401,excluir,E1,,,,,,,,,,,,,lote_B_05
+R06787,incluir,,ne,ensenanza_aprendizaje,resolución de problemas del currículo vietnamita,ne,didactica,na,tutoria_dialogo,estudiante,generativa_llm,sistema,evaluacion_sistema,,lote_B_05
+R06801,incluir,,universitario,ensenanza_aprendizaje,matemáticas universitarias con ChatGPT,ne,didactica,na,ne,estudiante,generativa_llm,personas,cuasi,,lote_B_05
+R10500,excluir,E4,,,,,,,,,,,,,lote_B_05
+R07145,incluir,,ne,ensenanza_aprendizaje,formulación de problemas matemáticos,varias,didactica,na,planeacion_docente,docente,generativa_llm,sistema,evaluacion_sistema,,lote_B_05
+R08240,incluir,,ne,ensenanza_aprendizaje,resolución colaborativa de problemas,ne,didactica,na,colaborativo,estudiante,generativa_llm,personas,cualitativo,,lote_B_05
+R05898,excluir,E4,,,,,,,,,,,,,lote_B_05
+R05744,excluir,E6,,,,,,,,,,,,,lote_B_05
+R09300,excluir,E4,,,,,,,,,,,,,lote_B_05
+R09842,incluir,,varios,ensenanza_aprendizaje,destrezas matemáticas con retroalimentación personalizada,ne,didactica,na,ne,estudiante,ne,personas,cuasi,,lote_B_05
+R10551,excluir,E4,,,,,,,,,,,,,lote_B_05
+R05612,excluir,E4,,,,,,,,,,,,,lote_B_05
+R00053,excluir,E9,,,,,,,,,,,,,lote_B_05
+R01250,excluir,E6,,,,,,,,,,,,,lote_B_05
+R02924,excluir,E9,,,,,,,,,,,,,lote_B_05
+R03961,incluir,,ne,ensenanza_aprendizaje,ecuación cuadrática resuelta por ChatGPT,algebra,didactica,na,resolucion_problemas,estudiante,generativa_llm,sistema,evaluacion_sistema,,lote_B_05
+R09947,excluir,E4,,,,,,,,,,,,,lote_B_05
+R07772,excluir,E9,,,,,,,,,,,,,lote_B_05
+R02915,excluir,E2,,,,,,,,,,,,,lote_B_05
+R04106,excluir,E6,,,,,,,,,,,,,lote_B_05
+R08280,incluir,,secundaria,ensenanza_aprendizaje,álgebra,algebra,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,diseno_evaluado,,lote_B_05
+R07892,excluir,E4,,,,,,,,,,,,,lote_B_05
+R02169,excluir,E4,,,,,,,,,,,,,lote_B_05
+R07377,excluir,E1,,,,,,,,,,,,,lote_B_05
+R10450,excluir,E4,,,,,,,,,,,,,lote_B_05
+R09496,excluir,E4,,,,,,,,,,,,,lote_B_05
+R04378,excluir,E6,,,,,,,,,,,,,lote_B_05
+R05175,excluir,E6,,,,,,,,,,,,,lote_B_05
+R07436,incluir,,universitario,formacion_docente;ensenanza_aprendizaje,multiplicación de fracciones adaptada a multilingües,numeros,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_05
+R00774,excluir,E9,,,,,,,,,,,,,lote_B_05
+R08491,excluir,E4,,,,,,,,,,,,,lote_B_05
+R10588,incluir,,ne,ensenanza_aprendizaje,consultas matemáticas tras usar ChatGPT,ne,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,cualitativo,,lote_B_05
+R00848,incluir,,universitario,ensenanza_aprendizaje;formacion_docente,razonamiento matemático,ne,didactica,na,practica_adaptativa;gamificacion,estudiante,adaptativo,personas,encuesta,,lote_B_05
+R05952,excluir,E5,,,,,,,,,,,,,lote_B_05
+R07288,incluir,,secundaria,ensenanza_aprendizaje,razonamiento proporcional en etiquetas nutricionales,numeros,didactica,na,tutoria_dialogo,estudiante,tutor_inteligente,personas,diseno_evaluado,,lote_B_05
+R06941,excluir,E5,,,,,,,,,,,,,lote_B_05
+R08487,excluir,E6,,,,,,,,,,,,,lote_B_05
+R09266,excluir,E4,,,,,,,,,,,,,lote_B_05
+R08291,excluir,E5,,,,,,,,,,,,,lote_B_05
+R08832,excluir,E9,,,,,,,,,,,,,lote_B_05
+R08421,excluir,E4,,,,,,,,,,,,,lote_B_05
+R00674,incluir,,secundaria,ensenanza_aprendizaje,sistemas de ecuaciones lineales con dos variables,algebra,didactica,na,tutoria_dialogo;resolucion_problemas,estudiante,generativa_llm,personas,cuasi,,lote_B_05
+R07065,excluir,E4,,,,,,,,,,,,,lote_B_05
+R04481,excluir,E6,,,,,,,,,,,,,lote_B_05
+R03465,excluir,E9,,,,,,,,,,,,,lote_B_05
+R02247,excluir,E9,,,,,,,,,,,,,lote_B_05
+R10262,excluir,E4,,,,,,,,,,,,,lote_B_05
+R10577,incluir,,media,ensenanza_aprendizaje,resolución de problemas con asistente de IA,ne,didactica,na,resolucion_problemas,ambos,ne,personas,cualitativo,,lote_B_05
+R08564,excluir,E1,,,,,,,,,,,,,lote_B_05
+R07918,excluir,E4,,,,,,,,,,,,,lote_B_05
+R08745,excluir,E9,,,,,,,,,,,,,lote_B_05
+R07219,incluir,,primaria,ensenanza_aprendizaje,problemas de alfabetización matemática generados,ne,didactica,na,planeacion_docente,docente,generativa_llm,sistema,evaluacion_sistema,,lote_B_05
+R08170,incluir,,universitario,ensenanza_aprendizaje,cálculo diferencial,calculo,didactica,na,tutoria_dialogo,estudiante,ne,personas,diseno_evaluado,,lote_B_05
+R11122,excluir,E1,,,,,,,,,,,,,lote_B_05
+R10591,incluir,,secundaria,ensenanza_aprendizaje,sistemas de ecuaciones y funciones,algebra,didactica,na,resolucion_problemas,estudiante,ne,personas,cuasi,,lote_B_05
+R06752,excluir,E4,,,,,,,,,,,,,lote_B_05
+R00176,excluir,E6,,,,,,,,,,,,,lote_B_05
+R06072,excluir,E1,,,,,,,,,,,,,lote_B_05
+R07858,incluir,,universitario,ensenanza_aprendizaje,cálculo introductorio con tutor chatbot,calculo,didactica,na,tutoria_dialogo,estudiante,ne,personas,encuesta,,lote_B_05
+R02368,dudoso,D,universitario,ensenanza_aprendizaje,uso de LLM en matemáticas universitarias,ne,didactica,na,ne,ambos,generativa_llm,personas,mixto,,lote_B_05
+R03935,excluir,E9,,,,,,,,,,,,,lote_B_05
+R10779,excluir,E1,,,,,,,,,,,,,lote_B_05
+R08850,excluir,E4,,,,,,,,,,,,,lote_B_05
+R07701,excluir,E4,,,,,,,,,,,,,lote_B_05
+R10473,excluir,E1,,,,,,,,,,,,,lote_B_05
+R10122,excluir,E4,,,,,,,,,,,,,lote_B_05
+R09291,excluir,E4,,,,,,,,,,,,,lote_B_05
+R06896,incluir,,ne,dificultades_errores;evaluacion,errores conceptuales en fracciones y probabilidad,varias,evaluativa,diagnostico,ne,docente,generativa_llm,sistema,evaluacion_sistema,,lote_B_05
+R10161,incluir,,secundaria,evaluacion,generación de ítems de evaluación paramétricos,ne,evaluativa,generacion_items,planeacion_docente,docente,generativa_llm,sistema,diseno_evaluado,,lote_B_05
+R01689,dudoso,D_regla,media,ensenanza_aprendizaje,problemas del examen nacional de 10.º grado,ne,didactica,na,resolucion_problemas,estudiante,generativa_llm,sistema,evaluacion_sistema,,lote_B_05
+R10027,dudoso,D_regla,secundaria,ensenanza_aprendizaje,conceptos matemáticos enseñados al agente,ne,ambas,diagnostico,tutoria_dialogo,estudiante,generativa_llm;nlp_evaluacion,personas,mixto,,lote_B_05
+R07416,excluir,E1,,,,,,,,,,,,,lote_B_05
+R03081,incluir,,universitario,formacion_docente,enseñanza receptiva en matemáticas elementales,ne,didactica,na,otro,docente,ne,personas,mixto,estudiante virtual para práctica docente,lote_B_05
+R06209,excluir,E4,,,,,,,,,,,,,lote_B_05
+R07624,excluir,E9,,,,,,,,,,,,,lote_B_05
+R10280,excluir,E4,,,,,,,,,,,,,lote_B_05
+R02252,incluir,,universitario,ensenanza_aprendizaje,resolución de problemas matemáticos,ne,didactica,na,tutoria_dialogo;resolucion_problemas,estudiante,generativa_llm,personas,mixto,,lote_B_05
+R10508,excluir,E3,,,,,,,,,,,,,lote_B_05
+R07904,excluir,E4,,,,,,,,,,,,,lote_B_05
+R07271,excluir,E4,,,,,,,,,,,,,lote_B_05
+R08066,excluir,E9,,,,,,,,,,,,,lote_B_05
+R03909,excluir,E9,,,,,,,,,,,,,lote_B_05
+R06883,excluir,E4,,,,,,,,,,,,,lote_B_05
+R10636,excluir,E1,,,,,,,,,,,,,lote_B_05
+R07765,incluir,,ne,ensenanza_aprendizaje,resolución de problemas con asistencia de varios LLM,ne,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,experimental,,lote_B_05
+R03799,excluir,E6,,,,,,,,,,,,,lote_B_05
+R10581,excluir,E9,,,,,,,,,,,,,lote_B_05
+R01875,dudoso,D,primaria,ensenanza_aprendizaje,problemas de matemáticas con retroalimentación inmediata,ne,didactica,na,practica_adaptativa,estudiante,adaptativo,personas,mixto,,lote_B_05
+R03092,excluir,E4,,,,,,,,,,,,,lote_B_05
+R07955,incluir,,varios,ensenanza_aprendizaje,ne,ne,didactica,na,practica_adaptativa,estudiante,tutor_inteligente,personas,cualitativo,,lote_B_06
+R00570,incluir,,media,ensenanza_aprendizaje,geometría en grado 12,geometria,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_06
+R07405,incluir,,universitario,ensenanza_aprendizaje,representaciones de conceptos de cálculo,calculo,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,cualitativo,,lote_B_06
+R06064,excluir,E9,,,,,,,,,,,,,lote_B_06
+R10751,excluir,E9,,,,,,,,,,,,,lote_B_06
+R08404,excluir,E9,,,,,,,,,,,,,lote_B_06
+R09962,incluir,,universitario,ensenanza_aprendizaje,tareas de cursos de educación matemática,ne,didactica,na,otro,estudiante,generativa_llm,personas,cualitativo,ChatGPT como apoyo en tareas,lote_B_06
+R10619,excluir,E9,,,,,,,,,,,,,lote_B_06
+R00410,incluir,,posgrado,formacion_docente,razonamiento proporcional y creatividad matemática,numeros,didactica,na,tutoria_dialogo,docente,generativa_llm,personas,cualitativo,,lote_B_06
+R07493,incluir,,universitario,ensenanza_aprendizaje,problemas verbales con sistemas de ecuaciones lineales,algebra,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,mixto,,lote_B_06
+R00957,incluir,,posgrado,formacion_docente;ensenanza_aprendizaje,productos de geometría dinámica y computacional,geometria,didactica,na,proyectos_indagacion,estudiante,generativa_llm,personas,cualitativo,,lote_B_06
+R08257,incluir,,secundaria,ensenanza_aprendizaje,modelación matemática,modelacion,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,mixto,,lote_B_06
+R08235,incluir,,secundaria,ensenanza_aprendizaje,práctica de modelación matemática,modelacion,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,mixto,,lote_B_06
+R00864,incluir,,universitario,formacion_docente,ne,ne,didactica,na,tutoria_dialogo,estudiante,generativa_llm;tutor_inteligente,personas,cualitativo,,lote_B_06
+R02289,incluir,,universitario,ensenanza_aprendizaje,álgebra universitaria,algebra,didactica,na,otro,estudiante,generativa_llm,personas,encuesta,ChatGPT como apoyo; ansiedad y confianza,lote_B_06
+R11274,excluir,E9,,,,,,,,,,,,,lote_B_06
+R07835,incluir,,universitario,ensenanza_aprendizaje,transformaciones geométricas,geometria,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,cualitativo,,lote_B_06
+R07899,excluir,E9,,,,,,,,,,,,,lote_B_06
+R08613,incluir,,universitario,ensenanza_aprendizaje,ejercicios de estadística introductoria,estadistica_probabilidad,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,mixto,,lote_B_06
+R07486,incluir,,universitario,formacion_docente,ne,ne,didactica,na,proyectos_indagacion,estudiante,ne,personas,diseno_evaluado,,lote_B_06
+R01373,incluir,,primaria,ensenanza_aprendizaje,escritura creativa matemática,ne,didactica,na,otro,estudiante,generativa_llm,personas,cualitativo,escritura creativa con generación de historias,lote_B_06
+R09933,incluir,,media,ensenanza_aprendizaje,sucesiones y series,algebra,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,mixto,,lote_B_06
+R00068,incluir,,secundaria,ensenanza_aprendizaje,ne,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,mixto,,lote_B_06
+R09815,incluir,,primaria,ensenanza_aprendizaje,mediación de conceptos matemáticos con cómic,ne,didactica,na,otro,docente,generativa_llm,personas,cualitativo,cómic multimodal creado con IA,lote_B_06
+R05549,excluir,E9,,,,,,,,,,,,,lote_B_06
+R08444,excluir,E9,,,,,,,,,,,,,lote_B_06
+R11157,incluir,,ne,ensenanza_aprendizaje,ne,ne,didactica,na,ne,estudiante,ne,personas,mixto,,lote_B_06
+R00366,excluir,E9,,,,,,,,,,,,,lote_B_06
+R11262,excluir,E9,,,,,,,,,,,,,lote_B_06
+R07870,excluir,E9,,,,,,,,,,,,,lote_B_06
+R05671,incluir,,universitario,formacion_docente,formulación de problemas matemáticos,ne,didactica,na,resolucion_problemas,docente,generativa_llm,personas,mixto,,lote_B_06
+R08417,incluir,,secundaria,ensenanza_aprendizaje;dificultades_errores,potencias y áreas de cuadrados,numeros,didactica,na,otro,estudiante,generativa_llm,personas,cualitativo,explicaciones escritas generadas por ChatGPT,lote_B_06
+R07732,incluir,,universitario,formacion_docente,enseñanza de matemáticas en museos,ne,didactica,na,tutoria_dialogo,docente,generativa_llm,personas,cualitativo,,lote_B_06
+R00226,incluir,,universitario,formacion_docente,diferenciación de la instrucción matemática,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_06
+R00838,incluir,,universitario,formacion_docente,ne,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,mixto,,lote_B_06
+R00475,excluir,E9,,,,,,,,,,,,,lote_B_06
+R00426,incluir,,secundaria,ensenanza_aprendizaje,ne,ne,didactica,na,tutoria_dialogo,ambos,tutor_inteligente;generativa_llm,personas,diseno_evaluado,,lote_B_06
+R00003,incluir,,posgrado,formacion_docente;ensenanza_aprendizaje,problemas de modelación matemática,modelacion,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,mixto,,lote_B_06
+R08295,excluir,E9,,,,,,,,,,,,,lote_B_06
+R01746,incluir,,universitario,ensenanza_aprendizaje,cálculo multivariable,calculo,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,encuesta,,lote_B_06
+R07734,incluir,,universitario,ensenanza_aprendizaje,comunicación matemática en álgebra abstracta,algebra,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,cualitativo,,lote_B_06
+R07748,excluir,E9,,,,,,,,,,,,,lote_B_06
+R00346,excluir,E9,,,,,,,,,,,,,lote_B_06
+R01248,incluir,,secundaria,ensenanza_aprendizaje,ne,ne,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,cualitativo,,lote_B_06
+R00098,incluir,,primaria,ensenanza_aprendizaje,ne,ne,didactica,na,gamificacion;practica_adaptativa,estudiante,tutor_inteligente,personas,cuasi,,lote_B_06
+R08216,excluir,E9,,,,,,,,,,,,,lote_B_06
+R05708,excluir,E4,,,,,,,,,,,,,lote_B_06
+R06916,incluir,,posgrado,formacion_docente,diseño de aprendizaje adaptativo con IA,ne,didactica,na,planeacion_docente,docente,adaptativo,personas,diseno_evaluado,,lote_B_06
+R07737,excluir,E9,,,,,,,,,,,,,lote_B_06
+R08287,incluir,,ne,ensenanza_aprendizaje,módulos interactivos de matemáticas,ne,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,mixto,,lote_B_06
+R01068,incluir,,universitario,ensenanza_aprendizaje,resolución de problemas matemáticos,ne,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,cualitativo,,lote_B_06
+R05800,incluir,,universitario,ensenanza_aprendizaje,resolución de problemas matemáticos,ne,didactica,na,resolucion_problemas,estudiante,ne,personas,cualitativo,,lote_B_06
+R01515,incluir,,universitario,formacion_docente,ne,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_06
+R01600,incluir,,universitario,formacion_docente,planeación de clases de álgebra,algebra,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_06
+R10553,excluir,E9,,,,,,,,,,,,,lote_B_06
+R07939,excluir,E9,,,,,,,,,,,,,lote_B_06
+R08028,incluir,,universitario,ensenanza_aprendizaje,tareas de álgebra lineal,algebra,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,cualitativo,,lote_B_06
+R05710,excluir,E2,,,,,,,,,,,,,lote_B_06
+R00075,incluir,,varios,ensenanza_aprendizaje,ne,ne,didactica,na,otro,ambos,generativa_llm,personas,cualitativo,andamiaje con mediación docente,lote_B_06
+R08146,incluir,,secundaria,ensenanza_aprendizaje,resolución de problemas,ne,didactica,na,resolucion_problemas;tutoria_dialogo,estudiante,generativa_llm,personas,cuasi,,lote_B_06
+R02075,incluir,,universitario,formacion_docente,planeación de clases de matemáticas,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_06
+R01257,incluir,,universitario,ensenanza_aprendizaje,límites épsilon-delta y cálculo,calculo,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,cuasi,,lote_B_06
+R06791,excluir,E9,,,,,,,,,,,,,lote_B_06
+R08145,incluir,,universitario,formacion_docente;ensenanza_aprendizaje,modelación matemática,modelacion,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,cualitativo,,lote_B_06
+R08398,incluir,,primaria,ensenanza_aprendizaje,aprendizaje por proyectos con etnomatemática,ne,didactica,na,proyectos_indagacion,docente,ne,personas,cualitativo,,lote_B_06
+R06843,dudoso,D,universitario,formacion_docente,ne,ne,didactica,na,practica_adaptativa,docente,adaptativo,personas,diseno_evaluado,,lote_B_06
+R08177,incluir,,ne,ensenanza_aprendizaje,ne,ne,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,encuesta,,lote_B_06
+R10323,excluir,E4,,,,,,,,,,,,,lote_B_06
+R00905,excluir,E9,,,,,,,,,,,,,lote_B_06
+R03020,incluir,,primaria,ensenanza_aprendizaje,tabla del dos y longitud de regletas,numeros,didactica,na,visualizacion,estudiante,otro,personas,cualitativo,reconocimiento de objetos por visión,lote_B_06
+R08115,incluir,,secundaria,ensenanza_aprendizaje,ne,ne,didactica,na,proyectos_indagacion,estudiante,generativa_llm,personas,mixto,,lote_B_06
+R02561,excluir,E9,,,,,,,,,,,,,lote_B_06
+R00214,incluir,,media,ensenanza_aprendizaje,modelación matemática,modelacion,didactica,na,resolucion_problemas;tutoria_dialogo,estudiante,generativa_llm,personas,cualitativo,,lote_B_06
+R08356,incluir,,media,ensenanza_aprendizaje,ne,ne,didactica,na,tutoria_dialogo,estudiante,ne,personas,mixto,,lote_B_06
+R08062,excluir,E9,,,,,,,,,,,,,lote_B_06
+R05551,incluir,,ne,ensenanza_aprendizaje;curriculo,multiplicación de fracciones con modelo de área,numeros,didactica,na,planeacion_docente,docente,generativa_llm,sistema,evaluacion_sistema,,lote_B_06
+R08307,excluir,E9,,,,,,,,,,,,,lote_B_06
+R08432,excluir,E1,,,,,,,,,,,,,lote_B_06
+R08000,incluir,,media,ensenanza_aprendizaje,ne,ne,didactica,na,ne,estudiante,generativa_llm,personas,cualitativo,,lote_B_06
+R01898,incluir,,media,ensenanza_aprendizaje,ne,ne,didactica,na,proyectos_indagacion,estudiante,generativa_llm,personas,diseno_evaluado,,lote_B_06
+R06825,incluir,,universitario,ensenanza_aprendizaje,imágenes conceptuales de conceptos matemáticos,ne,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,cualitativo,,lote_B_06
+R00142,incluir,,universitario,formacion_docente,diseño de lecciones con IA,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_06
+R08354,excluir,E9,,,,,,,,,,,,,lote_B_06
+R07769,excluir,E9,,,,,,,,,,,,,lote_B_06
+R09070,incluir,,secundaria,ensenanza_aprendizaje;dificultades_errores,operaciones básicas y resolución de problemas,numeros,didactica,na,practica_adaptativa,estudiante,ne,personas,mixto,,lote_B_06
+R08754,incluir,,universitario,formacion_docente,análisis de trabajo estudiantil en tareas de alta demanda cognitiva,ne,evaluativa,diagnostico;retroalimentacion,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_06
+R07019,incluir,,varios,ensenanza_aprendizaje,problemas de examen y explicaciones de definiciones,varias,didactica,na,ne,estudiante,generativa_llm,personas,mixto,,lote_B_06
+R01810,incluir,,universitario,ensenanza_aprendizaje,pensamiento estadístico y gráficos,estadistica_probabilidad,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,cualitativo,,lote_B_06
+R08445,excluir,E9,,,,,,,,,,,,,lote_B_06
+R01309,incluir,,universitario,formacion_docente,formulación de problemas de modelación y ecuaciones,algebra,didactica,na,resolucion_problemas,docente,generativa_llm,personas,cualitativo,,lote_B_06
+R09355,excluir,E9,,,,,,,,,,,,,lote_B_06
+R08061,incluir,,media,ensenanza_aprendizaje,resolución de problemas y metacognición,ne,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,cualitativo,,lote_B_06
+R00620,incluir,,universitario,formacion_docente;ensenanza_aprendizaje,fracciones; funciones algebraicas y trigonométricas; geometría,varias,didactica,na,visualizacion,estudiante,generativa_llm,personas,cualitativo,,lote_B_06
+R07245,excluir,E4,,,,,,,,,,,,,lote_B_06
+R07879,incluir,,universitario,formacion_docente,formulación de problemas,ne,didactica,na,resolucion_problemas,docente,generativa_llm,personas,diseno_evaluado,,lote_B_06
+R00051,excluir,E9,,,,,,,,,,,,,lote_B_06
+R09650,incluir,,universitario,ensenanza_aprendizaje;curriculo,planes de clase de temas matemáticos,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_06
+R07449,excluir,E9,,,,,,,,,,,,,lote_B_06
+R02627,excluir,E9,,,,,,,,,,,,,lote_B_06
+R07940,incluir,,universitario,formacion_docente,elaboración de tareas matemáticas,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,mixto,,lote_B_06
+R06977,incluir,,universitario,formacion_docente,preparación de materiales de clase,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_06
+R01852,incluir,,universitario,formacion_docente,razonamiento proporcional y concepciones erróneas,numeros,didactica,na,otro,docente,generativa_llm,personas,cualitativo,simulación de estudiante con IA,lote_B_06
+R09723,incluir,,media,ensenanza_aprendizaje,resolución de problemas y pensamiento creativo,ne,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,cualitativo,,lote_B_06
+R04186,excluir,E9,,,,,,,,,,,,,lote_B_06
+R02241,incluir,,universitario,formacion_docente,planes de clase 5E,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_06
+R06799,excluir,E9,,,,,,,,,,,,,lote_B_06
+R08895,excluir,E9,,,,,,,,,,,,,lote_B_06
+R08363,incluir,,universitario,ensenanza_aprendizaje,factorización algebraica,algebra,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,diseno_evaluado,,lote_B_06
+R00496,incluir,,universitario,formacion_docente,actividades de aprendizaje al aire libre,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_06
+R01023,incluir,,secundaria,ensenanza_aprendizaje,problemas personalizados según intereses,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,mixto,,lote_B_06
+R02058,excluir,E9,,,,,,,,,,,,,lote_B_06
+R07478,incluir,,universitario,ensenanza_aprendizaje,demostración por inducción matemática,discretas_logica,didactica,na,resolucion_problemas,estudiante,ne,personas,cualitativo,,lote_B_06
+R07313,incluir,,universitario,ensenanza_aprendizaje,estadística teórica,estadistica_probabilidad,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,mixto,,lote_B_06
+R08418,incluir,,media,ensenanza_aprendizaje,ne,ne,didactica,na,tutoria_dialogo,estudiante,ne,personas,diseno_evaluado,,lote_B_06
+R00881,incluir,,universitario,formacion_docente;dificultades_errores,problemas verbales y errores de estudiantes,ne,didactica,na,otro,docente,generativa_llm,personas,cualitativo,ChatGPT simula errores de aprendices,lote_B_06
+R07187,dudoso,D_regla,universitario,ensenanza_aprendizaje,ne,ne,didactica,na,practica_adaptativa,ambos,ne,personas,mixto,,lote_B_06
+R10422,excluir,E9,,,,,,,,,,,,,lote_B_06
+R00378,incluir,,secundaria,ensenanza_aprendizaje;curriculo,variación directa y modelación,modelacion,didactica,na,planeacion_docente,ambos,generativa_llm,personas,mixto,,lote_B_06
+R00558,excluir,E9,,,,,,,,,,,,,lote_B_06
+R03867,excluir,E9,,,,,,,,,,,,,lote_B_06
+R07332,incluir,,secundaria,ensenanza_aprendizaje,ne,ne,didactica,na,otro,estudiante,generativa_llm,personas,encuesta,rotación por estaciones con IA,lote_B_06
+R07432,excluir,E1,,,,,,,,,,,,,lote_B_06
+R00331,excluir,E9,,,,,,,,,,,,,lote_B_06
+R05900,incluir,,universitario,ensenanza_aprendizaje,ne,ne,didactica,na,ne,ambos,ne,personas,cualitativo,,lote_B_06
+R09925,incluir,,media,ensenanza_aprendizaje,álgebra; funciones y geometría,varias,didactica,na,visualizacion,docente,generativa_llm,personas,cualitativo,,lote_B_06
+R00139,incluir,,universitario,formacion_docente;curriculo,diseño de tareas matemáticas con ChatGPT,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_07
+R00749,incluir,,posgrado,formacion_docente,diseño de tareas matemáticas con ChatGPT,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_07
+R07166,excluir,E9,,,,,,,,,,,,,lote_B_07
+R01656,incluir,,universitario,formacion_docente,planeación de clases de matemáticas con IA generativa,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_07
+R00404,excluir,E9,,,,,,,,,,,,,lote_B_07
+R07990,incluir,,media,ensenanza_aprendizaje,probabilidad en grado 12,estadistica_probabilidad,didactica,na,resolucion_problemas,ambos,generativa_llm,personas,mixto,,lote_B_07
+R10512,excluir,E9,,,,,,,,,,,,,lote_B_07
+R10893,incluir,,secundaria,ensenanza_aprendizaje,ecuaciones de primer grado con una incógnita,algebra,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,cualitativo,,lote_B_07
+R08315,incluir,,universitario,formacion_docente,diseño de juegos matemáticos con IA,ne,didactica,na,gamificacion,docente,ne,personas,cualitativo,,lote_B_07
+R00434,incluir,,universitario,formacion_docente;ensenanza_aprendizaje,formulación de problemas de división de fracciones,numeros,didactica,na,resolucion_problemas,docente,generativa_llm,personas,mixto,,lote_B_07
+R09953,incluir,,ne,ensenanza_aprendizaje;dificultades_errores,funciones polinómicas con GeoGebra e IA,algebra,didactica,na,resolucion_problemas,estudiante,ne,personas,cualitativo,,lote_B_07
+R00681,excluir,E9,,,,,,,,,,,,,lote_B_07
+R02783,excluir,E9,,,,,,,,,,,,,lote_B_07
+R10605,excluir,E9,,,,,,,,,,,,,lote_B_07
+R11310,incluir,,media,ensenanza_aprendizaje;curriculo,integración de la IA en el currículo de matemáticas,ne,didactica,na,ne,ambos,ne,personas,mixto,,lote_B_07
+R10742,incluir,,varios,ensenanza_aprendizaje,comprensión y resolución de problemas matemáticos,ne,didactica,na,ne,estudiante,ne,personas,encuesta,,lote_B_07
+R02518,incluir,,ne,ensenanza_aprendizaje,resolución de problemas no rutinarios con RME,ne,didactica,na,gamificacion;resolucion_problemas,estudiante,ne,personas,mixto,,lote_B_07
+R08505,excluir,E9,,,,,,,,,,,,,lote_B_07
+R06869,incluir,,universitario,formacion_docente,mejora de una actividad de enseñanza con chatbot,ne,didactica,na,planeacion_docente,docente,ne,personas,cualitativo,,lote_B_07
+R01762,incluir,,universitario,ensenanza_aprendizaje,límites en cálculo y metacognición,calculo,didactica,na,tutoria_dialogo;proyectos_indagacion,estudiante,generativa_llm,personas,mixto,,lote_B_07
+R04412,incluir,,ne,ensenanza_aprendizaje;dificultades_errores,enseñanza de geometría con ChatGPT,geometria,didactica,na,tutoria_dialogo,ambos,generativa_llm,sistema,cualitativo,,lote_B_07
+R06106,incluir,,ne,ensenanza_aprendizaje,construcciones en GeoGebra y pensamiento computacional,geometria,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,mixto,,lote_B_07
+R00315,excluir,E9,,,,,,,,,,,,,lote_B_07
+R00584,incluir,,universitario,formacion_docente,diálogo de resolución de tareas con ChatGPT,ne,didactica,na,tutoria_dialogo,docente,generativa_llm,personas,cualitativo,,lote_B_07
+R07053,incluir,,media,ensenanza_aprendizaje,demostración de identidades trigonométricas,algebra,didactica,na,tutoria_dialogo;resolucion_problemas,estudiante,generativa_llm,personas,diseno_evaluado,,lote_B_07
+R08881,incluir,,universitario,formacion_docente;ensenanza_aprendizaje,conceptos de matemática avanzada con IA,ne,didactica,na,tutoria_dialogo,estudiante,ne,personas,cualitativo,,lote_B_07
+R02206,incluir,,universitario,ensenanza_aprendizaje;dificultades_errores,justificación de sistemas de ecuaciones lineales,algebra,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,cualitativo,,lote_B_07
+R10847,incluir,,universitario,ensenanza_aprendizaje,cálculo y álgebra lineal universitarios,varias,didactica,na,otro,ambos,ne,personas,ne,aprendizaje híbrido,lote_B_07
+R00556,incluir,,universitario,formacion_docente,diálogos con ChatGPT al resolver tareas,ne,didactica,na,tutoria_dialogo,docente,generativa_llm,personas,cualitativo,,lote_B_07
+R10596,incluir,,universitario,ensenanza_aprendizaje;dificultades_errores,límites por multiplicación por el conjugado,calculo,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,cualitativo,,lote_B_07
+R07813,incluir,,universitario,formacion_docente;ensenanza_aprendizaje,geometría con etnomatemática y IA generativa,geometria,didactica,na,visualizacion,estudiante,generativa_llm,personas,mixto,,lote_B_07
+R05620,excluir,E9,,,,,,,,,,,,,lote_B_07
+R08972,incluir,,primaria,ensenanza_aprendizaje,área de figuras compuestas y pensamiento computacional,geometria,didactica,na,resolucion_problemas,estudiante,ne,personas,cualitativo,,lote_B_07
+R09163,excluir,E9,,,,,,,,,,,,,lote_B_07
+R07033,incluir,,universitario,ensenanza_aprendizaje,aprendizaje de fracciones con Photomath y ChatGPT,numeros,didactica,na,resolucion_problemas,estudiante,generativa_llm;otro,personas,cualitativo,Photomath reconocimiento de imagen,lote_B_07
+R09806,excluir,E1,,,,,,,,,,,,,lote_B_07
+R03182,excluir,E9,,,,,,,,,,,,,lote_B_07
+R00087,incluir,,universitario,formacion_docente;curriculo,diseño de módulos con etnomatemática,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,diseno_evaluado,,lote_B_07
+R08188,incluir,,universitario,ensenanza_aprendizaje,estadística introductoria y avanzada,estadistica_probabilidad,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,diseno_evaluado,,lote_B_07
+R05618,incluir,,primaria,ensenanza_aprendizaje,enseñanza de matemáticas con herramientas de IA,ne,didactica,na,visualizacion;practica_adaptativa,docente,ne,personas,cualitativo,,lote_B_07
+R08181,incluir,,universitario,formacion_docente;ensenanza_aprendizaje,comprensión conceptual con GeoGebra apoyado en IA,ne,didactica,na,visualizacion,estudiante,ne,personas,mixto,,lote_B_07
+R10565,incluir,,media,ensenanza_aprendizaje,resolución de problemas matemáticos,ne,didactica,na,resolucion_problemas,estudiante,ne,personas,cuasi,,lote_B_07
+R00136,incluir,,universitario,ensenanza_aprendizaje;dificultades_errores,obstáculos simbólicos en cálculo,calculo,didactica,na,visualizacion;tutoria_dialogo,estudiante,ne,personas,cualitativo,,lote_B_07
+R07704,incluir,,posgrado,formacion_docente,integración guiada de IA generativa en secundaria,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_07
+R08757,incluir,,ne,ensenanza_aprendizaje,funciones exponenciales y logarítmicas,algebra,didactica,na,colaborativo;resolucion_problemas,estudiante,generativa_llm,personas,cualitativo,,lote_B_07
+R07760,incluir,,universitario,formacion_docente,planes de clase con IA generativa,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_07
+R01188,incluir,,universitario,formacion_docente,formulación de problemas verbales,ne,didactica,na,resolucion_problemas,docente,generativa_llm,personas,cualitativo,,lote_B_07
+R05979,incluir,,universitario,formacion_docente;curriculo,elaboración de materiales didácticos con ChatGPT,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,mixto,,lote_B_07
+R08608,excluir,E9,,,,,,,,,,,,,lote_B_07
+R07880,incluir,,media,ensenanza_aprendizaje,funciones cuadráticas,algebra,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,cualitativo,,lote_B_07
+R06714,incluir,,secundaria,ensenanza_aprendizaje,matemáticas para estudiantes con necesidades especiales,ne,didactica,na,practica_adaptativa,ambos,adaptativo;tutor_inteligente,personas,mixto,,lote_B_07
+R08276,incluir,,universitario,ensenanza_aprendizaje,curso universitario de matemáticas con IA generativa,ne,didactica,na,colaborativo,estudiante,generativa_llm,personas,encuesta,,lote_B_07
+R11136,incluir,,universitario,ensenanza_aprendizaje,demostración del área de un triángulo,geometria,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,cualitativo,,lote_B_07
+R08689,incluir,,universitario,ensenanza_aprendizaje,curso de matemática avanzada con IA,ne,didactica,na,ne,estudiante,ne,personas,encuesta,,lote_B_07
+R03424,incluir,,universitario,formacion_docente,ChatGPT móvil en formación de futuros docentes,ne,didactica,na,ne,estudiante,generativa_llm,personas,encuesta,,lote_B_07
+R08285,excluir,E9,,,,,,,,,,,,,lote_B_07
+R00870,incluir,,universitario,formacion_docente;ensenanza_aprendizaje,didáctica de la aritmética y ansiedad matemática,numeros,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,encuesta,,lote_B_07
+R07909,excluir,E9,,,,,,,,,,,,,lote_B_07
+R10608,excluir,E9,,,,,,,,,,,,,lote_B_07
+R05611,excluir,E9,,,,,,,,,,,,,lote_B_07
+R10370,incluir,,universitario,formacion_docente;evaluacion,competencias evaluativas con evaluación entre pares asistida por IA,ne,evaluativa,retroalimentacion,colaborativo,estudiante,nlp_evaluacion,personas,mixto,,lote_B_07
+R08947,excluir,E9,,,,,,,,,,,,,lote_B_07
+R06827,incluir,,secundaria,ensenanza_aprendizaje,funciones lineales con courseware de IA,algebra,didactica,na,practica_adaptativa,ambos,ne,personas,cualitativo,,lote_B_07
+R07829,excluir,E9,,,,,,,,,,,,,lote_B_07
+R07827,excluir,E9,,,,,,,,,,,,,lote_B_07
+R09465,incluir,,posgrado,formacion_docente;curriculo,diseño de actividades con IA texto a imagen,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_07
+R07808,incluir,,universitario,formacion_docente;ensenanza_aprendizaje,aprendizaje matemático culturalmente contextualizado con chatbot,ne,didactica,na,tutoria_dialogo,estudiante,ne,personas,cualitativo,,lote_B_07
+R09630,incluir,,secundaria,ensenanza_aprendizaje,resolución de un problema matemático con ChatGPT,ne,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,cualitativo,,lote_B_07
+R08641,excluir,E4,,,,,,,,,,,,,lote_B_07
+R09151,incluir,,universitario,ensenanza_aprendizaje;dificultades_errores,evaluación de soluciones matemáticas generadas por IA,ne,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,cualitativo,,lote_B_07
+R00097,incluir,,universitario,ensenanza_aprendizaje,modelación con ecuaciones diferenciales,modelacion,didactica,na,resolucion_problemas;colaborativo,estudiante,generativa_llm,personas,cualitativo,,lote_B_07
+R06728,incluir,,universitario;posgrado,formacion_docente,resolución de problemas y modelación con IA generativa,modelacion,didactica,na,resolucion_problemas,docente,generativa_llm,personas,mixto,,lote_B_07
+R09168,excluir,E1,,,,,,,,,,,,,lote_B_07
+R00813,incluir,,universitario,formacion_docente,planeación de clases de matemáticas con IA,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_07
+R01133,incluir,,universitario,formacion_docente,argumentación matemática colectiva con chatbots,ne,didactica,na,tutoria_dialogo,docente,generativa_llm,personas,mixto,,lote_B_07
+R00697,excluir,E9,,,,,,,,,,,,,lote_B_07
+R06784,incluir,,posgrado,formacion_docente,planeación de formación docente con ChatGPT,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_07
+R08278,excluir,E9,,,,,,,,,,,,,lote_B_07
+R08328,excluir,E9,,,,,,,,,,,,,lote_B_07
+R08552,incluir,,secundaria,ensenanza_aprendizaje,diagrama de caja y estadísticos de cinco números,estadistica_probabilidad,didactica,na,visualizacion,estudiante,generativa_llm,personas,cualitativo,,lote_B_07
+R09094,incluir,,secundaria,ensenanza_aprendizaje,resolución de problemas con pedagogía GASING e IA,ne,didactica,na,resolucion_problemas,estudiante,ne,personas,mixto,,lote_B_07
+R10414,incluir,,ne,ensenanza_aprendizaje,construcción de modelos matemáticos con ChatGPT,modelacion,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,cualitativo,,lote_B_07
+R10167,excluir,E4,,,,,,,,,,,,,lote_B_07
+R03659,excluir,E9,,,,,,,,,,,,,lote_B_07
+R02467,incluir,,universitario,formacion_docente,planeación de clases con ChatGPT,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_07
+R08190,incluir,,universitario;posgrado,ensenanza_aprendizaje,álgebra lineal numérica y resolución de problemas,algebra,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,cualitativo,,lote_B_07
+R10213,excluir,E9,,,,,,,,,,,,,lote_B_07
+R08456,excluir,E9,,,,,,,,,,,,,lote_B_07
+R08304,incluir,,media,ensenanza_aprendizaje,geometría plana con etnomatemática,geometria,didactica,na,tutoria_dialogo,ambos,generativa_llm,sistema,cualitativo,,lote_B_07
+R11285,incluir,,universitario,formacion_docente,proyectos de investigación en educación matemática,ne,didactica,na,proyectos_indagacion,estudiante,generativa_llm,personas,encuesta,,lote_B_07
+R08264,excluir,E9,,,,,,,,,,,,,lote_B_07
+R01265,incluir,,secundaria,ensenanza_aprendizaje,formulación de problemas con fracciones y proporcionalidad,numeros,didactica,na,tutoria_dialogo;resolucion_problemas,estudiante,generativa_llm,personas,cualitativo,,lote_B_07
+R08520,incluir,,universitario,ensenanza_aprendizaje;curriculo,matemática discreta con módulo de descubrimiento e IA,discretas_logica,didactica,na,proyectos_indagacion,estudiante,ne,personas,diseno_evaluado,,lote_B_07
+R06987,incluir,,universitario,formacion_docente,formulación de problemas con ChatGPT,ne,didactica,na,resolucion_problemas,docente,generativa_llm,personas,cualitativo,,lote_B_07
+R07055,incluir,,universitario,formacion_docente;curriculo,diseño inclusivo de problemas verbales con ChatGPT,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_07
+R03872,incluir,,posgrado,ensenanza_aprendizaje,construcciones geométricas en GeoGebra con pensamiento computacional,geometria,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,diseno_evaluado,,lote_B_07
+R03008,incluir,,secundaria,ensenanza_aprendizaje;curriculo,fichas de trabajo generadas por ChatGPT para necesidades especiales,ne,didactica,na,planeacion_docente,ambos,generativa_llm,personas,cualitativo,,lote_B_07
+R04811,incluir,,universitario,formacion_docente,enseñanza receptiva con estudiante virtual en fracciones,numeros,didactica,na,tutoria_dialogo,docente,otro,personas,diseno_evaluado,chatbot simulador de estudiante,lote_B_07
+R09467,incluir,,universitario,formacion_docente;ensenanza_aprendizaje,razonamiento algebraico con narrativas de salud,algebra,didactica,na,gamificacion;tutoria_dialogo,estudiante,generativa_llm,personas,cualitativo,,lote_B_07
+R01269,excluir,E2,,,,,,,,,,,,,lote_B_07
+R11018,excluir,E9,,,,,,,,,,,,,lote_B_07
+R00664,excluir,E9,,,,,,,,,,,,,lote_B_07
+R02533,incluir,,media,ensenanza_aprendizaje,álgebra y resolución de problemas,algebra,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,cualitativo,,lote_B_07
+R07826,excluir,E9,,,,,,,,,,,,,lote_B_07
+R01637,incluir,,secundaria,ensenanza_aprendizaje,aprendizaje matemático con agente enseñable,ne,didactica,na,tutoria_dialogo,estudiante,tutor_inteligente,personas,mixto,,lote_B_07
+R01593,incluir,,universitario,formacion_docente,pensamiento computacional en matemática infantil,ne,didactica,na,planeacion_docente,docente,ne,personas,cualitativo,,lote_B_07
+R00143,incluir,,universitario,formacion_docente;ensenanza_aprendizaje,modelación sobre uso de agua con ChatGPT,modelacion,didactica,na,resolucion_problemas,docente,generativa_llm,personas,cualitativo,,lote_B_07
+R01086,incluir,,universitario,formacion_docente;ensenanza_aprendizaje,demostración en teoría de números elemental,discretas_logica,didactica,na,resolucion_problemas;colaborativo,ambos,generativa_llm,personas,cualitativo,,lote_B_07
+R03561,incluir,,universitario,formacion_docente;ensenanza_aprendizaje,demostraciones geométricas con ChatGPT,geometria,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,cualitativo,,lote_B_07
+R05545,incluir,,universitario,formacion_docente,planes de clase con ChatGPT,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_07
+R00451,excluir,E1,,,,,,,,,,,,,lote_B_07
+R05577,incluir,,universitario,formacion_docente;curriculo,planes de clase con ChatGPT según resultados curriculares,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_07
+R00706,excluir,E9,,,,,,,,,,,,,lote_B_07
+R08636,incluir,,media,ensenanza_aprendizaje,construcción de ideas para resolver problemas,ne,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,cualitativo,,lote_B_07
+R09155,incluir,,universitario,formacion_docente,enseñanza de matemática en educación básica con IA,ne,didactica,na,ne,docente,ne,personas,cualitativo,,lote_B_07
+R07986,excluir,E9,,,,,,,,,,,,,lote_B_07
+R07180,incluir,,universitario,formacion_docente,microenseñanza con IA generativa y TPACK,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,mixto,,lote_B_07
+R08385,incluir,,secundaria,ensenanza_aprendizaje,pensamiento crítico con etnomatemática y realidad aumentada,ne,didactica,na,proyectos_indagacion,ambos,ne,personas,mixto,,lote_B_07
+R09297,incluir,,secundaria,ensenanza_aprendizaje,ladrillados y pensamiento computacional,geometria,didactica,na,visualizacion,estudiante,ne,personas,cualitativo,,lote_B_07
+R08162,excluir,E9,,,,,,,,,,,,,lote_B_07
+R09504,excluir,E9,,,,,,,,,,,,,lote_B_07
+R08539,excluir,E9,,,,,,,,,,,,,lote_B_07
+R08160,incluir,,universitario,formacion_docente,diseño de planes de clase con IA,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_07
+R08554,incluir,,secundaria,ensenanza_aprendizaje,pensamiento crítico con etnomatemática y realidad aumentada,ne,didactica,na,proyectos_indagacion,ambos,ne,personas,mixto,,lote_B_07
+R01239,incluir,,universitario,ensenanza_aprendizaje,precálculo en primer año,calculo,didactica,na,practica_adaptativa,estudiante,adaptativo,personas,ne,,lote_B_07
+R01242,excluir,E9,,,,,,,,,,,,,lote_B_08
+R09741,incluir,,secundaria,ensenanza_aprendizaje,razonamiento matemático en preparación de examen Zhongkao,ne,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,mixto,,lote_B_08
+R07382,excluir,E4,,,,,,,,,,,,,lote_B_08
+R08627,excluir,E9,,,,,,,,,,,,,lote_B_08
+R08394,excluir,E9,,,,,,,,,,,,,lote_B_08
+R07759,excluir,E9,,,,,,,,,,,,,lote_B_08
+R09011,excluir,E9,,,,,,,,,,,,,lote_B_08
+R11141,excluir,E9,,,,,,,,,,,,,lote_B_08
+R07092,incluir,,universitario,formacion_docente,mentoría a aprendices IA en resolución de problemas,ne,didactica,na,otro,docente,generativa_llm,personas,mixto,mentoría a aprendices simulados con IA,lote_B_08
+R05539,incluir,,universitario,formacion_docente;curriculo,currículo de matemáticas de primaria creado con ChatGPT,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_08
+R07994,incluir,,secundaria,ensenanza_aprendizaje;dificultades_errores,"ecuaciones de la recta, pendiente e intercepto",algebra,didactica,na,visualizacion,estudiante,ne,personas,cualitativo,,lote_B_08
+R09422,excluir,E9,,,,,,,,,,,,,lote_B_08
+R06651,incluir,,secundaria,ensenanza_aprendizaje,integración de IA en matemáticas de secundaria,ne,didactica,na,ne,ambos,ne,personas,mixto,,lote_B_08
+R07797,excluir,E9,,,,,,,,,,,,,lote_B_08
+R07419,incluir,,secundaria,ensenanza_aprendizaje,conceptos numéricos,numeros,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,cuasi,,lote_B_08
+R08865,excluir,E9,,,,,,,,,,,,,lote_B_08
+R00073,excluir,E9,,,,,,,,,,,,,lote_B_08
+R02388,incluir,,universitario,formacion_docente;ensenanza_aprendizaje,"razonamiento geométrico, sólidos platónicos",geometria,didactica,na,visualizacion,estudiante,generativa_llm,personas,cualitativo,,lote_B_08
+R00773,excluir,E9,,,,,,,,,,,,,lote_B_08
+R07796,excluir,E9,,,,,,,,,,,,,lote_B_08
+R02143,incluir,,universitario,formacion_docente,estrategias de cuestionamiento docente,ne,didactica,na,otro,docente,generativa_llm,personas,mixto,práctica con estudiantes simulados por IA,lote_B_08
+R07511,excluir,E9,,,,,,,,,,,,,lote_B_08
+R03147,incluir,,universitario,ensenanza_aprendizaje,demostración de enunciados matemáticos,discretas_logica,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,cualitativo,,lote_B_08
+R00456,incluir,,universitario,formacion_docente,noticing del pensamiento estudiantil,ne,didactica,na,otro,docente,ne,personas,cualitativo,simulación de estudiantes con IA,lote_B_08
+R07744,incluir,,posgrado,formacion_docente,"recursos digitales de cálculo, tutor socrático y visualización",calculo,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_08
+R07795,excluir,E9,,,,,,,,,,,,,lote_B_08
+R01353,incluir,,secundaria,ensenanza_aprendizaje,argumentación matemática colectiva,ne,evaluativa,diagnostico,otro,docente,ne,personas,cualitativo,orquestación docente con análisis de IA,lote_B_08
+R06116,excluir,E4,,,,,,,,,,,,,lote_B_08
+R09378,excluir,E9,,,,,,,,,,,,,lote_B_08
+R01181,incluir,,universitario,ensenanza_aprendizaje;dificultades_errores,máximos y mínimos de funciones de dos variables,calculo,didactica,na,otro,estudiante,generativa_llm,personas,cualitativo,reflexión metacognitiva comparando soluciones,lote_B_08
+R08007,excluir,E9,,,,,,,,,,,,,lote_B_08
+R08765,excluir,E4,,,,,,,,,,,,,lote_B_08
+R10130,incluir,,universitario,ensenanza_aprendizaje,resolución de problemas matemáticos con ChatGPT,ne,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,cualitativo,,lote_B_08
+R09551,incluir,,media,evaluacion,evaluación de desempeño en cálculo y matemáticas de IA,ne,evaluativa,diagnostico,otro,estudiante,generativa_llm,personas,mixto,evaluación de desempeño con IA generativa,lote_B_08
+R02135,incluir,,universitario,ensenanza_aprendizaje,resolución de problemas de ingeniería con LLM y CAS,ne,didactica,na,proyectos_indagacion,estudiante,generativa_llm,personas,mixto,,lote_B_08
+R07506,incluir,,universitario,ensenanza_aprendizaje,"ecuaciones diferenciales, campo de direcciones",calculo,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,cualitativo,,lote_B_08
+R03178,incluir,,ne,ensenanza_aprendizaje,comprensión conceptual y autoeficacia en matemáticas,ne,didactica,na,colaborativo;resolucion_problemas,estudiante,generativa_llm,personas,mixto,,lote_B_08
+R07869,incluir,,universitario,formacion_docente;ensenanza_aprendizaje,resolución de tareas matemáticas con ChatGPT,ne,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,cualitativo,,lote_B_08
+R07107,incluir,,posgrado,formacion_docente,diseño de lecciones de argumentación matemática,ne,didactica,na,planeacion_docente,docente,ne,personas,cualitativo,,lote_B_08
+R00437,incluir,,universitario,formacion_docente,explicación y comprensión matemática en diseño instruccional,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_08
+R07047,incluir,,universitario,formacion_docente,planeación de lecciones y actitudes hacia matemáticas,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,mixto,,lote_B_08
+R10336,excluir,E4,,,,,,,,,,,,,lote_B_08
+R10163,incluir,,universitario,formacion_docente,estrategias de cuestionamiento en clase,ne,evaluativa,retroalimentacion,otro,docente,ne,personas,cualitativo,retroalimentación con IA a preguntas docentes,lote_B_08
+R08309,incluir,,secundaria,ensenanza_aprendizaje,resolución de problemas matemáticos y autorregulación,ne,didactica,na,ne,estudiante,ne,personas,ne,,lote_B_08
+R07240,incluir,,media,ensenanza_aprendizaje,motivación y logro en matemáticas,ne,didactica,na,ne,estudiante,ne,personas,ne,,lote_B_08
+R00978,incluir,,universitario,formacion_docente,entrevistas diagnósticas del pensamiento sobre fracciones,numeros,didactica,na,otro,docente,ne,personas,cualitativo,simulación de estudiantes con agentes IA,lote_B_08
+R09809,incluir,,tecnico_tecnologico,ensenanza_aprendizaje,método de completar cuadrados,algebra,didactica,na,gamificacion,estudiante,generativa_llm,personas,mixto,,lote_B_08
+R02853,excluir,E9,,,,,,,,,,,,,lote_B_08
+R03640,excluir,E5,,,,,,,,,,,,,lote_B_08
+R10813,incluir,,universitario,formacion_docente;curriculo,reformulación de tareas matemáticas,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_08
+R08976,incluir,,universitario,ensenanza_aprendizaje,cálculo diferencial e integral,calculo,didactica,na,otro,estudiante,generativa_llm,personas,mixto,alfabetización en IA generativa,lote_B_08
+R00272,incluir,,universitario,formacion_docente,TPACK y planeación de lecciones,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,mixto,,lote_B_08
+R02443,incluir,,universitario,formacion_docente,generación paramétrica de problemas y diseño de lecciones,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,mixto,,lote_B_08
+R00931,excluir,E9,,,,,,,,,,,,,lote_B_08
+R02098,incluir,,posgrado,formacion_docente,"noticing de racionalidad, concepto de pendiente",algebra,didactica,na,otro,docente,generativa_llm,personas,cualitativo,capacitación con escenarios simulados,lote_B_08
+R00548,excluir,E9,,,,,,,,,,,,,lote_B_08
+R02408,excluir,E1,,,,,,,,,,,,,lote_B_08
+R08060,incluir,,universitario,formacion_docente,formulación de problemas matemáticos,ne,evaluativa,retroalimentacion,otro,docente,generativa_llm,personas,cualitativo,formulación de problemas con retroalimentación,lote_B_08
+R08944,excluir,E9,,,,,,,,,,,,,lote_B_08
+R00326,incluir,,media,ensenanza_aprendizaje,programar hojas de cálculo que convierten números en texto,numeros,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,diseno_evaluado,,lote_B_08
+R09892,incluir,,universitario,formacion_docente,uso de IA para razonamiento en curso de contenido matemático,ne,didactica,na,otro,docente,generativa_llm,personas,cualitativo,reposicionar IA como recurso de razonamiento,lote_B_08
+R01039,incluir,,universitario,ensenanza_aprendizaje,validación de soluciones de cálculo generadas por IA,calculo,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,cualitativo,,lote_B_08
+R01069,incluir,,media,ensenanza_aprendizaje,"matemáticas para IA: funciones, gradientes, redes neuronales",varias,didactica,na,otro,estudiante,otro,personas,cuasi,reconocimiento de escritura; anotación de datos,lote_B_08
+R00192,incluir,,universitario,formacion_docente;evaluacion,evaluación de soluciones de problemas verbales curriculares,ne,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,cualitativo,,lote_B_08
+R09466,incluir,,universitario,formacion_docente,resolución de problemas con IA en cursos de contenido,ne,didactica,na,resolucion_problemas,ambos,generativa_llm,personas,diseno_evaluado,,lote_B_08
+R00495,incluir,,secundaria,ensenanza_aprendizaje,modelación del movimiento con funciones lineales a trozos,algebra,didactica,na,resolucion_problemas,estudiante,generativa_llm,personas,cualitativo,,lote_B_08
+R09528,incluir,,posgrado,formacion_docente;curriculo,diseño de tareas matemáticas,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_08
+R07063,incluir,,universitario,formacion_docente,diseño de lecciones con manipulativos virtuales e IA,ne,didactica,na,visualizacion;planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_08
+R00679,excluir,E9,,,,,,,,,,,,,lote_B_08
+R02049,incluir,,universitario,formacion_docente,diseño e implementación de actividades con GenAI,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,cualitativo,,lote_B_08
+R05603,excluir,E9,,,,,,,,,,,,,lote_B_08
+R00344,excluir,E9,,,,,,,,,,,,,lote_B_08
+R00583,incluir,,universitario,formacion_docente,planeación de lecciones de matemáticas,ne,didactica,na,planeacion_docente,docente,generativa_llm,personas,mixto,,lote_B_08
+R07721,excluir,E9,,,,,,,,,,,,,lote_B_08
+R07159,incluir,,primaria,ensenanza_aprendizaje,media aritmética y sus propiedades,estadistica_probabilidad,didactica,na,tutoria_dialogo,estudiante,generativa_llm,personas,cualitativo,,lote_B_08
+R00801,excluir,E9,,,,,,,,,,,,,lote_B_08

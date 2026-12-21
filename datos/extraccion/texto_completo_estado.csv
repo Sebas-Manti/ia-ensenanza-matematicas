@@ -1,0 +1,92 @@
+rid,estrato,url,estado,motivo
+R09871,eval_estudiante,https://www.computersciencejournals.com/ijcai/archives/2026/vol7issue6/PartA/7-6-2-923.pdf,ok,
+R10370,eval_estudiante,https://new.ejournal.cdu.edu.ua/pedagogics/article/download/227/218,ok,
+R01443,eval_estudiante,https://arxiv.org/pdf/2508.00103,ok,
+R06250,eval_estudiante,https://arxiv.org/pdf/2106.07340,ok,
+R05653,eval_estudiante,https://arxiv.org/pdf/2409.17904,ok,
+R07921,eval_estudiante,https://arxiv.org/pdf/2610.16344,ok,
+R09551,eval_estudiante,https://www.jksmea.org/journal/download_pdf.php?doi=10.63311/mathedu.26.65310,ok,
+R00669,eval_estudiante,https://u-pad.unimc.it/bitstream/11393/379610/1/IJPAM_2026_55%281%29.pdf,fallo,http 403
+R08060,eval_estudiante,https://ejournal.unib.ac.id/JPPMS/article/download/52976/19923,ok,
+R01526,eval_estudiante,https://link.springer.com/content/pdf/10.1007/s40593-025-00498-2.pdf,fallo,no es PDF
+R00011,eval_estudiante,https://www.cell.com/heliyon/pdf/S2405-8440(26)01073-X.pdf,fallo,http 403
+R04709,eval_estudiante,https://www.mdpi.com/2071-1050/14/19/12265/pdf?version=1665316264,ok,
+R01644,eval_estudiante,https://link.springer.com/content/pdf/10.1007/s40593-024-00447-5.pdf,fallo,no es PDF
+R07344,eval_estudiante,https://www.researchsquare.com/article/rs-7110559/latest.pdf,ok,
+R00161,eval_estudiante,https://link.springer.com/content/pdf/10.1007/s11858-026-01799-z.pdf,fallo,no es PDF
+R09913,eval_docente,https://www.revistasuninter.com/intersaberes/index.php/revista/article/download/2995/415023,fallo,http 403
+R04430,eval_docente,https://www.mdpi.com/2073-431X/12/11/217/pdf?version=1698151431,ok,
+R09136,eval_docente,https://artefactumjournal.com/index.php/artefactum/article/download/4043/2723,ok,
+R08459,eval_docente,https://journal.iitta.gov.ua/index.php/itlt/article/download/6536/2463,ok,
+R08277,eval_docente,https://ejournal.baleliterasi.org/index.php/lambda/article/download/1927/1236,ok,
+R04438,eval_docente,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jcal.12776,fallo,http 403
+R09880,eval_docente,https://www.jksmea.org/journal/download_pdf.php?doi=10.63311/mathedu.26.6521,ok,
+R01991,eval_docente,https://link.springer.com/content/pdf/10.1007/s44217-025-00742-w.pdf,fallo,no es PDF
+R07060,eval_docente,https://www.researchsquare.com/article/rs-7980611/latest.pdf,ok,
+R00271,eval_docente,https://revistas.uned.es/index.php/ried/article/download/47084/34233,ok,
+R00078,eval_docente,https://dergipark.org.tr/en/download/article-file/5800402,ok,
+R06896,eval_docente,https://www.preprints.org/frontend/manuscript/2fc82e679fc5c546af8974f82700d4b6/download_pub,ok,
+R00494,eval_docente,https://journals.sagepub.com/doi/pdf/10.1177/21582440261502588,fallo,http 403
+R10614,eval_docente,https://tpmap.org/submission/index.php/tpm/article/download/219/105,fallo,ConnectTimeout
+R10161,eval_docente,https://dj.univ-danubius.ro/index.php/DD/article/download/3633/3315,ok,
+R00879,eval_docente,https://www.mdpi.com/2227-7390/14/14/2481/pdf?version=1783602841,ok,
+R06947,eval_docente,https://arxiv.org/pdf/2510.06253,ok,
+R06103,eval_docente,https://ijemst.com/index.php/ijemst/article/download/735/pdf,ok,
+R06059,eval_docente,https://hrmars.com/papers_submitted/21642/enhancing-math-learning-with-ai-chatgpts-impact-on-number-base-conversion-comprehension.pdf,ok,
+R03861,eval_docente,https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2024.1427502/pdf,ok,
+R05527,eval_docente,https://arxiv.org/pdf/2411.08910,ok,
+R03256,eval_docente,https://edutec.es/revista/index.php/edutec-e/article/download/3243/1235,ok,
+R00147,eval_docente,https://arxiv.org/pdf/2511.11635,ok,
+R06815,ensenanza,https://dergipark.org.tr/en/download/article-file/4268417,ok,
+R06819,ensenanza,https://dergipark.org.tr/en/download/article-file/5274739,ok,
+R09653,ensenanza,http://revistas.ulvr.edu.ec/index.php/yachana/article/download/1023/982,fallo,no es PDF
+R00402,ensenanza,https://link.springer.com/content/pdf/10.1007/s11858-026-01784-6.pdf,fallo,no es PDF
+R00584,ensenanza,https://scholarworks.umt.edu/cgi/viewcontent.cgi?article=1685&context=tme,fallo,http 403
+R09925,ensenanza,https://alumnieditora.com/index.php/ojs/article/download/732/1436,ok,
+R01023,ensenanza,https://link.springer.com/content/pdf/10.1007/s10857-026-09743-4.pdf,fallo,no es PDF
+R07887,ensenanza,http://pelitaeksakta.ppj.unp.ac.id/index.php/pelitaeksakta/article/download/322/277,ok,
+R05545,ensenanza,https://dergipark.org.tr/en/download/article-file/3349739,ok,
+R02109,ensenanza,https://www.mdpi.com/2673-4591/89/1/19/pdf?version=1740561764,ok,
+R08888,ensenanza,https://ijemst.com/index.php/ijemst/article/download/7674/3331,ok,
+R04412,ensenanza,https://www.ejmste.com/download/chatgpt-a-revolutionary-tool-for-teaching-and-learning-mathematics-13272.pdf,ok,
+R05618,ensenanza,https://pubs.ufs.ac.za/index.php/ijer/article/download/1304/980,ok,
+R00428,ensenanza,https://link.springer.com/content/pdf/10.1007/s44217-026-02067-8.pdf,fallo,no es PDF
+R06987,ensenanza,https://ijemst.net/index.php/ijemst/article/viewFile/4654/523,ok,
+R07732,ensenanza,https://e-journal.hamzanwadi.ac.id/index.php/jel/article/download/35112/9133,ok,
+R00809,ensenanza,https://zenodo.org/records/19365615/files/7Vol104No6.pdf,ok,
+R09466,ensenanza,https://www.jksmed.org/journal/download_pdf.php?doi=10.63311/jksmed.2026.29.3.273,ok,
+R00666,ensenanza,https://www.ijlter.org/index.php/ijlter/article/download/16079/pdf,ok,
+R00757,ensenanza,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ssm.18336,fallo,http 403
+R07990,ensenanza,https://www.nepjol.info/index.php/jme/article/download/95924/72598,ok,
+R00747,ensenanza,https://www.iejme.com/download/intelligent-teaching-design-assistant-for-primary-mathematics-a-large-language-model-driven-17447.pdf,ok,
+R04001,ensenanza,https://www.upo.es/revistas/index.php/IJERI/article/download/8196/7525,fallo,http 404
+R05539,ensenanza,https://commons.lib.jmu.edu/cgi/viewcontent.cgi?article=1106&context=ijr,fallo,http 403
+R08258,ensenanza,https://dergipark.org.tr/en/download/article-file/5295111,ok,
+R01078,ensenanza,https://www.tandfonline.com/doi/pdf/10.1080/0020739X.2025.2551363,fallo,http 403
+R02808,ensenanza,https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2025.1605921/pdf,ok,
+R10020,aprendizaje,https://polodelconocimiento.com/ojs/index.php/es/article/download/11554/29710,fallo,http 522
+R02108,aprendizaje,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jcal.70093,fallo,http 403
+R07532,aprendizaje,https://scientificelectronicarchives.org/index.php/SEA/article/download/2050/2052,fallo,ConnectTimeout
+R00870,aprendizaje,https://online-journals.org/index.php/i-jim/article/download/61541/17281,ok,
+R00479,aprendizaje,https://www.sciencedirect.com/science/article/pii/S1041608026001433/pdf,fallo,http 403
+R08689,aprendizaje,https://gaexcellence.com/index.php/ijepc/article/download/8597/7457,ok,
+R08042,aprendizaje,https://www.in-academy.uz/index.php/YO/article/download/51976/22928,ok,
+R08417,aprendizaje,https://sistemascmc.ifam.edu.br/educitec/index.php/educitec/article/download/2740/1237,fallo,ConnectTimeout
+R09508,aprendizaje,https://zenodo.org/records/22722899/files/ISRGJMS3952026.pdf,ok,
+R07835,aprendizaje,https://jpp.fkip.unila.ac.id/index.php/jpp/article/download/1953/872,ok,
+R09155,aprendizaje,https://periodicos.ufal.br/debateseducacao/article/download/21577/14424,ok,
+R05529,aprendizaje,https://japmi.org/index.php/japmi/article/download/22/20,ok,
+R08130,aprendizaje,https://www.periodicos.unimontes.br/emd/article/download/10133/10002,ok,
+R08370,aprendizaje,https://revistas.uece.br/index.php/ensinoemperspectivas/article/download/18342/15059,ok,
+R08142,aprendizaje,https://ijte.net/index.php/ijte/article/download/5363/2930,ok,
+R08304,aprendizaje,https://e-journal.undikma.ac.id/index.php/jmpm/article/download/20690/10268,ok,
+R00136,aprendizaje,https://www.pedagogicalresearch.com/download/addressing-symbolic-obstacles-in-undergraduate-calculus-through-artificial-intelligence-scaffolding-19631.pdf,ok,
+R08909,aprendizaje,https://jrti.eloracenter.org/jrti/article/download/6946/3332,ok,
+R07965,aprendizaje,https://f1000research.com/articles/15-1150/v2/pdf,ok,
+R09842,aprendizaje,https://sercapojs.com/index.php/files/article/download/25/29,ok,
+R06106,aprendizaje,https://ijemst.com/index.php/ijemst/article/download/730/pdf,ok,
+R04159,aprendizaje,https://jecs.pl/index.php/jecs/article/download/1594/1332,ok,
+R10444,aprendizaje,https://revistainteractividad.utel.edu.mx/index.php/revista-interactividad/article/download/32/24,ok,
+R03158,colombia,https://www.mdpi.com/2227-7102/14/9/1019/pdf?version=1726650957,ok,
+R08597,colombia,https://jurnal.ut.ac.id/index.php/ijdmde/article/download/13157/2796,ok,
+R11123,colombia,https://ciencialatina.org/index.php/cienciala/article/download/11661/16999,ok,

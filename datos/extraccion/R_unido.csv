@@ -1,0 +1,706 @@
+rid,resultado,sentido,diseno,temporalidad,analisis,fuente_lectura
+R00003,LLM usados sobre todo durante la resolución de tareas de modelación; resumen truncado antes de otros hallazgos,no_reporta,cualitativo,ne,ne,resumen
+R00011,Seis de ocho ítems de encuesta aumentaron tras corrección de Holm; 57.5% de instancias incorrectas se corrigieron,mixto,cuasi,pre_post,comparacion;metricas_sistema,resumen
+R00038,Grupo experimental mejoró significativamente su rendimiento en matemáticas frente al grupo control,favorable,cuasi,longitudinal,comparacion,resumen
+R00068,Mayor delegación en la capa generativa se asoció con menos preguntas de orden superior y menor retoma de ideas estudiantiles,desfavorable,correlacional,longitudinal,correlacion,resumen
+R00075,Docentes implementaron GenAI como andamiaje con tensiones pedagógicas y de equidad durante las clases,no_reporta,cualitativo,ne,ne,resumen
+R00078,"Herramientas de IA rindieron bien en niveles bajos y medios de Bloom, pero no en evaluar y crear",mixto,evaluacion_sistema,transversal,descriptivo;metricas_sistema,resumen
+R00085,Grupo experimental obtuvo puntajes postest mayores que control (d = 1.36; ANCOVA significativo),favorable,cuasi,pre_post,comparacion;correlacion,resumen
+R00087,Solo 9% de 240 evidencias cumplieron plenamente criterios de búsqueda de verdad; 16% mostró vigilancia iniciada por la IA,no_reporta,cualitativo,ne,descriptivo,resumen
+R00090,Rol preferido de andamiaje no llevó a mejor desempeño de aprendizaje en modelación con IA,sin_efecto,experimental,ne,comparacion,resumen
+R00097,"ChatGPT participó en formulación del problema y síntesis interpretativa, pero no en desarrollo matemático riguroso",no_reporta,cualitativo,ne,ne,resumen
+R00098,"Autoeficacia matemática mejoró significativamente, sin diferencias significativas en logro de aprendizaje",mixto,cuasi,ne,comparacion,resumen
+R00099,Grupo experimental obtuvo ganancia significativamente mayor que control (g = .61),favorable,cuasi,pre_post,comparacion,resumen
+R00106,SVM con TF-IDF alcanzó 96.57% de precisión y 96.49% de F1 al calificar respuestas abiertas,favorable,evaluacion_sistema,transversal,metricas_sistema,resumen
+R00133,Ansiedad matemática disminuyó significativamente y aumentaron aprecio y curiosidad en el grupo con IA,favorable,cuasi,pre_post,comparacion,resumen
+R00136,Estudiantes cometieron entre 27.4% y 53.8% menos errores simbólicos en evaluación posterior que en la línea base,favorable,mixto,pre_post,categorizacion;descriptivo,resumen
+R00139,"Los PST señalaron ajustar la dificultad de tareas generadas por ChatGPT, que a veces no eran coherentes",no_reporta,cualitativo,ne,ne,resumen
+R00142,Cada tipo de uso de IA en el diseño se alineó con un nivel cognitivo distinto de los prompts estudiantiles,no_reporta,cualitativo,ne,categorizacion,resumen
+R00143,"La comparación con un modelo de ChatGPT llevó a cuestionar supuestos, aunque varios trataron la IA como clave de respuestas",no_reporta,cualitativo,ne,categorizacion,resumen
+R00147,ne,no_reporta,evaluacion_sistema,ne,ne,resumen
+R00161,"IA identifica cómo progresan los estudiantes a partir de datos de webcam-ET, con calidad variable entre actividades",mixto,evaluacion_sistema,transversal,metricas_sistema,resumen
+R00163,Sin diferencias previas al tratamiento; el resumen se corta antes de los resultados posteriores,no_reporta,cuasi,longitudinal,comparacion,resumen
+R00164,Respuestas del LLM se parecen a las de estudiantes; prompts genéricos de seguimiento fueron más efectivos que los específicos,mixto,evaluacion_sistema,ne,metricas_sistema;comparacion,resumen
+R00170,Modelo propuesto supera significativamente a métodos tradicionales según los experimentos reportados,favorable,evaluacion_sistema,ne,comparacion,resumen
+R00183,Sin diferencias significativas en aprendizaje entre ITS adaptativo y no adaptativo en primaria temprana,sin_efecto,cuasi,pre_post,comparacion,resumen
+R00189,Equivalencia basal confirmada; el resumen se corta antes de los resultados de aprendizaje,no_reporta,cuasi,pre_post,comparacion;correlacion,resumen
+R00192,ne,no_reporta,cualitativo,ne,ne,resumen
+R00214,Estudiantes usaron casi solo prompts zero-shot; faltaron validación e interpretación,no_reporta,cualitativo,ne,ne,resumen
+R00226,"Los PST consideraron útiles las herramientas de IA para diferenciar la instrucción, según sus percepciones",no_reporta,cualitativo,ne,ne,resumen
+R00232,"Efectividad dependió de la preparación; en grupos regulares, video conceptual seguido de enseñar procedimientos dio mayores ganancias",mixto,correlacional,pre_post,comparacion;correlacion,resumen
+R00239,"Ambas condiciones incorporaron pruebas generadas por IA en similar medida, pero difirieron en cómo interactuaron",sin_efecto,cualitativo,ne,ne,resumen
+R00243,Modelo PMAI-e mejoró significativamente la alfabetización digital frente al grupo control (p < 0.001),favorable,cuasi,pre_post,comparacion,resumen
+R00248,"Sin efecto del uso medio del ITS a nivel de clase; a nivel individual, más uso se asoció con ganancias pequeñas positivas",mixto,correlacional,pre_post,correlacion,resumen
+R00257,ChatGPT obtuvo 83/100 y Gemini 71.5/100; ambos tuvieron dificultades con ítems no rutinarios,mixto,evaluacion_sistema,transversal,metricas_sistema,resumen
+R00264,Enfoques por reglas y ResNet mostraron resultados prometedores frente a expertos; CLIP tuvo menor desempeño,mixto,evaluacion_sistema,ne,metricas_sistema,resumen
+R00271,"Correlación fuerte entre IA y humanos, pero la IA calificó con más benevolencia en preguntas simbólicas y de tablas",mixto,evaluacion_sistema,transversal,correlacion;comparacion;metricas_sistema,resumen
+R00272,"Mejoras en conocimiento tecnológico, pedagógico y de contenido, con mayor crecimiento en lo pedagógico",favorable,cuasi,longitudinal,comparacion,resumen
+R00279,Diferencias significativas entre pretest y postest en todas las dimensiones del EPIAG-FID y en el total,favorable,cuasi,pre_post,comparacion,resumen
+R00283,"Formulación instruccional no se asoció con calidad del razonamiento de la IA, pero sí con detección de errores, mayor en tipos B y C",mixto,cuasi,ne,comparacion;correlacion,resumen
+R00316,Respuestas falsas y burla se asociaron con mejores postests controlando pretest; no se replicó en análisis de sensibilidad,mixto,correlacional,pre_post,correlacion,resumen
+R00326,Cuatro temas emergieron sobre cómo la interacción estudiante-IA contribuyó al uso de IA en educación,no_reporta,cualitativo,ne,categorizacion,resumen
+R00352,Brecha entre identificar la corrección de sugerencias de IA y poder implementar esa corrección en planeaciones,no_reporta,cualitativo,ne,categorizacion,resumen
+R00378,Ganancias significativas en matemáticas y competencias de modelación; compromiso cognitivo no mejoró,mixto,mixto,pre_post,comparacion,resumen
+R00397,Numeracia subió de media 68.4 a 81.9 (d = 0.84) en piloto con 85 estudiantes de quinto grado,favorable,cuasi,pre_post,comparacion,resumen
+R00402,Calidad de contenido depende sobre todo del modelo; calidad de proceso y pedagógica depende del diseño del prompt,mixto,evaluacion_sistema,ne,correlacion;comparacion,resumen
+R00410,"Docentes trataron creatividad matemática, contenido y pedagogía como formas interconectadas de razonamiento",no_reporta,cualitativo,ne,categorizacion,resumen
+R00411,ne,no_reporta,evaluacion_sistema,ne,metricas_sistema,resumen
+R00426,Piloto con 32 estudiantes refinó el marco con cambios en el meta-prompt y en los formatos de interacción,no_reporta,cualitativo,ne,ne,resumen
+R00428,"ChatGPT y Meta AI generaron preguntas de alta calidad, bien estructuradas y significativas según expertos",favorable,evaluacion_sistema,transversal,categorizacion,resumen
+R00430,"Efecto significativo del grupo en pensamiento lógico-matemático tras controlar pretest (F = 206, p < 0.001)",favorable,cuasi,pre_post,comparacion;correlacion,resumen
+R00434,"Problemas con apoyo de IA obtuvieron puntajes mayores en riqueza contextual, claridad y significado del contenido",favorable,mixto,pre_post,comparacion;categorizacion,resumen
+R00437,La IA funcionó como socio dialógico que llevó a repensar cómo se construyen y justifican las explicaciones,no_reporta,cualitativo,pre_post,categorizacion,resumen
+R00451,Ansiedad matemática predijo después la capacidad matemática de forma asimétrica; la función ejecutiva modera la relación,no_reporta,correlacional,longitudinal,correlacion,resumen
+R00456,"Atención se organiza en transiciones recurrentes entre atender, interpretar y dar forma en simulaciones con IA",no_reporta,cualitativo,ne,categorizacion,resumen
+R00479,Condición del estudio y logro basal predijeron el rendimiento; las estrategias de tutoría variaron según grupo de estudiantes,mixto,cuasi,pre_post,comparacion;correlacion,resumen
+R00482,ne,no_reporta,evaluacion_sistema,ne,metricas_sistema,resumen
+R00485,Pruebas estadísticas confirmaron diferencias significativas entre grupos; el resumen se corta sin indicar dirección,no_reporta,cuasi,ne,comparacion,resumen
+R00486,ne,no_reporta,cualitativo,ne,ne,resumen
+R00492,Grupo experimental superó al control en la escuela 1; en la escuela 2 el control superó al experimental,mixto,cuasi,pre_post,comparacion,resumen
+R00494,"IA mostró acuerdo moderado con docentes, por debajo del acuerdo entre docentes; ChatGPT y Copilot puntuaron más alto",desfavorable,evaluacion_sistema,transversal,metricas_sistema;comparacion,resumen
+R00495,"Cuatro condiciones hicieron productiva la mediación de ChatGPT en modelación, según el análisis de equipos",no_reporta,cualitativo,ne,ne,resumen
+R00496,Prompts bidimensionales y multidimensionales se asociaron con actividades de mayor calidad,no_reporta,cualitativo,ne,ne,resumen
+R00526,"Copilot y Gemini produjeron resultados estadísticos consistentes con software independiente, sin discrepancias numéricas",favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R00540,"Grupo experimental mejoró significativamente en todas las dimensiones medidas, con efectos grandes",favorable,cuasi,pre_post,comparacion,resumen
+R00556,"PST usaron sobre todo movimientos de evaluación y de avance, más que de decir, en diálogos con el chatbot",no_reporta,cualitativo,ne,categorizacion,resumen
+R00570,"Docentes ven ChatGPT con entusiasmo por su facilidad y acceso, mientras otros son cautelosos",no_reporta,cualitativo,ne,categorizacion,resumen
+R00572,"Ciclo de modelación sirvió de andamiaje para estructurar, validar y refinar ideas generadas por ChatGPT",no_reporta,cualitativo,ne,categorizacion,resumen
+R00583,"Ganancias significativas en conocimiento y confianza sobre ChatGPT, con mayor disposición a usarlo",favorable,mixto,pre_post,comparacion;categorizacion,resumen
+R00584,Chatbots se comportaron como estudiantes que imitan la forma superficial; los PST dirigieron la atención del chatbot,no_reporta,cualitativo,ne,ne,resumen
+R00600,"Practicidad alta del e-book, con puntaje medio de 89.8% según docentes de preescolar",favorable,mixto,transversal,descriptivo,resumen
+R00603,ne,no_reporta,evaluacion_sistema,ne,ne,resumen
+R00612,ne,no_reporta,evaluacion_sistema,ne,metricas_sistema,resumen
+R00620,Participantes reportaron que la visualización con IA les permitió reconstruir la comprensión conceptual,no_reporta,cualitativo,ne,categorizacion,resumen
+R00625,ne,no_reporta,evaluacion_sistema,ne,ne,resumen
+R00634,Evaluación automática mostró buen desempeño del marco de generación; el resumen se corta después,favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R00645,"Andamiaje del ITS tuvo efecto significativo, con mayores mejoras en escuelas fronterizas y especiales",favorable,experimental,pre_post,comparacion,resumen
+R00665,"Ganancias estadísticamente significativas en los cuatro dominios, con efectos de grandes a muy grandes",favorable,cuasi,pre_post,comparacion,resumen
+R00666,Mejoras significativas: pedagogía digital d = 0.93; habilidades profesionales y disposición a la IA d = 0.56,favorable,cuasi,pre_post,comparacion,resumen
+R00669,Retroalimentación de LLM calificada significativamente más empática que la humana,favorable,evaluacion_sistema,transversal,comparacion,resumen
+R00674,"Grupo con ChatGPT obtuvo postest mayor (M = 68.33) que control (M = 59.57), p = 0.019",favorable,cuasi,pre_post,comparacion,resumen
+R00685,ChatGPT fue menos confiable que un sistema especializado para evaluar exámenes de matemáticas en casos observados,desfavorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R00694,"ChatGPT mejoró la creatividad matemática, pero redujo la exactitud de la evaluación metacognitiva",mixto,cuasi,ne,comparacion,resumen
+R00728,Incremento medio de 12.78% entre pretest y postest en 41 niños del grupo B,favorable,cuasi,pre_post,descriptivo,resumen
+R00747,Asistente superó significativamente a LLM genéricos en calidad de planeaciones de clase,favorable,cuasi,ne,comparacion,resumen
+R00749,Tres formadores de docentes describieron cómo su conocimiento guió la ingeniería de prompts para generar tareas,no_reporta,cualitativo,ne,ne,resumen
+R00757,"PST verificaron bien problemas sin error, pero tuvieron dificultades para identificar y corregir errores",mixto,ne,ne,ne,resumen
+R00809,"Adopción 87%, mejora promedio de 23% en calificaciones y d = 1.18 en autoeficacia; 94% de consultas procesadas",favorable,cuasi,pre_post,comparacion;metricas_sistema,resumen
+R00812,GPT-4o generó problemas HOTS de alta calidad; la inferencia de prompts con problemas ejemplares dio mejores resultados,favorable,evaluacion_sistema,ne,metricas_sistema;comparacion,resumen
+R00813,"IA generó objetivos y tareas alineados con el currículo, pero textos a veces extensos, irreales o inexactos",mixto,cualitativo,ne,categorizacion,resumen
+R00834,Estudiantes con uso previo regular de IA valoraron significativamente mejor el aprendizaje apoyado por IA,mixto,encuesta,transversal,comparacion,resumen
+R00838,Mejoras significativas en aceptación tecnológica excepto riesgos percibidos; barreras principales: falta de guía institucional,mixto,mixto,pre_post,comparacion;categorizacion,resumen
+R00840,Razonamiento matemático subió de 47.96 a 60.66 (p < 0.001; d = 1.58) en estudiantes de aprendizaje lento,favorable,cuasi,pre_post,comparacion,resumen
+R00848,Aprendizaje adaptativo con IA y gamificación se relacionaron con el razonamiento matemático de futuros docentes,favorable,correlacional,transversal,correlacion,resumen
+R00853,Videos con alta validez de medio y contenido; el lenguaje requiere mejoras,no_reporta,evaluacion_sistema,ne,ne,resumen
+R00864,Interacción con Khanmigo creó oportunidades de construir conocimiento; el instructor actuó como red de seguridad,no_reporta,cualitativo,ne,categorizacion,resumen
+R00870,"Reducción percibida de ansiedad se asoció con el apoyo académico del asistente, mediada por alivio del estrés",favorable,correlacional,transversal,correlacion,resumen
+R00879,Tasa de éxito de 79% en 90 archivos y reducción de tiempo de 35.71% frente a generación manual,favorable,evaluacion_sistema,ne,metricas_sistema;comparacion,resumen
+R00881,"Emergieron tres tipos de orientación ante errores de ChatGPT: co-constructiva, directiva y no responsiva",no_reporta,cualitativo,ne,categorizacion,resumen
+R00885,La docente integró planeación de contenido y lenguaje al usar ChatGPT en una lección de primer grado,no_reporta,cualitativo,ne,categorizacion,resumen
+R00888,Calificación de GPT-4 se alineó estrechamente con docentes; la retroalimentación ayudó a muchos estudiantes,favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R00889,Autoaprendizaje con TALPer dio mayores ganancias; en remediación también mejoró el desempeño,favorable,cuasi,pre_post,comparacion,resumen
+R00941,"Tareas de ChatGPT con demanda cognitiva mayor, aunque muchas repetitivas e inapropiadas para el grado",mixto,evaluacion_sistema,ne,comparacion,resumen
+R00957,Identifica formas en que las díadas orquestaron la IA generativa con herramientas dinámicas y de geometría computacional,no_reporta,cualitativo,ne,categorizacion,resumen
+R00961,"La IA mejoró la creatividad matemática y las actitudes hacia la matemática, pero no la resolución crítica de problemas",mixto,cuasi,ne,comparacion,resumen
+R00966,"La clase invertida con ChatGPT mejoró el postest frente al control, con mayor ganancia normalizada",favorable,cuasi,pre_post,comparacion,resumen
+R00978,Los docentes en formación usaron estrategias de noticing con agentes IA y mostraron mentalidad basada en activos,no_reporta,cualitativo,ne,categorizacion,resumen
+R00990,Reporta mejoras sustanciales en comunicación y razonamiento matemático de los estudiantes con IA dentro de aprendizaje por indagación,favorable,mixto,ne,ne,resumen
+R00998,"Con IA generativa, 2022/23 tuvo resultados significativamente menores; 2023/24 no difirió del año sin IA",mixto,cuasi,ne,comparacion,resumen
+R01014,Calcyon obtuvo validez de contenido fuerte según expertos (V de Aiken) y factibilidad en piloto con 11 estudiantes,favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R01023,"Los docentes aprendieron sobre IA generativa, resolución de problemas y AI-TPACK al personalizar tareas",favorable,mixto,ne,categorizacion,resumen
+R01031,ChatGPT-4 resolvió problemas con 94 % de precisión; estudiantes evaluaron útil y motivadora la actividad,favorable,mixto,ne,comparacion,resumen
+R01032,Quienes obtuvieron dos o tres soluciones válidas de ChatGPT lo juzgaron más útil y fácil que quienes obtuvieron una,favorable,mixto,ne,comparacion,resumen
+R01039,Pasaron de verificar pasos a validar con criterios racionales tras el enfoque de preguntas racionales,favorable,cualitativo,longitudinal,categorizacion,resumen
+R01068,Usan la IA por rapidez y comodidad; temen dependencia excesiva y menor comprensión,no_reporta,cualitativo,ne,categorizacion,resumen
+R01069,"Mejoras significativas en pensamiento algorítmico, creatividad, cooperación y pensamiento crítico; ganancias pequeñas a medianas en confianza e interés",favorable,cuasi,pre_post,comparacion,resumen
+R01078,El diálogo con GenAI contribuyó al TPACK de los docentes en todos sus componentes,favorable,mixto,pre_post,categorizacion,resumen
+R01086,Ambos sistemas dieron la factorización correcta pero omitieron la justificación de divisibilidad para la unicidad,mixto,evaluacion_sistema,ne,metricas_sistema,resumen
+R01116,Las respuestas de ChatGPT en su mayoría no cumplieron los requisitos de racionalidad epistémica,desfavorable,cualitativo,ne,categorizacion,resumen
+R01133,La mayoría de los diez futuros docentes desarrolló una comprensión sólida de la argumentación colectiva con los chatbots,favorable,mixto,pre_post,categorizacion,resumen
+R01140,Mejoras estadísticamente significativas en comprensión conceptual de MCM y MCD tras usar DAKOGI,favorable,cuasi,pre_post,comparacion,resumen
+R01181,La comparación con soluciones de ChatGPT y un cuestionario fomentaron la metacognición y la detección de errores,favorable,cualitativo,ne,categorizacion,resumen
+R01186,"Puntajes significativamente mayores en razonamiento geométrico y construcción de pruebas que el control, controlando el pretest",favorable,cuasi,pre_post,comparacion,resumen
+R01188,"ChatGPT ofreció andamiaje multidimensional; las tareas asistidas mejoraron pertinencia, estructura y demanda cognitiva",favorable,cualitativo,ne,categorizacion,resumen
+R01208,"La IA genera garantías basadas en reglas, pero incluye poco datos, refutaciones y calificadores; requiere intervención docente",mixto,evaluacion_sistema,ne,categorizacion,resumen
+R01213,Veinte de 22 docentes en formación aceptaron selectivamente la retroalimentación; 17 hicieron revisiones estructurales o reconceptuales,no_reporta,mixto,ne,categorizacion,resumen
+R01234,Hubo compromiso entre precisión y explicabilidad de los modelos de recomendación de cuestionarios de matemáticas,mixto,evaluacion_sistema,ne,metricas_sistema,resumen
+R01239,Mayor compromiso con ALEKS se asoció con mejor desempeño general en el caso 1,favorable,correlacional,ne,correlacion,resumen
+R01248,"Los estudiantes esperaban que el agente virtual fuera compañero de aprendizaje, facilitador y colaborador",no_reporta,cualitativo,ne,categorizacion,resumen
+R01257,La cadena de pensamiento dio mayor coherencia de razonamiento y claridad; la estrategia de prompting determinó el desempeño,favorable,mixto,ne,metricas_sistema,resumen
+R01265,"Aceptación o cambio mínimo fue lo más frecuente (51,6 %); reformulación conceptual en 17,2 % de los turnos",no_reporta,cualitativo,ne,categorizacion;descriptivo,resumen
+R01309,Futuros docentes tuvieron dificultades para dar instrucciones eficaces e identificar errores de ChatGPT,no_reporta,cualitativo,ne,categorizacion,resumen
+R01335,El tutor de doble agente superó significativamente al de agente único en fracciones de dos pasos,favorable,cuasi,ne,comparacion,resumen
+R01346,"Estudiantes con más de 80 % subieron de 51 % (pre) a 91,3 % (post) con e-learning geométrico y IA",favorable,mixto,pre_post,descriptivo,resumen
+R01353,Describe cuatro orquestaciones de aula con IA que apoyan la argumentación colectiva y la observación docente,no_reporta,cualitativo,ne,categorizacion,resumen
+R01355,ne,no_reporta,mixto,ne,ne,resumen
+R01373,"Seis temas sobre beneficios (creatividad, comprensión matemática, alfabetización en IA, afecto) y retos",no_reporta,cualitativo,ne,categorizacion,resumen
+R01383,Estudiantes con menor competencia matemática ganaron significativamente más con el agente Rex que sin él,favorable,cuasi,ne,comparacion,resumen
+R01397,"La frecuencia de uso del sistema tutor no tuvo efecto significativo sobre las ganancias, ni a nivel de clase ni individual",sin_efecto,correlacional,longitudinal,correlacion,resumen
+R01399,Las herramientas GenAI ayudaron a reconocer necesidades de los estudiantes y a justificar estrategias; cuatro temas,no_reporta,cualitativo,ne,categorizacion,resumen
+R01443,"MathAIde se valoró por eficiencia, usabilidad y potencial de adopción; los docentes conservan la decisión",favorable,mixto,ne,ne,resumen
+R01448,El grupo experimental superó al control en interpretación de enunciados y modelado algebraico; gráficos también mejoraron,favorable,cuasi,ne,comparacion,resumen
+R01473,"Autoridad epistémica retenida en 16 episodios, compartida en 12 y cedida en 6 al planear con IA generativa",no_reporta,cualitativo,ne,categorizacion,resumen
+R01474,"ChatGPT-4 y Wolfram GPT tuvieron buen desempeño en matemáticas y electrónica, con limitaciones en otras áreas",mixto,evaluacion_sistema,ne,metricas_sistema,resumen
+R01515,"Ahorro de tiempo, actividades innovadoras y apoyo; la agencia docente y el juicio profesional siguen siendo vitales",no_reporta,cualitativo,ne,categorizacion,resumen
+R01526,El mejor modelo de calificación automática fue más preciso que la mayoría de calificadores humanos en pruebas por inducción,favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R01593,"Tres patrones de uso de IA como andamio: generar ideas, refinarlas para el contexto y aclarar conceptos de pensamiento computacional",no_reporta,cualitativo,ne,categorizacion,resumen
+R01600,"Eficiencia y simplificación de conceptos, pero temor a dependencia que frene el pensamiento crítico",no_reporta,cualitativo,ne,categorizacion,resumen
+R01607,Photomath y otras IA tuvieron efecto positivo significativo en conceptos matemáticos de estudiantes con dificultades,favorable,cuasi,ne,comparacion,resumen
+R01637,Quienes bajaron en el postest tuvieron más interacción pasiva y menor tasa de finalización que quienes mejoraron,mixto,mixto,pre_post,comparacion,resumen
+R01644,"Modelos de aprendizaje automático predijeron dificultades de derivación a partir de la mirada, con antelación",no_reporta,correlacional,ne,correlacion;metricas_sistema,resumen
+R01656,"Cinco temas: eficiencia y creatividad, comparación de herramientas, precisión de prompts, juicio pedagógico y confianza",no_reporta,cualitativo,ne,categorizacion,resumen
+R01660,ChatGPT-MWPS obtuvo calificaciones de usabilidad favorables y efecto educativo potencial en quinto grado,favorable,cuasi,ne,ne,resumen
+R01664,ne,no_reporta,cuasi,ne,comparacion,resumen
+R01676,El grupo con ChatGPT-MPS mejoró significativamente más que el control en postest de resolución de problemas,favorable,cuasi,pre_post,comparacion,resumen
+R01727,"Sin diferencia significativa en puntajes de cuestionarios entre ChatGPT y clases grabadas (Mann-Whitney, p = 0,98)",sin_efecto,cuasi,ne,comparacion,resumen
+R01746,Escala de presencia de máquina con buen ajuste y distinguible de la presencia docente en 211 universitarios,no_reporta,correlacional,transversal,correlacion,resumen
+R01762,ne,no_reporta,mixto,pre_post,comparacion,resumen
+R01794,ne,no_reporta,experimental,longitudinal,ne,resumen
+R01810,Cinco temas sobre pensamiento estadístico con Rtutor.AI; el conocimiento previo influyó en interpretar la salida,no_reporta,cualitativo,ne,categorizacion,resumen
+R01823,Mathway mejoró significativamente la comprensión de ecuaciones cuadráticas y el autoconcepto matemático frente al control,favorable,cuasi,ne,comparacion,resumen
+R01852,"Student GPT mostró fortalezas en expresión positiva, claridad y pertinencia; con limitaciones en expresión negativa y rol",mixto,evaluacion_sistema,ne,categorizacion,resumen
+R01863,"Aprendizaje por refuerzo profundo mejoró más las puntuaciones que la adaptación por reglas (+12,7 frente a +6,8; p = 0,001)",favorable,experimental,pre_post,comparacion,resumen
+R01879,"Humano–ChatGPT generó soluciones más flexibles y fluidas; humano–humano, más originales; humano–Google, más esfuerzo",mixto,cuasi,ne,comparacion,resumen
+R01898,"Tras la intervención, la metacognición mostró una brecha entre reflexión y acción; el conocimiento se expresó menos de forma independiente",mixto,cuasi,pre_post,categorizacion,resumen
+R01991,"Con retroalimentación docente y por tema, los LLM alcanzaron 83,9 % de precisión y recall; las proporciones fueron difíciles",mixto,evaluacion_sistema,ne,metricas_sistema,resumen
+R01997,Conectivos y vocabulario simple se correlacionan positivamente con el compromiso conductual con historias generadas por IA,no_reporta,correlacional,ne,correlacion,resumen
+R02005,"Los participantes usaron ChatGPT de modo distinto, con diferencias en la calidad de sus prompts y percepciones metafóricas",no_reporta,cualitativo,ne,categorizacion,resumen
+R02045,"Con acceso, las notas mejoraron; al retirarlo, GPT Base bajó 17 % frente a quienes nunca tuvieron acceso",mixto,experimental,ne,comparacion,resumen
+R02048,Aumento notable del rendimiento general y de la resolución de problemas con herramientas de IA en matemáticas de primaria,favorable,mixto,pre_post,comparacion,resumen
+R02049,Se perciben promesas y desafíos de GenAI; su uso se relaciona con el conocimiento profesional de los docentes en formación,no_reporta,cualitativo,ne,categorizacion,resumen
+R02054,"Los estudiantes alcanzaron dominio más a menudo con problemas reescritos por GPT-4, pero el beneficio varió por contenido",mixto,ne,ne,ne,resumen
+R02075,Análisis conversacional: los candidatos posicionaron su conocimiento frente al de ChatGPT mediante sus prompts y preguntas,no_reporta,cualitativo,ne,categorizacion,resumen
+R02076,ne,no_reporta,cuasi,pre_post,comparacion,resumen
+R02098,"Los docentes se enfocaron en los aspectos epistémicos y teleológicos de la respuesta de ChatGPT, sin decisiones comunicativas",no_reporta,cualitativo,ne,categorizacion,resumen
+R02099,"Comprensión de aritmética avanzada, medidas, geometría y fracciones predijo la comprensión de porcentajes en tutor inteligente",no_reporta,correlacional,ne,correlacion,resumen
+R02104,"Aprendizaje adaptativo personalizado mejoró el rendimiento, la participación y la motivación frente a la enseñanza tradicional",favorable,cuasi,ne,comparacion,resumen
+R02106,Calentamientos generados por LLM con materiales originales y prompt experto superaron a los de docentes expertos,favorable,evaluacion_sistema,ne,comparacion,resumen
+R02108,Subtemas de fracciones se relacionan de forma específica con subtemas de álgebra en un tutor inteligente,no_reporta,correlacional,ne,correlacion,resumen
+R02109,ne,no_reporta,ne,ne,ne,resumen
+R02129,El aprendizaje asistido por IA generativa redujo la ansiedad matemática de estudiantes de sexto grado según pre y postest,favorable,cuasi,pre_post,comparacion,resumen
+R02133,El juego EOQ World Tour mejoró la comprensión de inventarios y la retención frente a métodos tradicionales,favorable,ne,ne,ne,resumen
+R02135,Los LLM mejoraron la comprensión conceptual y clarificaron metodologías; los estudiantes contrastaron resultados con CAS,favorable,mixto,ne,ne,resumen
+R02143,"Con más familiaridad y mejor redacción de prompts, las percepciones sobre GenAI para preguntar se volvieron más positivas",favorable,mixto,longitudinal,categorizacion,resumen
+R02147,"Con ChatGPT, los docentes usaron más mensajes de valor utilitario y los estudiantes reportaron menos aburrimiento",favorable,cuasi,ne,comparacion,resumen
+R02153,ne,no_reporta,experimental,pre_post,comparacion,resumen
+R02172,"Los cuatro bots escribieron una clase de funciones lineales y mostraron conciencia de medios de enseñanza, aunque difirieron",no_reporta,evaluacion_sistema,ne,categorizacion,resumen
+R02174,"Grupo con plataforma móvil de IA superó al control en el postest (15,83 frente a 9,49)",favorable,experimental,ne,comparacion,resumen
+R02185,Enfoque ganador ajustó DeBERTa por ítem; fue el mejor desempeño en calificar automáticamente ítems de matemáticas NAEP,favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R02206,"El 61,54 % de 13 estudiantes entendió las instrucciones y revisó las respuestas de ChatGPT; el resto no lo logró",no_reporta,cualitativo,ne,descriptivo,resumen
+R02215,"Grupo con Photomath mejoró significativamente frente al control (p < 0,001); 82 % reportó más motivación",favorable,mixto,pre_post,comparacion,resumen
+R02232,ConvAI superó al control en orientación a metas de dominio y autoeficacia; las visitas a recursos predijeron cambios motivacionales,mixto,experimental,pre_post,comparacion,resumen
+R02233,"ArtiBos mejoró participación, autoeficacia y motivación para resolver problemas; sin diferencia entre motivaciones intrínseca y extrínseca",mixto,mixto,ne,comparacion,resumen
+R02241,ChatGPT se usó con catorce propósitos en las cinco etapas del plan 5E; requirió prompts bien estructurados,no_reporta,cualitativo,ne,categorizacion,resumen
+R02252,El andamiaje facilitado por ChatGPT mejoró significativamente el desempeño en resolución de problemas matemáticos,favorable,mixto,ne,comparacion,resumen
+R02253,ne,no_reporta,ne,ne,ne,resumen
+R02281,Relaciones marginales pero significativas entre uso del ITS y resultados; escuelas más afluentes usaron más el sistema,favorable,correlacional,ne,correlacion,resumen
+R02288,"Puntajes de prueba subieron en promedio 6,03 puntos tras el juego de aritmética con IA",favorable,cuasi,pre_post,comparacion,resumen
+R02289,"Según la mayoría de 320 estudiantes, ChatGPT redujo la ansiedad y aumentó la confianza en álgebra; el rendimiento se relacionó con facultad y edad",favorable,correlacional,ne,descriptivo;correlacion,resumen
+R02303,Reducción marcada de ansiedad matemática y mejoras en resolución de problemas y razonamiento numérico en séptimo grado,favorable,cuasi,pre_post,comparacion,resumen
+R02310,ne,no_reporta,experimental,ne,ne,resumen
+R02312,El estudio final mostró una mejora significativa de conocimiento con ALTER-Math en pre y postest cuasi-experimental,favorable,mixto,pre_post,comparacion,resumen
+R02347,"ChatGPT tiene limitaciones para generar comandos de GeoGebra, pero ofrece oportunidades para desarrollar habilidades de pensamiento computacional.",mixto,cualitativo,ne,categorizacion,resumen
+R02388,ne,no_reporta,cualitativo,ne,ne,resumen
+R02407,ne,no_reporta,ne,ne,ne,resumen
+R02421,Estudiantes con algoritmo adaptativo tuvieron desempeño significativamente mejor en resolución de problemas y comprensión que el grupo tradicional.,favorable,cuasi,ne,comparacion,resumen
+R02443,"Según las reflexiones, la IA puede aumentar la confianza y la creatividad en la planeación; requiere alineación pedagógica.",favorable,mixto,longitudinal,categorizacion,resumen
+R02446,"La retroalimentación generativa redujo la carga cognitiva, aunque el desempeño en la tarea no difirió significativamente.",mixto,cuasi,ne,comparacion,resumen
+R02456,"Los agentes con énfasis en apertura provocaron más explicaciones; los de extraversión, más expresiones corteses.",mixto,experimental,ne,comparacion,resumen
+R02467,"Los PSTs valoraron bien la pedagogía de ChatGPT, pero menos su exactitud matemática; lecciones repetitivas y centradas en el docente.",desfavorable,cualitativo,ne,ne,resumen
+R02510,Mayor disfrute y menos ansiedad y aburrimiento con Flexi que con el método tradicional; otras emociones no mostraron diferencias favorables.,mixto,cuasi,pre_post,comparacion,resumen
+R02518,ne,no_reporta,mixto,ne,ne,resumen
+R02533,"Los estudiantes usaron ChatGPT sobre todo para respuestas rápidas; pocas consultas mostraron metas, reflexión o exploración.",desfavorable,cualitativo,longitudinal,categorizacion,resumen
+R02706,"Los estudiantes de primaria tuvieron respuestas positivas en utilidad, facilidad, actitud y uso del chatbot RAISA.",favorable,encuesta,transversal,descriptivo,resumen
+R02725,ne,no_reporta,ne,ne,ne,resumen
+R02728,Diferencias estadísticamente significativas en competencia matemática a favor del grupo con MatGPT frente al grupo tradicional.,favorable,cuasi,ne,comparacion,resumen
+R02772,GPT-4o tuvo la mayor tasa de acierto y Gemini la menor; las diferencias fueron significativas solo en versiones de ChatGPT.,mixto,evaluacion_sistema,ne,comparacion,resumen
+R02808,Los PSTs percibieron el chatbot NiCo como motivador y útil para su mirada docente; la usabilidad fue valorada positivamente.,favorable,encuesta,ne,descriptivo,resumen
+R02848,GPT-3.5 rara vez generó mensajes inapropiados y la generación aumentada por recuperación mejoró la calidad de las respuestas.,favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R02865,ne,no_reporta,mixto,ne,ne,resumen
+R02875,Mejora estadísticamente significativa en diagramas jerárquicos y puntaje descriptivamente mayor en el posttest de Van Hiele.,favorable,cuasi,pre_post,comparacion;categorizacion,resumen
+R02944,El grupo experimental mejoró significativamente en problemas auténticos en pruebas pre y post frente al grupo control.,favorable,cuasi,pre_post,comparacion,resumen
+R02957,Mejoras significativas en pensamiento crítico y actitudes hacia las matemáticas en estudiantes expuestos a técnicas de IA.,favorable,cuasi,pre_post,comparacion,resumen
+R03001,ChatGPT produjo respuestas correctas e incorrectas en todas las tareas; alta tasa de respuestas incorrectas de los futuros docentes.,desfavorable,cualitativo,ne,categorizacion,resumen
+R03008,"Los dos estudiantes con necesidades educativas especiales se involucraron, se sintieron seguros, cumplieron objetivos y desarrollaron actitudes positivas.",favorable,cualitativo,ne,ne,resumen
+R03020,Un niño pasó de contar con las varillas a medirlas con la app; en el otro video el cambio no ocurrió.,mixto,cualitativo,ne,ne,resumen
+R03081,Cuatro perfiles de preguntas de docentes en formación; no hubo diferencia en la efectividad de las interacciones entre perfiles.,sin_efecto,cuasi,pre_post,comparacion,resumen
+R03122,Un modelo TCN sobre datos brutos de mirada identificó dificultades matemáticas con precisión cercana al 80 %.,favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R03147,"Tres factores moldean el uso de genAI en demostraciones: concepciones de prueba, de la IA y consideraciones éticas.",no_reporta,cualitativo,ne,categorizacion,resumen
+R03158,Los estudiantes mejoraron su exactitud en derivadas y distinguieron tasas promedio e instantáneas; mayor motivación reportada.,favorable,cualitativo,ne,ne,resumen
+R03178,Aumento de la comprensión conceptual y la autoeficacia en matemáticas con GeoGebra y ChatGPT en aprendizaje colaborativo.,favorable,mixto,pre_post,ne,resumen
+R03256,"Los chatbots generaron evaluaciones tradicionales y no tradicionales, útiles como asistentes para diseñar evaluaciones.",favorable,evaluacion_sistema,ne,ne,resumen
+R03268,"Aumentos de rendimiento en el ITS durante y después de los cierres escolares, más marcados en estudiantes de bajo rendimiento.",favorable,correlacional,longitudinal,comparacion,resumen
+R03322,Problemas generados relevantes para temas de geometría y variados en redacción según la evaluación automática.,favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R03352,Estudiantes con tutores IA mejoraron significativamente en resolución de problemas y aprendizaje personalizado frente al control.,favorable,cuasi,ne,comparacion,resumen
+R03424,ne,no_reporta,cualitativo,ne,ne,resumen
+R03490,Rendimiento significativamente mejor que el semestre anterior y aumento de la motivación en todas las dimensiones.,favorable,cuasi,pre_post,comparacion,resumen
+R03561,"Experiencias previas limitadas con LLM, concepciones erróneas y prompts parcialmente específicos de matemáticas.",no_reporta,cualitativo,ne,categorizacion,resumen
+R03589,ne,no_reporta,cuasi,pre_post,ne,resumen
+R03619,ChatGPT no puede reemplazar al docente; solo en una pequeña parte podría ser un asistente de enseñanza de álgebra lineal.,desfavorable,cualitativo,ne,ne,resumen
+R03678,"Mejoras en la encuesta (2.39 a 3.01), la aprobación (+13.79 %) y el promedio (+15.17 puntos) en la clase experimental.",favorable,cuasi,pre_post,descriptivo,resumen
+R03715,Consejos de ChatGPT puntuaron menos que los de docentes (p < 0.05); ningún evaluador distinguió con precisión los tipos.,desfavorable,evaluacion_sistema,transversal,comparacion;metricas_sistema,resumen
+R03781,"Las explicaciones mejoraron el aprendizaje y las percepciones del sistema, pero no el número de cuestionarios resueltos.",mixto,cuasi,ne,comparacion,resumen
+R03785,ChatGPT falla en razonamiento y demostraciones; se propone un marco de prompts para retroalimentación formativa en álgebra lineal.,desfavorable,evaluacion_sistema,ne,ne,resumen
+R03791,El grupo experimental superó al control en la posprueba (75.631 frente a 66.314 puntos).,favorable,cuasi,pre_post,comparacion,resumen
+R03805,Mejoró la actitud matemática y la capacidad de aprendizaje autodirigido con un sistema adaptativo de IA.,favorable,cuasi,pre_post,ne,resumen
+R03861,Tres expertos revisaron 240 ítems generados; la herramienta produce ítems de alta calidad alineados con el nivel cognitivo.,favorable,evaluacion_sistema,ne,ne,resumen
+R03872,ne,no_reporta,cualitativo,ne,categorizacion,resumen
+R03988,ne,no_reporta,cuasi,pre_post,ne,resumen
+R04001,"Estudiantes mostraron interés, mejoraron su competencia digital y alta satisfacción con los chatbots que crearon.",favorable,encuesta,ne,descriptivo,resumen
+R04040,Estudiantes con VLabs basados en IA tuvieron más motivación por aprender matemáticas que los otros dos grupos.,favorable,experimental,ne,comparacion,resumen
+R04159,Los estudiantes que se unen trabajan intensamente; la mayoría resuelve más de una tarea básica; algunos no leen los problemas.,no_reporta,evaluacion_sistema,ne,descriptivo,resumen
+R04164,ne,no_reporta,evaluacion_sistema,ne,ne,resumen
+R04193,ne,no_reporta,cuasi,pre_post,ne,resumen
+R04348,El rendimiento en el ITS aumentó durante el cierre escolar frente a los mismos periodos de años previos en Austria.,favorable,correlacional,ne,comparacion,resumen
+R04412,"Percepciones positivas de ChatGPT en estudiantes y docentes, pero poca comprensión de geometría y corrección de errores conceptuales.",mixto,cualitativo,ne,categorizacion,resumen
+R04415,Juguete inteligente fácil de usar que involucra a preescolares; potencial efectivo en geometría según un piloto con 14 niños.,favorable,evaluacion_sistema,ne,ne,resumen
+R04430,Combinar explicaciones generadas por LLM con material matemático mejora significativamente el modelo de evaluación automática.,favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R04438,Los textos simplificados con GPT-3 mostraron mejoras de legibilidad en 250 ítems de matemáticas de grados 3 a 5.,favorable,evaluacion_sistema,ne,ne,resumen
+R04480,"El sistema de recomendación eligió escenarios adecuados según el nivel de conocimiento del estudiante, según las pruebas.",favorable,evaluacion_sistema,ne,ne,resumen
+R04502,"Estudiantes que solo usaron ChatGPT rindieron menos que los instruidos por docentes, solos o con ChatGPT.",mixto,mixto,ne,comparacion,resumen
+R04513,Se tipificaron distintos comportamientos de búsqueda de ayuda; jugar con el sistema no siempre resulta útil.,no_reporta,correlacional,ne,ne,resumen
+R04526,"La formación en flexibilidad intra-tarea mejoró la resolución de problemas aritméticos, sobre todo en niñas, en sesiones secuenciales.",favorable,cuasi,pre_post,ne,resumen
+R04709,Estrategias de aprendizaje de matemáticas de nivel medio; deben mejorarse las cognitivas y de gestión de recursos.,no_reporta,evaluacion_sistema,ne,descriptivo,resumen
+R04801,Diferencia estadísticamente significativa en los puntajes del examen a favor del grupo con módulos ALEKS.,favorable,cuasi,ne,comparacion;correlacion,resumen
+R04811,ne,no_reporta,cualitativo,ne,ne,resumen
+R04866,La capacidad meta-afectiva se asoció con mejor aprendizaje; quienes no la mostraban pasaban más de aburrimiento a frustración.,no_reporta,correlacional,pre_post,comparacion,resumen
+R05145,Rendimiento del ITS comparable a la instrucción convencional; el ITS también aumentó la motivación de los estudiantes.,mixto,cuasi,ne,comparacion,resumen
+R05243,Efectos mixtos según conocimientos previos y sin efecto global en el rendimiento del curso de estadística.,mixto,cuasi,ne,correlacion,resumen
+R05334,Estudiantes con materiales basados en juegos tuvieron ganancias de aprendizaje significativamente mayores (media 11.76).,favorable,cuasi,ne,comparacion,resumen
+R05527,ne,no_reporta,evaluacion_sistema,ne,metricas_sistema,resumen
+R05529,Precisión del 98.7 % en resolución de problemas y mejora del 27.8 % en comprensión con explicaciones personalizadas.,favorable,ne,ne,descriptivo,resumen
+R05539,ChatGPT generó currículo con alta demanda cognitiva pero lenguaje inadecuado para la edad; los docentes en formación sobreconfiaron.,desfavorable,cualitativo,ne,ne,resumen
+R05545,ne,no_reporta,cualitativo,ne,ne,resumen
+R05551,"Tareas generadas por ChatGPT mayormente procedimentales, poco exigentes cognitivamente y a veces inexactas o vagas.",desfavorable,cualitativo,ne,ne,resumen
+R05573,Diagnóstico y retroalimentación satisfactorios en comprensión y estrategia; variables en implementación y reflexión de errores.,mixto,evaluacion_sistema,ne,ne,resumen
+R05577,"ChatGPT fue una herramienta valiosa para planear clases: alcance, ideas, explicaciones, actividades y evaluación.",favorable,cualitativo,ne,categorizacion,resumen
+R05582,"Contrario a la hipótesis, ChatGPT no fue uniformemente mejor que Bard y Llama 2 en tareas de tutoría de matemáticas.",sin_efecto,evaluacion_sistema,ne,ne,resumen
+R05613,ne,no_reporta,ne,ne,ne,resumen
+R05618,"Docentes señalaron que la IA mejora la visualización, el aprendizaje adaptativo y el aprendizaje independiente.",favorable,cualitativo,ne,categorizacion,resumen
+R05648,Alta satisfacción estudiantil y respuestas precisas basadas en texto; cerca de 15 % de consultas mostraron pensamiento crítico.,favorable,mixto,ne,ne,resumen
+R05653,La cadena de pensamiento calificó bien el 92 % de las respuestas difíciles y subió la precisión global de 98.7 % a 99.9 %.,favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R05660,ne,no_reporta,ne,ne,ne,resumen
+R05671,Plantear problemas con IA aumentó su conocimiento tecnológico y sobre prompts; conocieron algunas desventajas.,favorable,mixto,ne,ne,resumen
+R05680,Mejora significativa en participación y comprensión de estudiantes con una plataforma basada en GPT-4o.,favorable,ne,ne,ne,resumen
+R05708,ne,no_reporta,ne,ne,ne,resumen
+R05742,Correlación positiva muy fuerte entre el uso de IA y los resultados de aprendizaje de matemáticas.,favorable,correlacional,ne,correlacion,resumen
+R05746,Más del 70 % de las preguntas de los estudiantes fueron de conocimiento conceptual.,no_reporta,evaluacion_sistema,longitudinal,descriptivo,resumen
+R05770,Resultados experimentales muestran efectividad del enfoque como herramienta educativa para estudiantes de quinto grado.,favorable,evaluacion_sistema,ne,ne,resumen
+R05800,ne,no_reporta,cualitativo,ne,ne,resumen
+R05814,"Materiales útiles para entender principios de IA y matrices, que estimularon el pensamiento lógico.",favorable,ne,ne,ne,resumen
+R05900,"La IA permite experiencias personalizadas, mejora la comprensión conceptual y da retroalimentación rápida y precisa.",favorable,cualitativo,ne,categorizacion,resumen
+R05979,"ChatGPT fue muy útil y eficiente para desarrollar materiales, aunque con errores de contexto e imágenes limitadas.",favorable,encuesta,ne,descriptivo,resumen
+R06042,"Las clases con IA estimularon el pensamiento reflexivo, el interés y un efecto positivo en el dominio afectivo.",favorable,ne,ne,ne,resumen
+R06059,Estudiantes expuestos a preguntas de ChatGPT mejoraron y superaron a quienes no; el efecto no fue sesgado por género.,favorable,cuasi,pre_post,comparacion,resumen
+R06060,El grupo con plataforma de IA tuvo más interacción y puntajes posteriores significativamente mayores que el control.,favorable,cuasi,pre_post,comparacion,resumen
+R06074,"Mejoraron la comprensión del contexto, la variabilidad de datos y el análisis crítico de datos.",favorable,cuasi,pre_post,comparacion,resumen
+R06079,Mejoras significativas en rendimiento y motivación en matemáticas con un módulo de IA para estudiantes que memorizan el Corán.,favorable,ne,ne,ne,resumen
+R06103,"GPT-4 generó preguntas y opciones, pero la respuesta correcta suele requerir corrección y edición lingüística.",mixto,evaluacion_sistema,ne,ne,resumen
+R06106,"Pocos estudiantes construyeron objetos en GeoGebra con ChatGPT; la mayoría lo vio útil, aunque requería adaptación.",mixto,mixto,ne,ne,resumen
+R06116,ne,no_reporta,mixto,ne,ne,resumen
+R06158,"Efecto positivo en rendimiento, actitud y aprendizaje autodirigido, medido con pruebas antes y después.",favorable,cuasi,pre_post,ne,resumen
+R06250,MathBERT supera a los mejores métodos previos (1.2–22 %) y a BERT base (2–8 %) en tres tareas,favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R06260,Algunos estudiantes ya dominaban los pasos para resolver problemas con las hojas de trabajo con IA,no_reporta,cualitativo,ne,categorizacion,resumen
+R06651,Estudiantes en aulas con IA superaron a sus pares en precisión al resolver problemas y en comprensión conceptual y compromiso,favorable,mixto,ne,comparacion,resumen
+R06667,TASA logra resultados de aprendizaje superiores y un comportamiento tutorial más adaptativo que los enfoques comparados,favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R06699,ChatGPT ayudó a comprender conceptos y resolver problemas y mejoró el interés y la motivación; surgieron problemas de precisión y dependencia,favorable,cualitativo,longitudinal,categorizacion,resumen
+R06701,ne,no_reporta,evaluacion_sistema,ne,ne,resumen
+R06714,Tras seis meses con IA en secundaria con NEE hubo aumentos notables de compromiso y comprensión y en resultados de examen,favorable,mixto,longitudinal,comparacion,resumen
+R06728,Los análisis de interacciones docente-IA revelaron reacciones y creencias de los docentes sobre la comprensión conceptual,no_reporta,cualitativo,ne,categorizacion,resumen
+R06736,ne,no_reporta,mixto,ne,ne,resumen
+R06769,ne,no_reporta,cualitativo,ne,ne,resumen
+R06771,Los docentes mejoraron significativamente factores de aceptación tecnológica y adopción de ChatGPT según el modelo TAM,favorable,cuasi,pre_post,comparacion,resumen
+R06775,Evaluaciones humanas y automáticas respaldaron los problemas de palabras generados por el sistema MathWiz,favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R06776,ne,no_reporta,evaluacion_sistema,ne,ne,resumen
+R06784,ChatGPT ofreció soluciones creativas y estrategias diversas para retos pedagógicos y matemáticos de formadores de docentes,favorable,cualitativo,ne,categorizacion,resumen
+R06787,El sistema entrega soluciones detalladas y mantiene el flujo de la conversación en la evaluación experimental,favorable,evaluacion_sistema,ne,ne,resumen
+R06801,El grupo que usó ChatGPT tuvo un desempeño significativamente mayor en el examen general que el grupo control,favorable,cuasi,transversal,comparacion,resumen
+R06803,Los estudiantes reportaron interacción constructiva y soluciones compartidas y ganancias en compromiso y motivación y confianza,favorable,cualitativo,ne,ne,resumen
+R06811,La IA mejoró significativamente la motivación y el compromiso y la resolución de problemas de estudiantes con NEE frente a la enseñanza tradicional,favorable,cuasi,ne,comparacion,resumen
+R06815,Docentes y estudiantes consideran que ChatGPT puede aumentar el rendimiento y apoyar el aprendizaje individual,favorable,cualitativo,pre_post,categorizacion,resumen
+R06819,Disminuyeron los puntajes de competencia docente y de ansiedad y aumentó la autoeficacia; ninguno de los cambios fue estadísticamente significativo,sin_efecto,cuasi,pre_post,comparacion,resumen
+R06825,La experiencia con ChatGPT afectó en general las concepciones de los futuros docentes con cambios parciales; surgieron más componentes conceptuales y menos asociaciones,mixto,cualitativo,pre_post,categorizacion,resumen
+R06827,En el aula con courseware de IA surgieron puntos focales por el efecto conjunto de la interacción focalizada y de las tareas matemáticas,no_reporta,cualitativo,ne,categorizacion,resumen
+R06839,La percepción de los estudiantes influyó fuertemente en cómo usaron ChatGPT para aprender cálculo,no_reporta,cualitativo,longitudinal,ne,resumen
+R06862,ne,no_reporta,cualitativo,ne,categorizacion,resumen
+R06869,ne,no_reporta,cualitativo,ne,ne,resumen
+R06885,El contenido LMS con IA fue efectivo en ganancia normalizada frente a la enseñanza tradicional aunque con efectos pequeños,favorable,cuasi,pre_post,comparacion,resumen
+R06896,Un conjunto ponderado de LLM clasificó errores con MAP@3 de 0.68 y superó en 4 a 10 por ciento a los modelos individuales,favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R06897,Los chatbots de IA apoyaron significativamente a los estudiantes en identificar sus fortalezas y limitaciones cognitivas,favorable,cualitativo,ne,ne,resumen
+R06907,El grupo experimental superó significativamente al control en razonamiento matemático y en habilidades de probabilidad,favorable,experimental,ne,comparacion,resumen
+R06910,El uso repetido de ChatGPT al verificar sus respuestas mejoró el pensamiento crítico de futuros docentes,favorable,cuasi,ne,ne,resumen
+R06916,El programa mejoró significativamente el conocimiento de un docente sobre IA en diseño instruccional y aprendizaje adaptativo,favorable,cuasi,pre_post,comparacion,resumen
+R06935,Los chatbots específicos de la materia parecen un complemento prometedor pero los estudiantes necesitan apoyo para usarlos,no_reporta,evaluacion_sistema,ne,ne,resumen
+R06947,La evaluación por rúbricas con LLM mostró fuerte acuerdo con los juicios de expertos,favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R06949,ne,no_reporta,ne,ne,ne,resumen
+R06950,Los estudiantes percibieron de forma positiva la herramienta tecnológica basada en IA en la implementación de campo,favorable,evaluacion_sistema,ne,ne,resumen
+R06957,El uso de ChatGPT se asoció positiva y significativamente con la comprensión conceptual con una contribución de 10.4 por ciento,favorable,cuasi,pre_post,comparacion;correlacion,resumen
+R06977,Los docentes en formación usaron ChatGPT para generar materiales variados y adaptar contenidos; enfrentaron retos de fiabilidad y de interacción estudiantil,no_reporta,cualitativo,ne,categorizacion,resumen
+R06983,El grupo con retroalimentación automática mejoró significativamente en procedimientos matemáticos frente al control,favorable,cuasi,pre_post,comparacion,resumen
+R06984,El grupo con IA educativa mejoró significativamente en comprensión conceptual y motivación frente al grupo de enseñanza tradicional,favorable,cuasi,pre_post,comparacion,resumen
+R06987,Las respuestas de ChatGPT mejoraron la claridad y el desafío de los problemas y su precisión matemática y su vínculo con la realidad,favorable,cualitativo,ne,categorizacion,resumen
+R07004,El medio fue muy válido y práctico y 92.5 por ciento de los estudiantes alcanzó la completitud de aprendizaje; la comprensión subió a categoría alta,favorable,cuasi,pre_post,comparacion;descriptivo,resumen
+R07019,ChatGPT tuvo alta precisión en problemas de examen de matemáticas y desempeño satisfactorio en tareas de nivel medio,favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R07020,ne,no_reporta,evaluacion_sistema,ne,ne,resumen
+R07023,Se confirmó la viabilidad de usar IA generativa para retroalimentación evaluativa con acuerdo con expertos humanos,favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R07033,Photomath da soluciones rápidas con pasos sistemáticos pero explica menos los conceptos; ChatGPT-4o ofrece explicaciones conceptuales más profundas y enfoques alternativos,no_reporta,cualitativo,ne,ne,resumen
+R07047,Los planes de clase con IA fueron significativamente mejores y los estudiantes reportaron más disfrute y motivación; la confianza no cambió de forma significativa,mixto,mixto,ne,comparacion,resumen
+R07053,ne,no_reporta,cualitativo,ne,ne,resumen
+R07055,El taller influyó en la visión inclusiva de los participantes y la IA se vio como herramienta útil para diseñar actividades,favorable,cualitativo,ne,categorizacion,resumen
+R07060,ne,no_reporta,cuasi,ne,comparacion,resumen
+R07061,La mayoría de los estudiantes tuvo dificultades sustanciales para comprender las explicaciones estadísticas de ChatGPT,desfavorable,cuasi,ne,categorizacion,resumen
+R07063,Los docentes en formación crecieron de forma significativa en diseñar lecciones con manipulativos virtuales e IA generativa,favorable,cualitativo,ne,ne,resumen
+R07077,El grupo experimental mejoró significativamente más que el control en comprensión conceptual y progresión de aprendizaje,favorable,cuasi,pre_post,comparacion,resumen
+R07089,El aprendizaje profundo asistido por Mathos AI mejoró significativamente la alfabetización matemática tipo PISA de los estudiantes,favorable,cuasi,pre_post,comparacion,resumen
+R07092,La práctica de mentorear aprendices de IA mejoró significativamente el conocimiento de los futuros docentes,favorable,cuasi,ne,comparacion,resumen
+R07105,Los estudiantes con IA mostraron más interés y mejor rendimiento que el grupo con libros impresos,favorable,cuasi,ne,comparacion,resumen
+R07107,La docente construyó tres tipos de orquestación individual y seis de grupo al diseñar lecciones argumentativas con IA,no_reporta,cualitativo,ne,categorizacion,resumen
+R07116,El grupo experimental con el sistema de IA mejoró significativamente frente al grupo control,favorable,cuasi,ne,comparacion,resumen
+R07122,Los viajes cognitivos con IA mejoraron significativamente el rendimiento y la actitud hacia las matemáticas,favorable,cuasi,pre_post,comparacion,resumen
+R07123,Docentes vieron el ITS como apoyo pedagógico para organizar la instrucción; señalaron límites: poca interacción emocional y dificultad con el pensamiento de orden superior,mixto,cualitativo,ne,categorizacion,resumen
+R07131,Los estudiantes que usaron ChatGPT resolvieron mejor los problemas de orden superior que el grupo control,favorable,cuasi,transversal,comparacion,resumen
+R07136,Los modelos diagnosticaron con baja precisión los errores de cálculo y con precisión relativamente alta los errores en problemas verbales,mixto,evaluacion_sistema,ne,metricas_sistema,resumen
+R07144,Los docentes mostraron mejora significativa de habilidades y 80 por ciento aplicó la capacitación para crear recursos con IA,favorable,ne,ne,descriptivo,resumen
+R07145,ChatGPT generó muchos problemas con alta fluidez pero repite contenido y necesita supervisión experta,mixto,evaluacion_sistema,ne,ne,resumen
+R07159,El entorno con IA cambió el razonamiento de los estudiantes sobre la media aritmética hacia propiedades y relaciones,favorable,cualitativo,ne,categorizacion,resumen
+R07160,Mejoraron significativamente el interés y la volición y el reconocimiento de valor pero no la confianza,mixto,cuasi,pre_post,comparacion,resumen
+R07180,Futuros docentes de matemáticas mejoraron significativamente en todos los subdominios del TPACK tras el campamento con microenseñanza y IA,favorable,cuasi,pre_post,comparacion,resumen
+R07194,El 77 por ciento de 80 estudiantes de SMK demostró comprender el uso de IA en el aprendizaje de matemáticas,favorable,ne,ne,descriptivo,resumen
+R07200,Las calificaciones de GPT-4.1 cambiaron el nivel promedio y la estructura de correlación de las evaluaciones de los modelos,no_reporta,evaluacion_sistema,ne,comparacion;correlacion,resumen
+R07209,La hoja electrónica con ChatGPT fue válida (94.27 por ciento) y práctica (84.21 por ciento),no_reporta,cuasi,ne,comparacion;descriptivo,resumen
+R07215,La clase con etnomatemáticas e IA superó a la de control en pensamiento crítico y en ganancia normalizada,favorable,cuasi,pre_post,comparacion,resumen
+R07219,Una estrategia híbrida de prompts con ChatGPT-4o se implementó con éxito y permitió generar tareas de matemáticas para 5.º grado,favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R07240,ne,no_reporta,correlacional,ne,correlacion,resumen
+R07275,El grupo con ChatGPT tuvo mayor precisión que el grupo tradicional sin diferencias en tiempo de resolución,mixto,experimental,transversal,comparacion;correlacion,resumen
+R07279,ChatGPT 4.0 comete errores sustanciales y omite errores de los estudiantes; su análisis y función motivacional son buenos,mixto,evaluacion_sistema,ne,ne,resumen
+R07288,Si el uso de la IA se alinea con tareas de interpretación y argumentación puede cumplir un papel formativo en razonamiento proporcional,favorable,cualitativo,ne,ne,resumen
+R07293,El modelo impulsado por IA mejoró significativamente la precisión de la enseñanza y los resultados de competencia de los estudiantes,favorable,ne,ne,ne,resumen
+R07296,El modelo de enseñanza con IA mejoró significativamente el dominio de probabilidad y estadística y la iniciativa de aprendizaje,favorable,ne,ne,ne,resumen
+R07300,Docentes aumentaron 8.66 por ciento en DeepSeek y 14.7 por ciento en Canva; la prueba t pareada fue significativa,favorable,cuasi,pre_post,comparacion;descriptivo,resumen
+R07313,ChatGPT resolvió muy bien problemas de estadística de pregrado y puede promover aprendizaje autodirigido; también se identificaron errores y dependencia excesiva,favorable,evaluacion_sistema,ne,ne,resumen
+R07330,Los libros digitales con IA diferenciaron problemas por nivel pero repitieron los mismos problemas dentro de cada nivel,mixto,evaluacion_sistema,ne,categorizacion;descriptivo,resumen
+R07332,Los estudiantes mostraron alto compromiso especialmente al crear música e imágenes con IA,favorable,encuesta,transversal,descriptivo,resumen
+R07336,La estrategia con Question.AI mejoró significativamente el desempeño frente a la instrucción directa y los estudiantes la valoraron como eficiente,favorable,mixto,pre_post,comparacion;categorizacion,resumen
+R07340,El texto a voz y los manipuladores visuales ayudaron a dos estudiantes con dislexia a interpretar y clasificar problemas y a inferir pasos,favorable,cualitativo,ne,categorizacion,resumen
+R07344,La retroalimentación detallada generada por IA mejoró más los puntajes de cuestionarios que la retroalimentación solo de corrección con diferencia significativa,favorable,experimental,longitudinal,comparacion,resumen
+R07375,El sistema mejoró significativamente la comprensión conceptual y los procedimientos frente al grupo control en Números y Álgebra,favorable,experimental,pre_post,comparacion,resumen
+R07382,La creación de prompts con IA puede contribuir a la comprensión de enunciados de problemas y a su resolución en el aula,favorable,cualitativo,ne,ne,resumen
+R07384,El grupo con instrucción asistida por IA mejoró significativamente en rendimiento y motivación frente al control,favorable,cuasi,pre_post,comparacion,resumen
+R07394,El uso de IA sin acompañamiento no contribuye al autorreconocimiento de estudiantes del campo y perpetúa ideas de sumisión,desfavorable,cualitativo,ne,ne,resumen
+R07401,El medio SAFINAH obtuvo validez superior a 88 por ciento según tres expertos,no_reporta,ne,ne,descriptivo,resumen
+R07405,ChatGPT construyó sobre todo representaciones verbales y algebraicas y en algunas partes sus transformaciones fueron erróneas,mixto,cualitativo,ne,categorizacion,resumen
+R07406,El medio tuvo validez media de 3.78 y practicidad media de 3.75 según expertos y observación en el aula,no_reporta,cuasi,pre_post,ne,resumen
+R07409,La aplicación de IA mejoró eficazmente la conciencia de problemas y el razonamiento lógico y el pensamiento creativo,favorable,ne,ne,ne,resumen
+R07419,ChatGPT no mejoró significativamente el rendimiento en conceptos de número; los estudiantes percibieron beneficios en eficiencia y comprensión,mixto,mixto,ne,comparacion,resumen
+R07431,ne,no_reporta,cuasi,pre_post,ne,resumen
+R07436,Futuros docentes encontraron útil ChatGPT para adaptar el lenguaje de problemas y notaron límites en el contenido y los visuales,mixto,cualitativo,ne,ne,resumen
+R07440,El enfoque realista con IA mejoró el razonamiento matemático con medias de 75.2 y 87.0 y completitud de 92 y 100 por ciento,favorable,cuasi,longitudinal,descriptivo,resumen
+R07469,Los estudiantes con IA no superaron a quienes aprendieron sin IA y la retención fue mayor sin IA,desfavorable,experimental,pre_post,comparacion,resumen
+R07478,La IA apoyó a los estudiantes en comprender problemas y planear y ejecutar estrategias de demostración por inducción y revisar su razonamiento,favorable,cualitativo,ne,ne,resumen
+R07486,Se propuso una trayectoria de aprendizaje STEM asistida por IA con cuatro actividades para futuros docentes,no_reporta,cualitativo,ne,categorizacion,resumen
+R07493,Solo 28 por ciento de los participantes ajustó el prompt y usó la IA de forma crítica y eficaz,no_reporta,mixto,ne,descriptivo,resumen
+R07496,"Juego de laberinto con IA: validez 82 % (muy válido) y practicidad 85,6 % (muy práctico).",no_reporta,ne,ne,descriptivo,resumen
+R07506,"Con ChatGPT, los estudiantes comprendieron campo de direcciones y comportamiento cualitativo de soluciones de EDO.",favorable,cualitativo,ne,categorizacion,resumen
+R07509,La IA responde útilmente cuando se especifican contextos educativos; los educadores buscan evaluación y demanda cognitiva.,mixto,cualitativo,ne,categorizacion,resumen
+R07527,ne,no_reporta,evaluacion_sistema,ne,ne,resumen
+R07529,"Sistema adaptativo con RL: aumento de 28 % en dominio (p<0,001) y reducción de 63 % en brechas de equidad.",favorable,ne,longitudinal,comparacion,resumen
+R07532,El grupo con ChatGPT superó al control en razonamiento geométrico; hubo correlación entre ansiedad y estilos cognitivos.,favorable,ne,ne,comparacion;correlacion,resumen
+R07621,"Módulos electrónicos con IA mejoraron la disposición matemática frente al control (p<0,05).",favorable,cuasi,ne,comparacion,resumen
+R07623,"Árbol de decisión clasificó preguntas con 71,33 % de precisión (F1 80,02 %); Q-learning logró 65,96 % de éxito.",no_reporta,evaluacion_sistema,ne,metricas_sistema,resumen
+R07645,ne,no_reporta,cuasi,pre_post,ne,resumen
+R07688,Videotutoriales de derivadas con IA: el grupo experimental mostró mayor comprensión y aplicación.,favorable,cuasi,ne,ne,resumen
+R07704,"Cuatro temas sobre rol docente, aprendizaje adaptativo y razonamiento con IA generativa.",no_reporta,cualitativo,ne,categorizacion,resumen
+R07715,"La IA aumentó la participación estudiantil y la resolución de problemas, según el programa comunitario.",favorable,ne,ne,ne,resumen
+R07719,Tres estilos de interacción docente-ChatGPT; la valoración estudiantil de los problemas varió por estilo.,mixto,cualitativo,ne,categorizacion,resumen
+R07729,66 % de participantes con discapacidad visual halló incompatibilidad entre notación de IA y lectores de pantalla.,desfavorable,mixto,ne,descriptivo;comparacion,resumen
+R07732,"Docentes en formación vieron el aprendizaje en museos como atractivo, pero poco específico en su diseño inicial.",no_reporta,cualitativo,ne,categorizacion,resumen
+R07734,ne,no_reporta,cualitativo,ne,categorizacion,resumen
+R07738,ne,no_reporta,cuasi,pre_post,ne,resumen
+R07742,"Acuerdo humano-LLM moderado (kappa 0,52–0,60); acuerdo entre modelos mayor (kappa 0,76–0,78).",no_reporta,evaluacion_sistema,ne,metricas_sistema,resumen
+R07744,Docentes tradujeron objetivos curriculares en prompts y refinaron recursos digitales mediante diseño iterativo.,no_reporta,cualitativo,ne,categorizacion,resumen
+R07757,"El ITS con LLM redujo la ansiedad matemática y mejoró el aprendizaje, sin diferencias entre condiciones.",mixto,ne,ne,comparacion,resumen
+R07760,La IA se integró sobre todo en fases de desarrollo y consolidación; surgieron tres tipos de diseño.,no_reporta,cualitativo,ne,categorizacion,resumen
+R07765,Par experto-par mejoró el desempeño posterior sin ayuda; el par especializado conservó más diversidad de ideas.,mixto,experimental,ne,comparacion,resumen
+R07785,ne,no_reporta,cuasi,pre_post,comparacion,resumen
+R07802,"La discrepancia entre docentes bajó tras la consulta (9,04 a 6,82 puntos); la IA difirió de los docentes.",no_reporta,evaluacion_sistema,pre_post,descriptivo;metricas_sistema,resumen
+R07808,"Análisis temático: dos patrones de interacción con el chatbot, iterativo y lineal.",no_reporta,cualitativo,ne,categorizacion,resumen
+R07813,Puntaje de geometría subió de 58 a 80 con etnomatemática e IA generativa (significativo).,favorable,mixto,pre_post,comparacion;descriptivo,resumen
+R07835,"Marco de pensamiento geométrico con cinco dimensiones interrelacionadas, surgido de diálogos con ChatGPT.",no_reporta,cualitativo,ne,categorizacion,resumen
+R07837,Agentes LLM coinciden razonablemente con calificadores humanos; el sistema agéntico es más consistente.,mixto,evaluacion_sistema,ne,metricas_sistema,resumen
+R07843,"Todos los sistemas resolvieron bien los problemas; difirieron en organización, claridad y rigor.",no_reporta,evaluacion_sistema,ne,ne,resumen
+R07844,"El grupo con IA superó al control en resolución de problemas (p=0,016) y motivación cognitiva (p=0,028).",favorable,cuasi,ne,comparacion,resumen
+R07854,"Uso de Khanmigo predijo calificaciones tras controlar GPA y sección; más chats en grupo experimental (p<0,05).",favorable,cuasi,ne,comparacion;correlacion,resumen
+R07858,La mayoría de estudiantes tuvo actitud positiva hacia Tutorbot; señalaron confusión y falta de aprendizaje.,no_reporta,encuesta,transversal,descriptivo,resumen
+R07868,ChatGPT superó a Gemini y DeepSeek en contenido y diferenciación según seis docentes; Gemini fue equilibrado.,no_reporta,cualitativo,ne,categorizacion,resumen
+R07869,Prompts de futuros docentes muy variados; la mayoría escribió la tarea completa como consigna.,no_reporta,cualitativo,ne,categorizacion,resumen
+R07872,Sin guía el modelo casi no verificó sus respuestas; con prompt estructurado la verificación apareció en todas las tareas.,favorable,evaluacion_sistema,ne,descriptivo,resumen
+R07877,ne,no_reporta,evaluacion_sistema,ne,ne,resumen
+R07879,"IA generativa amplió comparaciones, hizo visibles errores y fortaleció el juicio docente, con criterios pedagógicos.",favorable,cualitativo,ne,categorizacion,resumen
+R07880,ChatGPT puede potenciar pensamiento crítico y razonamiento como tutor; limitaciones de ChatGPT-3.5.,favorable,cualitativo,ne,categorizacion,resumen
+R07887,Los 55 docentes mejoraron su comprensión de IA y aprendizaje profundo; más de 90 % halló útiles los materiales.,no_reporta,ne,ne,descriptivo,resumen
+R07893,Estudiantes con aprendizaje adaptativo con IA tuvieron mayores ganancias conceptuales y de compromiso.,favorable,cuasi,pre_post,comparacion,resumen
+R07898,"Grupo experimental superó al control en postest (84,83 frente a 78,14) y en interacción en clase.",favorable,cuasi,ne,comparacion,resumen
+R07900,HAICL superó a instrucción tradicional y LLM-AL en razonamiento y pensamiento crítico (ANOVA significativo).,favorable,cuasi,pre_post,comparacion;correlacion,resumen
+R07915,"Puntaje de resolución de problemas subió de 33,13 a 80,80 con chatbot IA (p<0,001).",favorable,cuasi,pre_post,comparacion,resumen
+R07916,Medios de aprendizaje con IA mejoraron significativamente el logro aritmético de segundo grado.,favorable,cuasi,pre_post,comparacion,resumen
+R07921,STEPwise ayudó a docentes y estudiantes a localizar fallas de razonamiento en resolución de problemas.,favorable,evaluacion_sistema,ne,ne,resumen
+R07923,"Medio con GeoGebra e IA: validez alta (87,86 % contenido), práctica alta y efectividad significativa.",favorable,ne,ne,ne,resumen
+R07940,"La aceptación de IA generativa cambió significativamente a lo largo de 12 semanas (p<0,001).",no_reporta,mixto,longitudinal,comparacion,resumen
+R07955,Sistemas de tutoría inteligente mostraron potencial para personalizar la enseñanza y seguir el desempeño.,no_reporta,cualitativo,ne,categorizacion,resumen
+R07956,"Grupo con ChatGPT tuvo postest significativamente mayor, aunque no prueba ganancias independientes.",favorable,experimental,pre_post,comparacion;categorizacion,resumen
+R07960,"Según el autor, desempeño, compromiso y confianza de 240 estudiantes mejoraron con el modelo personalizado.",favorable,ne,longitudinal,descriptivo,resumen
+R07965,"El ecosistema influyó positivamente en compromiso (beta=0,62) y aprendizaje adaptativo (beta=0,58).",favorable,evaluacion_sistema,ne,correlacion,resumen
+R07990,Aumentaron participación y comprensión conceptual de probabilidad con GenAI; mejoras metacognitivas.,favorable,cualitativo,ne,categorizacion,resumen
+R07994,ne,no_reporta,cualitativo,ne,ne,resumen
+R08000,"Cinco dimensiones éticas percibidas por estudiantes: integridad, equidad, transparencia, privacidad y responsabilidad.",no_reporta,cualitativo,ne,categorizacion,resumen
+R08027,Puntajes de logro subieron significativamente entre sesiones con IA; tamaño de efecto medio o superior.,favorable,cuasi,longitudinal,comparacion,resumen
+R08028,Las entregas finales se mantuvieron cerca del resultado del LLM; las estructuras de prompt variaron.,no_reporta,cualitativo,ne,categorizacion,resumen
+R08037,ne,no_reporta,cuasi,pre_post,ne,resumen
+R08038,ne,no_reporta,cuasi,pre_post,ne,resumen
+R08039,Prueba t mostró diferencia estadísticamente significativa en rendimiento con MatGPT frente al control.,favorable,experimental,pre_post,comparacion,resumen
+R08042,"Grupo con IA mejoró 56,4 % en postest frente a 27,1 % del control (p=0,003).",favorable,experimental,pre_post,comparacion,resumen
+R08045,Estudiantes con video-chatbots IA superaron al método convencional en logro estadístico.,favorable,cuasi,ne,comparacion,resumen
+R08048,"Clase con IA superó al control en independencia de aprendizaje y pensamiento crítico (p<0,001).",favorable,cuasi,pre_post,comparacion,resumen
+R08060,"83,3 % de unidades de retroalimentación llegaron al nivel máximo de adaptación; no implica mejora causada por IA.",no_reporta,cualitativo,ne,descriptivo,resumen
+R08061,Sin entrenamiento el chatbot activó sobre todo orientación; con prompt estructurado se activaron todas las actividades.,favorable,cualitativo,ne,categorizacion,resumen
+R08065,"Video animado con GeoGebra e IA: validez 90 % y practicidad 89,11 % (muy válido y muy práctico).",no_reporta,ne,ne,descriptivo,resumen
+R08073,Estudiantes con instrucción personalizada con IA lograron mayor compromiso y puntajes que pares tradicionales.,favorable,cuasi,ne,comparacion,resumen
+R08074,"40 diálogos simulados con IA alcanzaron índice socrático medio de 81,1 %; 65 % altamente socráticos.",no_reporta,evaluacion_sistema,ne,descriptivo,resumen
+R08095,El modelo AIGC-STEAM promueve la comprensión de estudiantes según análisis cuantitativos y cualitativos.,favorable,ne,ne,ne,resumen
+R08096,Diseño con ChatGPT y Polypad aumentó significativamente la comprensión conceptual de fracciones.,favorable,cuasi,pre_post,comparacion,resumen
+R08115,"Pensamiento crítico, colaboración y autorregulación mejoraron entre ciclos; más de 90 % alcanzó metas.",favorable,ne,ne,descriptivo,resumen
+R08126,"Competencia docente en IA subió de 59,11 a 83,89 puntos tras capacitación (d=7,22).",favorable,cuasi,pre_post,comparacion;descriptivo,resumen
+R08130,La mayoría produjo prompts consistentes; se detectaron alucinaciones sobre alineación curricular y tiempos.,no_reporta,cualitativo,ne,categorizacion,resumen
+R08132,"Grupo con GenAI andamiado superó al no andamiado en diseño instruccional, autorregulación y pensamiento crítico.",favorable,cuasi,pre_post,comparacion,resumen
+R08142,"Reflexiones: la IA ayudó a planificar contenidos, generar ideas y aumentar la eficiencia de las lecciones.",no_reporta,cualitativo,ne,categorizacion,resumen
+R08143,"Clase con aprendizaje cooperativo digital e IA tuvo logro ajustado mayor en 2,85 puntos (p<0,001).",favorable,experimental,pre_post,comparacion,resumen
+R08145,"Competencias de modelación variaron según dificultad; el apoyo de ChatGPT fue explicativo, directivo y de retroalimentación.",no_reporta,cualitativo,ne,categorizacion,resumen
+R08146,"Condición integrada con chatbots se asoció a mejor desempeño (ganancia 8,60 frente a 5,46 puntos).",favorable,cuasi,pre_post,comparacion,resumen
+R08155,"Medio con GeoGebra e IA: validez alta (87,86 % contenido), práctica alta y efectividad significativa.",favorable,ne,ne,ne,resumen
+R08160,"Se propone IA-TDC con cinco dimensiones; la IA funcionó como mediadora, tarea específica o revisora.",no_reporta,cualitativo,ne,categorizacion,resumen
+R08170,Expertos validaron Calcyon con fuerte validez de contenido (Aiken V); piloto con 11 estudiantes.,no_reporta,ne,ne,descriptivo,resumen
+R08177,Encuesta: correlación positiva entre uso de herramientas IA y resultados en examen.,favorable,correlacional,transversal,correlacion,resumen
+R08181,"Mejoras significativas en comprensión, pensamiento computacional y preparación tecnológica tras GeoGebra con IA.",favorable,cuasi,pre_post,comparacion,resumen
+R08188,Cambios positivos en tres ítems de preparación al curso; intervalos de efecto excluyen cero.,favorable,cuasi,longitudinal,comparacion,resumen
+R08190,Estudiantes crearon sus propias salvaguardas de uso de IA y prácticas estratégicas de prompting.,no_reporta,cualitativo,ne,categorizacion,resumen
+R08198,Algoritmos eficaces en procedimiento pero generan dependencia; Gemini favoreció la autodescubierta matemática.,mixto,mixto,ne,metricas_sistema;categorizacion,resumen
+R08199,Propone capa pedagógica sobre LLM con cuatro niveles de prompt para tutoría de matemáticas.,no_reporta,evaluacion_sistema,ne,metricas_sistema,resumen
+R08200,Medios interactivos vistos como atractivos para trigonometría; confusión con la tangente.,no_reporta,cualitativo,ne,categorizacion;descriptivo,resumen
+R08213,"Grupo con IA socrática superó al tradicional en resolución de problemas (F=28,76; p<0,001).",favorable,cuasi,pre_post,comparacion,resumen
+R08235,Poca proactividad epistémica; el cambio dentro del chat predijo rendimiento sin IA.,no_reporta,correlacional,ne,correlacion;categorizacion,resumen
+R08238,Mejoras significativas en graficar funciones racionales tras intervención IA con GeoGebra.,favorable,cuasi,pre_post,comparacion,resumen
+R08239,El aprendizaje asistido por IA tuvo efecto positivo y significativo en resolución de problemas de primaria.,favorable,cuasi,ne,comparacion;descriptivo,resumen
+R08240,Expertos percibieron al agente IA como par cuando no juzgaba y mostraba imperfección; el exceso de instrucción lo alejó.,no_reporta,cualitativo,ne,categorizacion,resumen
+R08243,"Modelo 8B con 5 épocas logró 93,65 % de precisión en pistas de tutoría; calificación 0,946.",no_reporta,evaluacion_sistema,ne,metricas_sistema,resumen
+R08256,"IDCL con ChatGPT superó a enseñanza convencional en actitud hacia el cálculo (p<0,001).",favorable,cuasi,pre_post,comparacion,resumen
+R08257,"Descriptivamente, las interacciones mostraron poca regulación explícita y sobre todo solicitudes.",no_reporta,correlacional,pre_post,descriptivo;correlacion,resumen
+R08258,Tres de cuatro actividades generadas por IA alcanzaron calidad alta; ChatGPT-R obtuvo 15 de 24.,no_reporta,evaluacion_sistema,ne,descriptivo,resumen
+R08272,"Validación de expertos promedió 85,5 % (muy válido); efectividad medida con pretest-postest.",no_reporta,cuasi,pre_post,ne,resumen
+R08276,"Intenciones de uso se mantuvieron altas, riesgos percibidos aumentaron y la comodidad digital subió levemente.",mixto,cuasi,pre_post,descriptivo,resumen
+R08277,Modelo de evaluación con IA muy válido y 25–30 % más consistencia entre docentes.,favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R08280,"Chatbot con Mistral: validación 91,11 %, práctica 84,42 %; 84 % de estudiantes alcanzó dominio.",no_reporta,ne,ne,descriptivo,resumen
+R08283,El aprendizaje adaptativo con IA tuvo efecto positivo y significativo en la motivación matemática de primaria.,favorable,cuasi,pre_post,comparacion;descriptivo,resumen
+R08287,La efectividad de las herramientas de IA depende del tipo de contenido matemático; la combinación gráfica con asistente fue la más efectiva.,mixto,cuasi,ne,comparacion;categorizacion,resumen
+R08304,ChatGPT fue más preciso y coherente en el problema de menor complejidad; el problema complejo tuvo 7 % de respuestas inexactas.,mixto,cualitativo,ne,descriptivo,resumen
+R08309,Estudiantes con alta autorregulación resolvieron mejor problemas matemáticos que los de media y baja autorregulación.,no_reporta,encuesta,ne,descriptivo,resumen
+R08315,"Siete formas de experimentar la IA en el desarrollo de juegos matemáticos, según reflexiones escritas de docentes en formación.",no_reporta,cualitativo,ne,categorizacion;descriptivo,resumen
+R08316,"El uso socrático de la IA generativa como tutor emergió solo en condiciones específicas, con mediación docente.",no_reporta,mixto,ne,categorizacion,resumen
+R08347,"Materiales con IA alcanzaron validez 89,13 %, practicidad 95,25 % y efectividad 95,4 %; pensamiento crítico muy alto.",favorable,cuasi,pre_post,descriptivo,resumen
+R08356,"Tras la intervención con IA mejoraron significativamente la autorregulación en monitoreo, reflexión, motivación y autonomía.",favorable,mixto,pre_post,comparacion;categorizacion,resumen
+R08363,El chatbot FACTY dio sobre todo retroalimentación de proceso; un estudiante mejoró mucho y otro avanzó poco.,mixto,cualitativo,pre_post,categorizacion,resumen
+R08370,"Con orientación pedagógica, la IA generativa favoreció análisis, validación y problematización en Geometría Espacial.",favorable,cualitativo,ne,categorizacion,resumen
+R08372,"La red bayesiana mejoró el razonamiento probabilístico, con aumento significativo del postest frente al pretest.",favorable,cuasi,pre_post,comparacion,resumen
+R08378,"Según estudiantes, la IA ayudó a la resiliencia matemática con retroalimentación inmediata y entornos emocionalmente seguros.",favorable,cualitativo,ne,categorizacion,resumen
+R08379,Los VLM muestran diferencias medibles de adaptividad entre modelos según la rúbrica propuesta por el estudio.,no_reporta,evaluacion_sistema,ne,metricas_sistema,resumen
+R08383,"La asistencia genérica de LLM dio explicaciones útiles, pero no apoyó de forma consistente la tutoría dirigida por padres.",mixto,evaluacion_sistema,ne,ne,resumen
+R08385,"Aumento significativo del pensamiento crítico matemático tras la intervención con IA, con ganancia normalizada de 73 %.",favorable,mixto,pre_post,comparacion,resumen
+R08390,"Las puntuaciones de calidad de las tareas mejoraron de v1 a v3, sobre todo en alineación de la evaluación.",favorable,mixto,ne,comparacion,resumen
+R08398,"Las actividades de IA, las apps digitales y los ejemplos culturales se implementaron por separado, sin integrarse.",no_reporta,cualitativo,ne,categorizacion;descriptivo,resumen
+R08407,Los LLM concordaron poco con docentes expertos al evaluar competencias; el modelo de 70B no tuvo concordancia.,desfavorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R08415,"Estudiantes con tutor GenAI integrado a ITS rindieron mejor que con ITS solo, sobre todo los de bajo nivel.",favorable,cuasi,longitudinal,comparacion;categorizacion,resumen
+R08417,"Sin mediación docente, la IA generó explicaciones difíciles de comprender por la complejidad textual de las respuestas.",desfavorable,cualitativo,ne,categorizacion,resumen
+R08418,El 86 % de los estudiantes redujo su ansiedad matemática y la confianza subió de 66 % a 86 %.,favorable,cuasi,pre_post,descriptivo,resumen
+R08425,Validación de expertos del juego educativo con IA; el resumen no informa el resultado del ensayo con 25 estudiantes.,no_reporta,cuasi,pre_post,ne,resumen
+R08434,"La IA fue eficaz para explicaciones paso a paso, pero limitada en representación visual y notación matemática.",mixto,cualitativo,ne,categorizacion;descriptivo,resumen
+R08435,"El mejor desempeño fue GPT→Claude en la fase 1 y Claude→GPT en la fase 2, según evaluación de expertos humanos.",favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R08437,Estudiantes con docentes capacitados superaron al grupo control en ganancias de aprendizaje matemático.,favorable,experimental,pre_post,comparacion,resumen
+R08459,ne,no_reporta,evaluacion_sistema,ne,ne,resumen
+R08471,ne,no_reporta,cuasi,pre_post,ne,resumen
+R08481,"Hoja digital muy válida (95,55 %) y muy práctica (89,7 %); el resumen corta el resultado de eficacia.",no_reporta,cuasi,pre_post,comparacion;descriptivo,resumen
+R08483,"Elevada aceptación de la plataforma con IA por los participantes, especialmente en engagement y comprensión percibida.",no_reporta,evaluacion_sistema,ne,ne,resumen
+R08496,El grupo con PhysMath-AI obtuvo puntaje postest significativamente mayor que el grupo control.,favorable,cuasi,pre_post,comparacion,resumen
+R08506,ne,no_reporta,cuasi,pre_post,comparacion,resumen
+R08507,ne,no_reporta,evaluacion_sistema,ne,ne,resumen
+R08520,"Módulo muy válido (88,4 %) y muy práctico (91,2 % docentes; 89,7 % estudiantes); aumentó la comprensión matemática.",favorable,mixto,pre_post,comparacion;descriptivo,resumen
+R08552,La retroalimentación visual de la IA generó resistencia material y un significado de cuartiles en dos estudiantes.,no_reporta,cualitativo,ne,categorizacion,resumen
+R08553,"Estudiantes con dibujos animados y cuentos con IA mejoraron de forma significativa en rendimiento, asistencia e interés.",favorable,cuasi,ne,comparacion,resumen
+R08554,"Mejora significativa del pensamiento crítico matemático tras la intervención con IA, con ganancia normalizada de 73 %.",favorable,mixto,pre_post,comparacion,resumen
+R08557,Asistencia del 96 % y 84 % de habilidad en uso de IA en docentes; el resumen corta los demás resultados.,no_reporta,ne,ne,descriptivo,resumen
+R08569,El programa de capacitación en IA tuvo impacto significativo en la efectividad de la instrucción matemática de docentes.,favorable,cuasi,ne,comparacion,resumen
+R08586,El uso de herramientas de IA mejoró el logro computacional matemático de futuros docentes.,favorable,cuasi,pre_post,descriptivo;comparacion,resumen
+R08597,"El grupo con ChatGPT y descubrimiento obtuvo postest significativamente mayor que el control (d = 1,24).",favorable,cuasi,pre_post,comparacion,resumen
+R08598,"Validez de 0,89 del módulo con IA; el resumen corta antes del resultado de comprensión conceptual.",no_reporta,cuasi,pre_post,ne,resumen
+R08613,Índices de apoyo de IA y metacognición se mantuvieron altos (cerca de 4/5) y clima emocional de apoyo.,favorable,encuesta,ne,descriptivo,resumen
+R08616,ne,no_reporta,cuasi,pre_post,ne,resumen
+R08636,"La IA ayudó a construir ideas matemáticas y estrategias de solución, según análisis temático de estudiantes.",favorable,cualitativo,ne,categorizacion,resumen
+R08638,"Ganancias significativas en competencia matemática frente al control (ANCOVA), con practicidad de 96,13 %.",favorable,cuasi,pre_post,comparacion,resumen
+R08641,"El uso de ChatGPT puede ampliar el pensamiento crítico-reflexivo y fortalecer el letramento matemático, con docencia activa.",favorable,cualitativo,ne,categorizacion,resumen
+R08662,"Cuatro temas: IA como apoyo, comprensión estadística asistida, riesgos de IA y responsabilidad humana.",no_reporta,mixto,ne,categorizacion;descriptivo,resumen
+R08681,Mejora estadísticamente significativa en velocidad de cálculo tras el juego con IA y retroalimentación.,favorable,cuasi,pre_post,comparacion;categorizacion,resumen
+R08683,"Resolución de problemas mejoró 56,1 % frente a la línea base; pensamiento lógico subió 75,8 % en diez semanas.",favorable,cuasi,longitudinal,comparacion;descriptivo,resumen
+R08689,Se desarrolló y validó un instrumento de cuatro dimensiones para medir la efectividad percibida del curso con IA.,no_reporta,encuesta,ne,ne,resumen
+R08699,"Diferencias significativas de desempeño; la IA fue más precisa, rápida y consistente que los estudiantes en tareas.",favorable,cuasi,pre_post,comparacion;correlacion,resumen
+R08710,El grupo con pedagogía transformadora con IA superó al control en resolución de problemas matemáticos.,favorable,cuasi,longitudinal,comparacion;correlacion,resumen
+R08754,Futuros docentes percibieron que ChatGPT apoyó su análisis y sus respuestas al pensamiento de estudiantes de primaria.,favorable,cualitativo,ne,categorizacion,resumen
+R08755,La plataforma adaptativa con IA mejoró el rendimiento en funciones matemáticas según el factor de Bayes.,favorable,cuasi,pre_post,comparacion,resumen
+R08757,"Estudiantes pasaron del escepticismo al uso estratégico de la IA generativa, con vigilancia epistémica y emociones ambivalentes.",no_reporta,cualitativo,ne,categorizacion,resumen
+R08765,La IA generativa puede favorecer comprensión conceptual y alfabetización digital si se integra con diseño didáctico.,favorable,cualitativo,ne,categorizacion,resumen
+R08776,"Tres capas de prompt produjeron comportamiento estable de descubrimiento guiado en álgebra, estadística, geometría y teoría de números.",favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R08794,ne,no_reporta,experimental,pre_post,ne,resumen
+R08820,"El grupo con diálogo con IA superó al de comparación en razonamiento matemático (d = 1,62).",favorable,cuasi,pre_post,comparacion;categorizacion,resumen
+R08846,"Las herramientas de IA mejoraron tareas de baja demanda en 64 % de los casos, con éxito entre 33 % y 88 %.",mixto,evaluacion_sistema,ne,metricas_sistema,resumen
+R08857,"El modelo SAVIR superó al control en razonamiento matemático (t = 2,813; p = 0,007).",favorable,cuasi,ne,comparacion,resumen
+R08858,"El juego Canva IA con aprendizaje profundo superó al control en motivación y logro (N-Gain 0,61 frente a 0,35).",favorable,cuasi,pre_post,comparacion,resumen
+R08881,"La IA apoyó la comprensión de conceptos abstractos, con tensiones entre eficiencia y comprensión y entre asistencia y dependencia.",mixto,cualitativo,ne,categorizacion,resumen
+R08888,ChatGPT no produjo problemas de modelación que cumplieran las características clave; el MMPG sí los generó.,mixto,evaluacion_sistema,ne,categorizacion,resumen
+R08892,"Mejora significativa de la conexión matemática tras el uso de casos etnomatemáticos con EdCafe AI (2,100 a 3,483).",favorable,cuasi,pre_post,comparacion,resumen
+R08897,Sin mejora significativa en examen frente a cuestionarios; 48 % de estudiantes cree que la IA mejoró su rendimiento.,mixto,mixto,ne,comparacion;correlacion,resumen
+R08907,"El modelo acertó 75,3 % en 150 preguntas; en 36 % sus respuestas se valoraron igual o mejores que las del docente.",favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R08909,El e-book fue factible y práctico; hubo diferencias significativas pre-postest en matemáticas infantiles.,favorable,cuasi,pre_post,comparacion,resumen
+R08928,ne,no_reporta,cualitativo,ne,categorizacion,resumen
+R08952,"Las tradiciones de Maros contienen geometría, razones y simetría que los estudiantes identificaron con apoyo de IA.",no_reporta,cualitativo,ne,categorizacion,resumen
+R08953,Mejoras significativas en todas las dimensiones de alfabetización espacial con libro digital basado en IA.,favorable,cuasi,pre_post,comparacion,resumen
+R08963,Hojas digitales con IA fueron efectivas para pensamiento crítico; puntajes grupales de al menos 80 en todos los indicadores.,favorable,cuasi,ne,descriptivo,resumen
+R08965,"El modelo AI-PBL superó al control en habilidad de representación matemática (t = 6,317; p < 0,001).",favorable,cuasi,pre_post,comparacion,resumen
+R08971,"La IA fortaleció la práctica docente en estructura de problemas, preguntas y discusión matemática en formación de maestros.",favorable,cualitativo,ne,categorizacion,resumen
+R08972,"Las actividades con IA ayudaron a comprender conceptos y desarrollar pensamiento computacional, sobre todo corrigiendo errores de IA.",favorable,cualitativo,ne,categorizacion,resumen
+R08976,"Antes de la alfabetización, el rendimiento sin ayuda de IA caía; el resumen corta el resultado posterior.",no_reporta,mixto,pre_post,comparacion,resumen
+R09058,"Mejora significativa en integrales dobles con hojas de trabajo con IA (N-Gain 0,556); validez 87,7 %.",favorable,cuasi,pre_post,comparacion,resumen
+R09059,"Mejoras significativas en razonamiento lógico, resolución de problemas y motivación con metodologías activas con IA.",favorable,cuasi,ne,comparacion;correlacion,resumen
+R09070,"Los resultados evidencian mejoras en comprensión de operaciones, resolución de problemas y motivación por la asignatura.",favorable,mixto,ne,descriptivo,resumen
+R09071,"Estudiantes en secciones homogéneas superaron a heterogéneas en pensamiento crítico, resolución, creatividad y aplicación.",no_reporta,cuasi,ne,comparacion,resumen
+R09094,ne,no_reporta,mixto,ne,correlacion,resumen
+R09119,Fuerte descomposición y reconocimiento de patrones; abstracción y pensamiento algorítmico fueron retos principales.,no_reporta,cualitativo,ne,categorizacion,resumen
+R09129,El grupo con Claude alcanzó altos niveles de dominio aritmético; el grupo control progresó poco.,favorable,cuasi,pre_post,comparacion,resumen
+R09136,El sistema amplió el nivel de detalle diagnóstico disponible para docentes en simulacros de matemáticas.,favorable,cualitativo,ne,ne,resumen
+R09148,Expertos valoraron el modelo AI-ADAPT; el resumen no informa el resultado del ensayo con ocho estudiantes.,no_reporta,cuasi,pre_post,ne,resumen
+R09151,"La evaluación precisa de soluciones de IA dependió de evidencia disciplinar, no de confianza ni escepticismo.",no_reporta,cualitativo,ne,categorizacion,resumen
+R09155,"Las producciones se organizaron en cuatro movimientos formativos: conocer, producir, reflexionar sin IA y decidir con IA.",no_reporta,cualitativo,ne,categorizacion,resumen
+R09168,"Estudiantes valoran de forma amplia las clases, los materiales y la evaluación formativa de la propuesta con IA.",no_reporta,encuesta,ne,descriptivo,resumen
+R09207,"El uso de IA generativa tuvo efecto significativo en resolución de problemas matemáticos (F = 21,451; p < 0,001).",favorable,cuasi,pre_post,comparacion,resumen
+R09211,El grupo con IA superó al control en logro y cálculo matemático; en afecto solo hubo diferencia en el total.,mixto,cuasi,pre_post,comparacion,resumen
+R09248,Deep Learning con IA dio mayores ganancias matemáticas que Brain Training; Brain Training mejoró más la cognición.,mixto,experimental,longitudinal,comparacion,resumen
+R09297,La propuesta favoreció la articulación entre pensamiento geométrico y computacional en estudiantes de 7.º grado.,favorable,cualitativo,ne,categorizacion,resumen
+R09350,"Emergieron cuatro perfiles de aprendizaje según tiempo, precisión y ajustes de dificultad de la IA.",no_reporta,correlacional,ne,correlacion,resumen
+R09419,"El grupo con ChatGPT mejoró más en razonamiento (de 24,80 a 36,70), resolución de problemas y logro.",favorable,cuasi,pre_post,comparacion,resumen
+R09434,BR-Tutor logró 94 % de éxito de tarea y 46 % de revelación de respuesta en 50 problemas.,mixto,evaluacion_sistema,ne,metricas_sistema,resumen
+R09465,Ocho docentes diseñaron actividades con IA de texto a imagen; surgieron cuatro categorías de valores pragmáticos y epistémicos.,no_reporta,cualitativo,ne,categorizacion,resumen
+R09466,El formador pasó de explorar herramientas de IA a resolver problemas con IA y preparar un uso responsable.,no_reporta,cualitativo,longitudinal,categorizacion,resumen
+R09467,La narrativa fue condición estructural del razonamiento algebraico; los errores sirvieron como recurso de exploración.,no_reporta,cualitativo,ne,categorizacion,resumen
+R09471,"El grupo con IA y ML logró un aumento de 24,3 % en rendimiento de examen frente al control.",favorable,cuasi,ne,comparacion,resumen
+R09498,ne,no_reporta,ne,ne,ne,resumen
+R09508,ne,no_reporta,cuasi,ne,comparacion,resumen
+R09516,"Red de conductas del CoI con 87 aristas (densidad 0,51); se identificaron ítems puente de mayor fuerza.",no_reporta,correlacional,transversal,correlacion,resumen
+R09528,Tareas reformuladas con IA generativa tienen aportes y riesgos documentados; algunos resultados quedan pendientes de validación docente.,mixto,cualitativo,ne,ne,resumen
+R09535,"Medio validado (89,4 %) y práctico (91,2 %); el logro en geometría mejoró significativamente.",favorable,cuasi,pre_post,comparacion;descriptivo;categorizacion,resumen
+R09547,DeepSeek obtuvo 92 % de soluciones correctas; CameraMath 67 % y Wolfram/Alpha 58 %.,no_reporta,evaluacion_sistema,ne,metricas_sistema,resumen
+R09551,"Transparencia procedimental obtuvo la media más alta (M=4,50) en percepción de equidad; alfa 0,906.",no_reporta,mixto,ne,descriptivo;categorizacion,resumen
+R09552,"Respuestas de nivel responsivo subieron de 25,8 % a 35,5 %; el cambio de distribución se acercó a significancia.",mixto,cualitativo,ne,descriptivo;comparacion,resumen
+R09554,Expertos valoraron las respuestas del sistema; las tensiones de diseño giran en torno a especificidad y retroalimentación.,no_reporta,evaluacion_sistema,ne,descriptivo;categorizacion,resumen
+R09563,"AIra resultó válido, práctico y efectivo; los puntajes subieron de 43,65 (pretest) al postest.",favorable,cuasi,pre_post,comparacion,resumen
+R09577,Diferencia significativa a favor del grupo experimental con chatbot en el postest de numeración.,favorable,cuasi,pre_post,comparacion,resumen
+R09599,"Mejoras significativas en todos los marcos (p < 0,01); aprendizaje basado en proyectos obtuvo el mayor puntaje (85,18).",favorable,cuasi,pre_post,comparacion;descriptivo,resumen
+R09630,Estudiantes pasaron de buscar respuestas directas a evaluar críticamente las soluciones de ChatGPT.,no_reporta,cualitativo,ne,ne,resumen
+R09646,Grupo experimental con alto compromiso y mayor logro en matemáticas que el grupo de control (diferencia significativa).,favorable,cuasi,pre_post,comparacion,resumen
+R09648,"El grupo con IA superó significativamente al control en el postest ajustado (F(1,117)=180,96; p<0,001).",favorable,cuasi,ne,comparacion,resumen
+R09650,Docentes vieron los planes de ChatGPT como puntos de partida que requieren revisión profesional antes de usarse.,no_reporta,cualitativo,ne,categorizacion,resumen
+R09653,Gemini o ChatGPT mejores en coherencia; chatbots más pertinentes que sin IA; DeepSeek peor en alineación curricular.,mixto,evaluacion_sistema,ne,descriptivo;comparacion,resumen
+R09658,"Grupo con gamificación e IA mejoró significativamente frente al control en aprendizaje (d=2,48) y motivación (d=2,20).",favorable,cuasi,pre_post,comparacion,resumen
+R09723,Los estudiantes de alta autoeficacia mostraron procesos creativos más independientes y reflexivos.,no_reporta,cualitativo,ne,categorizacion,resumen
+R09741,Estudiantes resisten el diálogo socrático bajo presión de tiempo y usan respuestas directas como puntos de diagnóstico.,no_reporta,evaluacion_sistema,ne,ne,resumen
+R09777,"Disminuyeron significativamente comprensión, reducción de errores y eficiencia tras la intervención; confianza distinta (resumen cortado).",mixto,cuasi,pre_post,comparacion,resumen
+R09779,Los cambios dentro de la sesión en estrategias de búsqueda de ayuda predicen el desempeño sin apoyo de IA.,no_reporta,correlacional,pre_post,correlacion,resumen
+R09809,El método de completar cuadrados pasó de 22 % en la evaluación diagnóstica a 78 % en la final.,favorable,cualitativo,pre_post,descriptivo,resumen
+R09815,El cómic creado con IA favoreció la decodificación de conceptos matemáticos y generó alto engagement.,favorable,cualitativo,ne,ne,resumen
+R09838,La detección de lenguaje no apoyador falló con muchos falsos positivos; en reformulación las técnicas open-source no alcanzaron la línea base cerrada.,desfavorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R09842,Resultados declarados como simulados muestran diferencias significativas a favor del grupo con retroalimentación por IA.,favorable,cuasi,ne,comparacion;correlacion,resumen
+R09871,"Detección de brechas coincidió con líneas base en 86,2 %; respuestas aceptables en 79,3 %; SUS 74,3.",no_reporta,evaluacion_sistema,ne,metricas_sistema,resumen
+R09874,ne,no_reporta,cuasi,ne,ne,resumen
+R09880,El desempeño de calificación automática mejoró con más datos de entrenamiento; mejora sustancial con al menos 30 muestras por categoría.,favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R09892,Caso de una futura docente: la IA se reposicionó como recurso de razonamiento y no de respuestas.,no_reporta,cualitativo,ne,ne,resumen
+R09913,"Ítems generados por IA con coherencia técnica; variaciones en nivel cognitivo, distractores y desempeño psicométrico.",mixto,evaluacion_sistema,ne,descriptivo,resumen
+R09914,Resultados favorables para el aprendizaje y la motivación de estudiantes de secundaria con el tutor virtual TutorIA.,favorable,evaluacion_sistema,ne,ne,resumen
+R09925,"Mejoras en comprensión de álgebra, funciones y geometría y mayor participación; un docente reportó reducción de 18 a 5 estudiantes.",favorable,cualitativo,ne,categorizacion,resumen
+R09928,Estudiantes con el tutor de IA lograron más que con el método tradicional; sin diferencia significativa por género.,favorable,cuasi,ne,comparacion;descriptivo,resumen
+R09933,Estudiantes usaban IA sin evaluar sus trabajos; ChatGPT fomentó el pensamiento crítico según seis fases analizadas.,favorable,mixto,ne,categorizacion,resumen
+R09952,ne,no_reporta,cuasi,pre_post,comparacion,resumen
+R09953,"Muchos estudiantes usaron la IA solo de forma mecánica, sin dominio conceptual; ninguno combinó GeoGebra con IA.",no_reporta,cualitativo,ne,descriptivo,resumen
+R09962,"Estudiantes usaron ChatGPT para buscar teoría y pasos de solución, sin copiar respuestas directamente.",no_reporta,cualitativo,ne,ne,resumen
+R09976,Los resultados de implementación muestran un incremento significativo (el resumen se corta en esta frase).,favorable,ne,ne,comparacion,resumen
+R10008,"Instrumento con alta fiabilidad interna (α 0,74 a 0,98); el resto de resultados queda cortado en el resumen.",no_reporta,cuasi,pre_post,comparacion;correlacion,resumen
+R10020,Sistemas tutoriales inteligentes produjeron mejoras significativas en el rendimiento matemático (frase cortada).,favorable,cuasi,ne,comparacion,resumen
+R10057,ne,no_reporta,cuasi,pre_post,ne,resumen
+R10129,"Grupo con módulo de IA logró mayor ganancia normalizada (0,62) que el control (0,38); diferencia significativa.",favorable,cuasi,pre_post,comparacion,resumen
+R10130,"Según la teoría emergente, ChatGPT mejora la comprensión conceptual y las estrategias de resolución de problemas.",favorable,cualitativo,ne,categorizacion,resumen
+R10132,Resultados preliminares muestran mejora significativa en el aprendizaje de series matemáticas con colaboración y IA.,favorable,mixto,ne,comparacion,resumen
+R10161,ChatGPT generó ítems matemáticamente válidos y alineados al currículo; la validación humana fue crítica.,no_reporta,evaluacion_sistema,ne,metricas_sistema,resumen
+R10163,La retroalimentación con IA ayudó a los aspirantes a docente a formular preguntas que promueven pensamiento profundo.,favorable,cualitativo,ne,categorizacion,resumen
+R10167,"La IA facilita trayectorias individualizadas, retroalimentación inmediata y reduce brechas de aprendizaje, según el resumen.",favorable,mixto,ne,ne,resumen
+R10184,El grupo experimental con apps de IA superó al control en las seis habilidades de pensamiento lógico evaluadas.,favorable,experimental,ne,comparacion,resumen
+R10271,El grupo con intervención LLM mejoró significativamente; el resumen se corta antes de detallar las medidas.,favorable,experimental,pre_post,comparacion;correlacion,resumen
+R10370,ne,no_reporta,mixto,ne,ne,resumen
+R10396,ne,no_reporta,cuasi,longitudinal,correlacion,resumen
+R10411,La IA generativa pasó de artefacto a instrumento de autoría pedagógica y puede fomentar autonomía e innovación docente.,favorable,cualitativo,ne,ne,resumen
+R10414,Distintos niveles de agencia matemática crítica según grupos; algunos estudiantes analizaron de forma menos crítica la IA.,no_reporta,cualitativo,ne,ne,resumen
+R10437,"El grupo con sistema adaptativo tuvo logro significativamente superior (F(1,432)=121,4; p<0,001; ηp²=0,219).",favorable,cuasi,pre_post,comparacion,resumen
+R10444,Ambos grupos mejoraron; el grupo con IA tuvo mayor progreso relativo y menor dispersión de puntajes.,favorable,cuasi,pre_post,comparacion,resumen
+R10449,La estrategia didáctica con IA fomentó el interés y el compromiso estudiantil y sustentó su aplicación.,favorable,cuasi,pre_post,ne,resumen
+R10479,"Grupo con Discovery Learning y ChatGPT superó al control en postest y ganancia normalizada (0,212 frente a 0,131).",favorable,cuasi,pre_post,comparacion,resumen
+R10492,ne,no_reporta,cuasi,ne,ne,resumen
+R10502,"Medios GeoGebra con IA altamente válidos (puntaje 3,95) y altamente prácticos.",no_reporta,ne,ne,ne,resumen
+R10509,"La IA impacta positivamente el aprendizaje de matemáticas y mejora el rendimiento académico; es apoyo, no sustituto del docente.",favorable,cuasi,ne,correlacion,resumen
+R10558,ne,no_reporta,cuasi,ne,ne,resumen
+R10565,La IA ayudó a mejorar la comprensión matemática y el rendimiento de los estudiantes en resolución de problemas.,favorable,cualitativo,ne,ne,resumen
+R10568,"LLM-Tutor mejoró significativamente las tareas, pero no los exámenes ni el tiempo empleado.",mixto,cuasi,longitudinal,comparacion;correlacion,resumen
+R10569,Estudiantes con sistema tutor inteligente rindieron significativamente mejor que con métodos tradicionales.,favorable,cuasi,pre_post,comparacion;descriptivo,resumen
+R10577,"Flexi aumentó motivación, independencia y comprensión conceptual, y redujo la carga de trabajo docente.",favorable,cualitativo,ne,ne,resumen
+R10588,"Estudiantes vuelven a Math Stack Exchange por utilidad, discrepancias, precisión y percepciones sobre la IA.",no_reporta,cualitativo,ne,categorizacion,resumen
+R10589,"GPT-4o generó distractores con éxito cercano a 60 % en tres tipos de error; problemas verbales solo 10,4 %.",no_reporta,evaluacion_sistema,ne,metricas_sistema,resumen
+R10591,"Aumento estadísticamente significativo del rendimiento tras usar Microsoft Math Solver, Khan Academy y Photomath (p=0,0022).",favorable,cuasi,pre_post,comparacion,resumen
+R10596,Cuatro de seis grupos aceptaron respuestas de ChatGPT sin verificar y cometieron errores; solo G1 y G4 cuestionaron.,desfavorable,cualitativo,ne,ne,resumen
+R10614,80 % de ítems cumplió expectativas; 85 % alta validez de contenido; 75 % con dificultad esperada; tres con alertas.,no_reporta,evaluacion_sistema,ne,descriptivo,resumen
+R10649,"Retroalimentación en tiempo real: el grupo experimental subió de 1,90 a 3,54 y el control de 1,90 a 2,85 (p<0,05).",favorable,experimental,pre_post,comparacion;descriptivo,resumen
+R10657,"Los tres grupos mejoraron; postest: tradicional 61,51, IA libre 73,16 e IA andamiada 77,94.",favorable,cuasi,longitudinal,descriptivo,resumen
+R10731,Mejoras significativas en comprensión y resolución de problemas matemáticos en secundaria (resumen con texto confuso).,favorable,cuasi,pre_post,comparacion;categorizacion,resumen
+R10742,"78 % mejoró comprensión, 82 % resolución de problemas y 85 % motivación; mejora significativa en calificaciones.",favorable,encuesta,ne,descriptivo;comparacion,resumen
+R10745,"Herramientas de IA tuvieron efecto positivo significativo en matemáticas (ρ=0,00; menor que 0,05) frente al control.",favorable,cuasi,pre_post,comparacion,resumen
+R10747,"Ítems humanos con α=0,752; ítems de IA más difíciles (Pi 0,22), discriminación débil y α negativo.",desfavorable,evaluacion_sistema,ne,metricas_sistema;descriptivo,resumen
+R10761,Sin diferencias significativas por género en desempeño en álgebra tras la intervención con GenAI.,no_reporta,cuasi,pre_post,comparacion,resumen
+R10791,Resultados preliminares: ChatGPT contribuye a comprender funciones y aumenta interacción y satisfacción.,favorable,cuasi,pre_post,ne,resumen
+R10813,"La IA generativa no sustituye al docente y fortalece su reflexión, mejorando coherencia y calidad de las tareas.",favorable,cualitativo,ne,ne,resumen
+R10839,"Mejor rendimiento académico con recursos digitales e IA que con metodología tradicional, según la analítica del aprendizaje.",favorable,cuasi,pre_post,ne,resumen
+R10847,Modelo mixto con IA mejoró significativamente la motivación y el rendimiento en cálculo y álgebra lineal.,favorable,ne,ne,ne,resumen
+R10880,"Grupo experimental con IA superó al control en examen parcial (78,2 frente a 68,5; p=0,003).",favorable,cuasi,ne,comparacion,resumen
+R10893,ChatGPT no logró potenciar la enseñanza de ecuaciones de primer grado en esta experiencia escolar.,sin_efecto,cualitativo,ne,ne,resumen
+R10961,ChatGPT parece adecuado en contenido sobre números racionales; limitado en pedagogía (recta numérica y decimales).,mixto,cualitativo,ne,ne,resumen
+R10989,Explicaciones precisas en conexiones conceptuales y de matematización; tendían a ser procedimentales en representacionales e interpretativas.,mixto,evaluacion_sistema,ne,categorizacion,resumen
+R11001,ne,no_reporta,ne,ne,ne,resumen
+R11038,"Aumento de 13,2 puntos en calificaciones y de interacción de 3,2 a 4,5 tras la intervención; efecto grande.",favorable,cuasi,pre_post,comparacion;correlacion,resumen
+R11039,Grupo con IA: 20 % más calificación que el control; 85 % resolvió problemas complejos frente a 60 %.,favorable,cuasi,ne,comparacion;descriptivo,resumen
+R11065,"Aumento significativo de motivación (3,2 a 4,5) y compromiso (3,4 a 4,6) tras juegos educativos con IA.",favorable,cuasi,pre_post,comparacion,resumen
+R11076,"Chatbot GPTs 3,73/5 frente a experto 4,52 y ChatGPT general 2,86; mejor que el chatbot general.",mixto,evaluacion_sistema,ne,descriptivo,resumen
+R11102,Tutores IA (Flexi 2.0 y MathGPT) pueden potenciar el aprendizaje personalizado; requieren guía y monitoreo.,favorable,cuasi,ne,ne,resumen
+R11123,Algoritmos de IA aumentaron significativamente el rendimiento; la gamificación mejoró motivación y compromiso.,favorable,evaluacion_sistema,ne,comparacion,resumen
+R11136,ne,no_reporta,cualitativo,ne,ne,resumen
+R11138,"Precisión de calificación automática entre 0,95 y 1,00 (ítem 1) y entre 0,73 y 0,89 (ítem 2).",no_reporta,evaluacion_sistema,ne,metricas_sistema,resumen
+R11148,"Chat de IA logró mayor rendimiento, comprensión y satisfacción que el método tradicional en el postest.",favorable,cuasi,ne,comparacion,resumen
+R11157,Alta participación y mejora significativa del rendimiento con IA; se identificó un grupo distinto (resumen cortado).,favorable,mixto,ne,comparacion,resumen
+R11276,"Chatbots construyeron secuencias didácticas; la IA puede integrarse con moderación y mirada humana, según tres docentes.",no_reporta,cualitativo,ne,ne,resumen
+R11285,"ChatGPT fue eficaz como herramienta auxiliar para elaborar proyectos de investigación, con necesidad de discernimiento.",favorable,cualitativo,ne,ne,resumen
+R11300,Sistema tutor inteligente fue mayormente valorado por estudiantes de quinto grado (resumen cortado).,no_reporta,encuesta,ne,ne,resumen
+R11310,"IA integrada al currículo trajo personalización, retroalimentación inmediata y pensamiento crítico, según el resumen.",favorable,mixto,longitudinal,ne,resumen
+R11477,ne,no_reporta,cuasi,ne,comparacion;correlacion,resumen
+R11605,La puntuación por coincidencia exacta reporta 42.1% de éxito de remediación; un juez LLM calibrado con humanos reporta 81.3% en los mismos diálogos.,no_reporta,evaluacion_sistema,ne,metricas_sistema,resumen
+R11611,La selección con TEI eleva la tasa de mejora de 59.0% a 81.9%; el GRPO pedagógico reduce la longitud del razonamiento y la precisión.,mixto,evaluacion_sistema,ne,metricas_sistema,resumen
+R11612,Las 12 configuraciones sin entrenamiento superan la línea base entrenada con RL (R_total = 0.633).,favorable,evaluacion_sistema,ne,metricas_sistema,resumen
+R11623,Rori aumentó el crecimiento en puntajes de matemáticas frente al control (tamaño de efecto 0.37; p < 0.001).,favorable,ne,longitudinal,comparacion,resumen

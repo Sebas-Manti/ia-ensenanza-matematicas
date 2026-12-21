@@ -1,0 +1,13 @@
+estrato,decision_A,decision_B,n
+dudoso,dudoso,dudoso,34
+dudoso,dudoso,excluir,67
+dudoso,dudoso,incluir,24
+excluido,excluir,dudoso,1
+excluido,excluir,excluir,314
+excluido,excluir,incluir,2
+incluido,incluir,dudoso,4
+incluido,incluir,excluir,40
+incluido,incluir,incluir,123
+incluido_B2,incluir,dudoso,2
+incluido_B2,incluir,excluir,116
+incluido_B2,incluir,incluir,208

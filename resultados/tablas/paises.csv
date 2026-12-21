@@ -1,0 +1,121 @@
+iso2,pais,n_corpus,n_nucleo,dibujado
+ID,Indonesia,435,140,True
+US,United States of America,231,98,True
+CN,China,222,37,True
+BR,Brazil,114,28,True
+PH,Philippines,108,21,True
+TR,Turkey,107,44,True
+KR,South Korea,73,32,True
+MY,Malaysia,71,11,True
+IN,India,66,10,True
+NG,Nigeria,63,13,True
+EC,Ecuador,61,19,True
+ZA,South Africa,48,5,True
+DE,Germany,45,23,True
+GB,United Kingdom,39,13,True
+ES,Spain,39,12,True
+GH,Ghana,37,9,True
+MX,Mexico,34,12,True
+SA,Saudi Arabia,34,7,True
+HK,HK,27,10,False
+AU,Australia,26,5,True
+IL,Israel,24,11,True
+VN,Vietnam,24,6,True
+RU,Russia,22,4,True
+AT,Austria,20,8,True
+JO,Jordan,20,7,True
+GR,Greece,19,7,True
+AE,United Arab Emirates,19,3,True
+CO,Colombia,19,3,True
+IT,Italy,18,7,True
+UZ,Uzbekistan,17,1,True
+TW,Taiwan,16,8,True
+CA,Canada,16,4,True
+UA,Ukraine,15,4,True
+PE,Peru,15,2,True
+AR,Argentina,14,6,True
+KZ,Kazakhstan,14,4,True
+FR,France,14,3,True
+TH,Thailand,13,8,True
+PK,Pakistan,13,3,True
+SE,Sweden,13,2,True
+JP,Japan,11,7,True
+OM,Oman,11,6,True
+PT,Portugal,11,5,True
+CR,Costa Rica,11,2,True
+EG,Egypt,11,0,True
+HU,Hungary,9,6,True
+NL,Netherlands,9,4,True
+BG,Bulgaria,9,1,True
+PA,Panama,8,4,True
+CL,Chile,8,1,True
+CH,Switzerland,7,4,True
+MA,Morocco,7,2,True
+NO,Norway,7,2,True
+PS,Palestine,6,4,True
+AZ,Azerbaijan,6,1,True
+VE,Venezuela,6,1,True
+RS,Serbia,6,0,True
+IE,Ireland,5,2,True
+IR,Iran,5,2,True
+BD,Bangladesh,5,1,True
+MO,MO,5,1,False
+NP,Nepal,5,1,True
+XK,Kosovo,5,1,True
+IQ,Iraq,5,0,True
+KH,Cambodia,5,0,True
+ZM,Zambia,5,0,True
+CZ,Czechia,4,3,True
+AF,Afghanistan,4,1,True
+FI,Finland,4,1,True
+SG,SG,4,1,False
+UY,Uruguay,4,1,True
+BH,BH,4,0,False
+CU,Cuba,4,0,True
+TZ,Tanzania,4,0,True
+HR,Croatia,3,2,True
+SK,Slovakia,3,2,True
+BE,Belgium,3,1,True
+ET,Ethiopia,3,1,True
+LK,Sri Lanka,3,1,True
+MT,MT,3,1,False
+NZ,New Zealand,3,1,True
+PL,Poland,3,1,True
+ZW,Zimbabwe,3,1,True
+PY,Paraguay,3,0,True
+SI,Slovenia,3,0,True
+IS,Iceland,2,2,True
+PG,Papua New Guinea,2,2,True
+AL,Albania,2,1,True
+AM,Armenia,2,0,True
+BA,Bosnia and Herz.,2,0,True
+KE,Kenya,2,0,True
+LT,Lithuania,2,0,True
+LY,Libya,2,0,True
+RW,Rwanda,2,0,True
+SL,Sierra Leone,2,0,True
+TL,Timor-Leste,2,0,True
+EE,Estonia,1,1,True
+KW,Kuwait,1,1,True
+LB,Lebanon,1,1,True
+MD,Moldova,1,1,True
+NA,Namibia,1,1,True
+RO,Romania,1,1,True
+AO,Angola,1,0,True
+CI,Côte d'Ivoire,1,0,True
+CY,Cyprus,1,0,True
+DK,Denmark,1,0,True
+DO,Dominican Rep.,1,0,True
+GE,Georgia,1,0,True
+GT,Guatemala,1,0,True
+KG,Kyrgyzstan,1,0,True
+LU,Luxembourg,1,0,True
+LV,Latvia,1,0,True
+MZ,Mozambique,1,0,True
+NI,Nicaragua,1,0,True
+SO,Somalia,1,0,True
+SV,El Salvador,1,0,True
+SZ,eSwatini,1,0,True
+TT,Trinidad and Tobago,1,0,True
+UG,Uganda,1,0,True
+YE,Yemen,1,0,True

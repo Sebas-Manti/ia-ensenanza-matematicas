@@ -1,0 +1,5 @@
+dimension,signo,categorias,n_con_dos_o_mas,ejemplos
+1,positivo,funcion_usuario__ensenanza;diseno__cualitativo;nivel__universitario;tipo_ia__generativa_llm,293,R00087|R00139
+1,negativo,funcion_usuario__aprendizaje;diseno__cuasi;tipo_ia__adaptativo;tipo_ia__tutor_inteligente,238,R00163|R03589
+2,positivo,,0,
+2,negativo,funcion_usuario__evaluacion;diseno__evaluacion_sistema,51,R00078|R00482

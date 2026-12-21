@@ -1,0 +1,24 @@
+columna,origen,destino,n
+usuario-funcion,Estudiante,Aprendizaje,471
+usuario-funcion,Estudiante,Evaluación,17
+usuario-funcion,Docente,Enseñanza,143
+usuario-funcion,Docente,Evaluación,44
+usuario-funcion,Ambos,Aprendizaje,30
+usuario-funcion,Ambos,Enseñanza,30
+usuario-funcion,Ambos,Evaluación,4
+funcion-metodo,Aprendizaje,Tutoría por diálogo,82
+funcion-metodo,Aprendizaje,Resolución de problemas,77
+funcion-metodo,Aprendizaje,Práctica adaptativa,64
+funcion-metodo,Aprendizaje,Visualización y manipulativos,34
+funcion-metodo,Aprendizaje,Otros,89
+funcion-metodo,Aprendizaje,Sin dato,170
+funcion-metodo,Enseñanza,Planeación docente con IA,88
+funcion-metodo,Enseñanza,Resolución de problemas,7
+funcion-metodo,Enseñanza,Visualización y manipulativos,7
+funcion-metodo,Enseñanza,Proyectos e indagación,3
+funcion-metodo,Enseñanza,Otros,23
+funcion-metodo,Enseñanza,Sin dato,46
+funcion-uso_eval,Evaluación,Calificación,25
+funcion-uso_eval,Evaluación,Diagnóstico,19
+funcion-uso_eval,Evaluación,Retroalimentación,19
+funcion-uso_eval,Evaluación,Generación de ítems,15
